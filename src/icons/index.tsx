@@ -18,6 +18,7 @@ import Client from './client.svg'
 import Close from './close.svg'
 import CloseOrder from './close-order.svg'
 import Comment from './comment.svg'
+import Connect from './connect.svg'
 import CreditCard from './credit-card.svg'
 import CreditNote from './credit-note.svg'
 import Delete from './delete.svg'
@@ -98,6 +99,7 @@ export const icons = {
   Close,
   CloseOrder,
   Comment,
+  Connect,
   CreditCard,
   CreditNote,
   Delete,
