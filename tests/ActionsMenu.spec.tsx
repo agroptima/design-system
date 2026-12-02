@@ -5,6 +5,16 @@ import { ActionsMenu } from '../src/atoms/ActionsMenu'
 import { PopoverMenuOption } from '../src/atoms/Popover'
 
 describe('ActionsMenu', () => {
+  it('keeps its content mounted while closed when keepMounted', () => {
+    const { getByText } = render(
+      <ActionsMenu accessibilityLabel="More options" keepMounted>
+        <PopoverMenuOption href="#" variant="primary" title="Save" />
+      </ActionsMenu>,
+    )
+
+    expect(getByText(/Save/i)).toBeInTheDocument()
+  })
+
   it('is shown when IconButton is clicked', async () => {
     const user = userEvent.setup()
     const { getByText, getAllByRole, getByLabelText } = render(
@@ -49,10 +59,6 @@ describe('ActionsMenu', () => {
   })
 
   it('hides when clicking outside of the menu', async () => {
-    document.head.insertAdjacentHTML(
-      'beforeend',
-      `<style>.hidden { display: none !important; }</style>`,
-    )
     const user = userEvent.setup()
     const { getByText, queryByText, getByLabelText } = render(
       <>
@@ -86,6 +92,6 @@ describe('ActionsMenu', () => {
     expect(getByText(/Save/i)).toBeInTheDocument()
     await user.click(getByText(/Outside/i))
 
-    expect(queryByText(/Save/i)).not.toBeVisible()
+    expect(queryByText(/Save/i)).not.toBeInTheDocument()
   })
 })
