@@ -15,6 +15,7 @@ export interface NotificationCenterProps {
   accessibilityLabel?: string
   hasNewNotifications?: boolean
   size?: IconSize
+  keepMounted?: boolean
   children: React.ReactNode
 }
 
@@ -25,6 +26,7 @@ function NotificationCenter({
   variant = 'secondary',
   hasNewNotifications = false,
   accessibilityLabel = 'Open notifications center',
+  keepMounted,
   children,
 }: NotificationCenterProps) {
   return (
@@ -50,6 +52,7 @@ function NotificationCenter({
         </div>
       )}
       closeOnClick={false}
+      keepMounted={keepMounted}
     >
       <div className="notification-center">{children}</div>
     </Popover>

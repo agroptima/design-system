@@ -5,6 +5,43 @@ import { Button } from '../src/atoms/Button'
 import { Popover, PopoverMenu, PopoverMenuOption } from '../src/atoms/Popover'
 
 describe('PopoverMenu', () => {
+  it('does not render its content while closed', () => {
+    const { queryByText } = render(
+      <Popover
+        renderButton={({ toggle }) => (
+          <Button label="Open popover" onClick={toggle} />
+        )}
+      >
+        <PopoverMenu>
+          <PopoverMenuOption href="#" variant="primary" title="Profile" />
+        </PopoverMenu>
+      </Popover>,
+    )
+
+    expect(queryByText(/Profile/i)).not.toBeInTheDocument()
+  })
+
+  it('keeps its content mounted but hidden while closed when keepMounted', () => {
+    document.head.insertAdjacentHTML(
+      'beforeend',
+      `<style>.hidden { display: none !important; }</style>`,
+    )
+    const { getByText } = render(
+      <Popover
+        keepMounted
+        renderButton={({ toggle }) => (
+          <Button label="Open popover" onClick={toggle} />
+        )}
+      >
+        <PopoverMenu>
+          <PopoverMenuOption href="#" variant="primary" title="Profile" />
+        </PopoverMenu>
+      </Popover>,
+    )
+
+    expect(getByText(/Profile/i)).not.toBeVisible()
+  })
+
   it('shows when click on button', async () => {
     const user = userEvent.setup()
     const { getByText, getAllByRole } = render(
@@ -52,10 +89,6 @@ describe('PopoverMenu', () => {
   })
 
   it('hides when click outside of the menu', async () => {
-    document.head.insertAdjacentHTML(
-      'beforeend',
-      `<style>.hidden { display: none !important; }</style>`,
-    )
     const user = userEvent.setup()
     const { getByText, queryByText } = render(
       <>
@@ -81,6 +114,6 @@ describe('PopoverMenu', () => {
     expect(getByText(/Profile/i)).toBeInTheDocument()
     await user.click(getByText(/Outside/i))
 
-    expect(queryByText(/Profile/i)).not.toBeVisible()
+    expect(queryByText(/Profile/i)).not.toBeInTheDocument()
   })
 })

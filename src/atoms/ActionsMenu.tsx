@@ -8,6 +8,7 @@ import { type Horizontal, Popover, PopoverMenu } from './Popover'
 export interface ActionsMenuProps extends React.HTMLAttributes<HTMLDivElement> {
   position?: Horizontal
   accessibilityLabel: string
+  keepMounted?: boolean
 }
 
 function ActionsMenu({
@@ -15,11 +16,13 @@ function ActionsMenu({
   className,
   children,
   accessibilityLabel,
+  keepMounted,
 }: ActionsMenuProps) {
   return (
     <div className={classNames('actions-menu', className)}>
       <Popover
         position={position}
+        keepMounted={keepMounted}
         renderButton={({ toggle }) => (
           <IconButton
             accessibilityLabel={accessibilityLabel}

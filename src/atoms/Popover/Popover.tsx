@@ -21,6 +21,7 @@ export interface PopoverProps {
   position?: Position
   className?: string
   closeOnClick?: boolean
+  keepMounted?: boolean
   children: React.ReactNode
 }
 
@@ -29,6 +30,7 @@ function Popover({
   position = 'left',
   className,
   closeOnClick = true,
+  keepMounted = false,
   children,
 }: PopoverProps) {
   const { isOpen, close, open, toggle } = useOpen()
@@ -42,16 +44,18 @@ function Popover({
       ref={popoverRef}
     >
       {renderButton({ isOpen, close, open, toggle })}
-      <div
-        className={classNames('popover-menu-container', position, {
-          hidden: !isOpen,
-        })}
-        onClick={closeOnClick ? close : () => {}}
-        aria-hidden={!isOpen}
-      >
-        <div className="backdrop"></div>
-        {children}
-      </div>
+      {(keepMounted || isOpen) && (
+        <div
+          className={classNames('popover-menu-container', position, {
+            hidden: !isOpen,
+          })}
+          onClick={closeOnClick ? close : () => {}}
+          aria-hidden={!isOpen}
+        >
+          <div className="backdrop"></div>
+          {children}
+        </div>
+      )}
     </div>
   )
 }

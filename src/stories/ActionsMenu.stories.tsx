@@ -38,6 +38,11 @@ const meta = {
       description:
         'Accessibility label for the button that opens the menu. It is required for accessibility reasons.',
     },
+    keepMounted: {
+      description:
+        'Keeps the content mounted (hidden) while closed. By default it is only rendered while open. Use it when the content must stay in the DOM, e.g. submit buttons of a form',
+      control: { type: 'boolean' },
+    },
     children: {
       description: 'PopoverMenuOption components are passed as children',
     },

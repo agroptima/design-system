@@ -27,6 +27,11 @@ const meta = {
       description: 'Show menu on top of the popover',
       control: { type: 'boolean' },
     },
+    keepMounted: {
+      description:
+        'Keeps the content mounted (hidden) while closed. By default it is only rendered while open. Use it when the content must stay in the DOM, e.g. submit buttons of a form',
+      control: { type: 'boolean' },
+    },
   },
   parameters: {
     docs: {

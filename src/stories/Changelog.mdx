@@ -4,6 +4,10 @@ import { Meta } from "@storybook/addon-docs/blocks";
 
 # Changelog
 
+## 2.0.13
+
+* `Popover` only renders its content while open, so closed popovers are no longer included in the server-rendered HTML. Add `keepMounted` prop to `Popover`, `NotificationCenter` and `ActionsMenu` to keep the previous behaviour (content always mounted and hidden), needed when the content must stay in the DOM, e.g. submit buttons of a form.
+
 ## 2.0.12
 
 * Fix Connect and ChangeStatus icons being clipped when resized, by replacing their fixed `width`/`height` with a `viewBox`

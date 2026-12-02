@@ -1,4 +1,5 @@
-import { getByLabelText, getByRole, render } from '@testing-library/react'
+import { render } from '@testing-library/react'
+import userEvent from '@testing-library/user-event'
 import React from 'react'
 import { Button } from '../src/atoms/Button'
 import { CheckableTag, CheckableTagGroup } from '../src/atoms/CheckableTag'
@@ -10,8 +11,28 @@ import {
 } from '../src/atoms/Notification'
 
 describe('NotificationCenter', () => {
-  it('renders with expected content and buttons', () => {
-    const { getByText, getAllByLabelText } = render(
+  it('keeps its content mounted while closed when keepMounted', () => {
+    const { getByText } = render(
+      <NotificationCenter keepMounted>
+        <NotificationList>
+          <NotificationLine
+            title="Trophy: Parting on Good Terms"
+            clearAccessibilityLabel="Clear notification"
+            date="Jan 04"
+            onClear={() => {}}
+          >
+            Good terms? No. I&apos;m here to burn bridges.
+          </NotificationLine>
+        </NotificationList>
+      </NotificationCenter>,
+    )
+
+    expect(getByText('Trophy: Parting on Good Terms')).toBeInTheDocument()
+  })
+
+  it('renders with expected content and buttons when opened', async () => {
+    const user = userEvent.setup()
+    const { getByText, getAllByLabelText, getByLabelText } = render(
       <NotificationCenter>
         <NotificationHeader
           title="Notifications"
@@ -68,6 +89,9 @@ describe('NotificationCenter', () => {
         </NotificationList>
       </NotificationCenter>,
     )
+
+    await user.click(getByLabelText('Open notifications center'))
+
     expect(getByText('All')).toBeInTheDocument()
     expect(getByText('Errors')).toBeInTheDocument()
     expect(getByText('Updates')).toBeInTheDocument()
