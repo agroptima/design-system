@@ -50,7 +50,7 @@ function Popover({
             hidden: !isOpen,
           })}
           onClick={closeOnClick ? close : () => {}}
-          aria-hidden={!isOpen}
+          inert={!isOpen}
         >
           <div className="backdrop"></div>
           {children}

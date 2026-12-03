@@ -42,6 +42,23 @@ describe('PopoverMenu', () => {
     expect(getByText(/Profile/i)).not.toBeVisible()
   })
 
+  it('makes its content inert while closed when keepMounted', () => {
+    const { getByText } = render(
+      <Popover
+        keepMounted
+        renderButton={({ toggle }) => (
+          <Button label="Open popover" onClick={toggle} />
+        )}
+      >
+        <PopoverMenu>
+          <PopoverMenuOption href="#" variant="primary" title="Profile" />
+        </PopoverMenu>
+      </Popover>,
+    )
+
+    expect(getByText(/Profile/i).closest('[inert]')).toBeInTheDocument()
+  })
+
   it('shows when click on button', async () => {
     const user = userEvent.setup()
     const { getByText, getAllByRole } = render(
