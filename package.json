@@ -25,7 +25,7 @@
     "@storybook/addon-docs": "^10.6.1",
     "@storybook/addon-links": "^10.6.1",
     "@storybook/addon-themes": "^10.6.1",
-    "@storybook/nextjs": "^10.6.1",
+    "@storybook/nextjs": "^11.0.1",
     "@svgr/webpack": "^8.1.0",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^7.0.1",
