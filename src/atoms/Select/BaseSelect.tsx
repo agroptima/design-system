@@ -1,5 +1,5 @@
 import './Select.scss'
-import React, { type RefObject, useRef } from 'react'
+import React, { type RefObject } from 'react'
 import { classNames } from '../../utils/classNames'
 import { HelpText } from '../HelpText/HelpText'
 import { Label } from '../Label'
@@ -32,7 +32,6 @@ export function BaseSelect({
   identifier,
   helpText,
   errors,
-  placeholder,
   label,
   children,
   variant = 'primary',
@@ -43,7 +42,6 @@ export function BaseSelect({
   fullWidth = false,
   isEmpty,
   selectRef,
-  ...props
 }: BaseSelectProps): React.JSX.Element {
   const isInvalid = Boolean(errors?.length)
 

@@ -1,5 +1,4 @@
 import type { StoryObj } from '@storybook/nextjs'
-import { clear } from 'console'
 import {
   InfiniteSelect,
   type InfiniteSelectProps,
@@ -9,7 +8,6 @@ type Item = { uid: string; name: string }
 
 const fakeQuery: InfiniteSelectProps<Item>['query'] = async ({
   page = '1',
-  search,
 }) => {
   const pages: Record<string, Item[]> = {
     '1': [
