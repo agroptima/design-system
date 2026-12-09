@@ -51,6 +51,11 @@ const config = [
         },
       ],
       'simple-import-sort/exports': 'error',
+      // Destructuring a prop only to keep it out of `...rest` is intentional
+      '@typescript-eslint/no-unused-vars': [
+        'warn',
+        { ignoreRestSiblings: true },
+      ],
       '@typescript-eslint/no-explicit-any': 'error',
       '@typescript-eslint/ban-ts-comment': 'error',
       '@typescript-eslint/await-thenable': 'error',
