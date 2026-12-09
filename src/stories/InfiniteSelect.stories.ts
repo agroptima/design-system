@@ -159,6 +159,8 @@ export const Primary: Story = {
   parameters: figmaPrimaryDesign,
 }
 
+const selectedItem: Item = { uid: '1', name: 'Nintendo Switch' }
+
 export const PrimaryWithSelectedOptions: Story = {
   args: {
     id: 'select-videogames',
@@ -171,7 +173,7 @@ export const PrimaryWithSelectedOptions: Story = {
     loadingAccessibilityLabel: 'Loading options',
     disabled: false,
     required: true,
-    defaultValue: { uid: '1', name: 'Nintendo Switch' } as Item,
+    defaultValue: selectedItem,
     displayItem: (item: { uid: string; name?: string }) => {
       return item.name || ''
     },
