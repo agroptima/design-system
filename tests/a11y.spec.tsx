@@ -8,7 +8,7 @@ expect.extend(toHaveNoViolations)
 const stories = Object.values(components).map((component) => {
   return {
     title: component.default.title,
-    stories: composeStories(component as any),
+    stories: composeStories(component),
   }
 })
 
@@ -20,14 +20,16 @@ stories.forEach(({ title, stories }) => {
   })
   const variations = Object.entries(stories)
 
-  variations.forEach(([variationName, story]: [string, any]) => {
-    it(`${title} ${variationName} should be accessible`, async () => {
-      const { container } = render(story())
+  variations.forEach(
+    ([variationName, story]: [string, () => React.ReactNode]) => {
+      it(`${title} ${variationName} should be accessible`, async () => {
+        const { container } = render(story())
 
-      await act(async () => {
-        const results = await axe(container)
-        expect(results).toHaveNoViolations()
+        await act(async () => {
+          const results = await axe(container)
+          expect(results).toHaveNoViolations()
+        })
       })
-    })
-  })
+    },
+  )
 })

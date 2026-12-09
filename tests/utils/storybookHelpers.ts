@@ -12,32 +12,42 @@ import * as React from 'react'
  * @storybook/react.
  */
 
-export function composeStories(csfModule: Record<string, any>) {
-  const result: Record<string, (...args: any[]) => any> = {}
-  const meta = csfModule.default || {}
-  const metaComponent = meta.component
+type StoryArgs = Record<string, unknown>
+type StoryExport = {
+  args?: StoryArgs
+  render?: (args: StoryArgs) => React.ReactNode
+}
+type StoryProps = { args?: StoryArgs }
+
+export function composeStories(csfModule: object) {
+  const csf = csfModule as Record<string, StoryExport> & {
+    default?: StoryExport & { component?: React.ElementType }
+  }
+  const result: Record<string, (props?: StoryProps) => React.ReactNode> = {}
+  const meta: StoryExport = csf.default || {}
+  const metaComponent = csf.default?.component
   const metaArgs = meta.args || {}
 
-  Object.keys(csfModule).forEach((key) => {
+  Object.keys(csf).forEach((key) => {
     if (key === 'default') return
-    const exported = csfModule[key]
+    const exported = csf[key]
 
     // Story object with a `render` function (CSF v3 render)
-    if (exported && typeof exported.render === 'function') {
-      result[key] = (props: any = {}) =>
-        exported.render({ ...(exported.args || {}), ...(props.args || {}) })
+    const render = exported?.render
+    if (typeof render === 'function') {
+      result[key] = (props: StoryProps = {}) =>
+        render({ ...(exported.args || {}), ...(props.args || {}) })
       return
     }
 
     // CSF named export objects that rely on `default.component`
     if (metaComponent && exported && typeof exported === 'object') {
-      result[key] = (props: any = {}) =>
+      result[key] = (props: StoryProps = {}) =>
         React.createElement(metaComponent, {
           ...metaArgs,
           ...(exported.args || {}),
           ...(props.args || {}),
         })
-      return
     }
   })
 
