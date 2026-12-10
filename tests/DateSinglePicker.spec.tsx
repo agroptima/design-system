@@ -1,4 +1,4 @@
-import { render } from '@testing-library/react'
+import { fireEvent, render } from '@testing-library/react'
 import React from 'react'
 import { DateSinglePicker } from '../src/atoms/DatePicker/DateSinglePicker'
 
@@ -50,5 +50,34 @@ describe('DateSinglePicker', () => {
       'aria-disabled',
       'true',
     )
+  })
+
+  it('clears the selected date with the clear button', () => {
+    const onSelect = jest.fn()
+    const { getByRole, queryByRole } = render(
+      <DateSinglePicker
+        defaultValue={'2025-01-23'}
+        onSelect={onSelect}
+        withInput
+        lng={'es'}
+      />,
+    )
+
+    fireEvent.click(getByRole('button', { name: 'Borrar fecha' }))
+
+    expect(onSelect).toHaveBeenCalledWith('')
+    expect(getByRole('textbox')).toHaveValue('')
+    expect(
+      queryByRole('button', { name: 'Borrar fecha' }),
+    ).not.toBeInTheDocument()
+    expect(queryByRole('grid')).not.toBeInTheDocument()
+  })
+
+  it('does not render the clear button without a selected date', () => {
+    const { queryByRole } = render(<DateSinglePicker withInput lng={'es'} />)
+
+    expect(
+      queryByRole('button', { name: 'Borrar fecha' }),
+    ).not.toBeInTheDocument()
   })
 })
