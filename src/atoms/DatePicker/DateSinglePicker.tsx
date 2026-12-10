@@ -12,6 +12,7 @@ import {
   fromISOToDate,
 } from '../../utils/dateHelpers'
 import { IconButton } from '../Button'
+import type { HelpTextVariant } from '../HelpText'
 import { Input } from '../Input'
 import { availableLocales, type Locale, translations } from './translations'
 
@@ -24,10 +25,12 @@ export type DateSinglePickerProps = {
   className?: string
   name?: string
   defaultValue?: string
+  minDate?: string
   onSelect?: (date: string) => void
   withInput?: boolean
   label?: string
   helpText?: string
+  helpTextVariant?: HelpTextVariant
   errors?: string[]
   fullWidth?: boolean
 }
@@ -35,6 +38,7 @@ export type DateSinglePickerProps = {
 export function DateSinglePicker({
   onSelect,
   defaultValue,
+  minDate,
   lng,
   className,
   name = 'date',
@@ -44,11 +48,13 @@ export function DateSinglePicker({
   label = 'Date',
   errors,
   helpText,
+  helpTextVariant,
   fullWidth = false,
 }: DateSinglePickerProps): JSX.Element {
   const { isOpen, close, toggle } = useOpen(!withInput)
   const pickerRef = useRef(null)
   const helpTexts = buildHelpText(helpText, errors)
+  const firstSelectableDate = fromISOToDate(minDate)
   useOutsideClick(pickerRef, () => withInput && close())
 
   const cssClasses = classNames('date-picker', variant, className, {
@@ -102,6 +108,7 @@ export function DateSinglePicker({
             icon="Calendar"
             placeholder={translations[lng].singlePlaceholder}
             helpText={helpText}
+            helpTextVariant={helpTextVariant}
             errors={errors}
             required={required}
             readOnly
@@ -114,6 +121,8 @@ export function DateSinglePicker({
           mode="single"
           selected={selected}
           onSelect={selectDate}
+          disabled={firstSelectableDate && { before: firstSelectableDate }}
+          startMonth={firstSelectableDate}
           footer={
             <Footer
               lng={lng}

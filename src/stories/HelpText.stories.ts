@@ -22,6 +22,10 @@ const meta = {
       description:
         'Describes the input purpose. If empty, label content will be used',
     },
+    variant: {
+      description:
+        'Optional variant that renders its icon before the help text. Ignored when there are errors',
+    },
   },
 }
 
@@ -38,6 +42,14 @@ type Story = StoryObj<typeof meta>
 export const Default: Story = {
   args: {
     helpText: 'This text can help you',
+  },
+  parameters: figmaPrimaryDesign,
+}
+
+export const WithVariantIcon: Story = {
+  args: {
+    helpText: 'This text can help you',
+    variant: 'warning',
   },
   parameters: figmaPrimaryDesign,
 }

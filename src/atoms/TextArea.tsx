@@ -1,7 +1,7 @@
 import './Input.scss'
 import React from 'react'
 import { classNames } from '../utils/classNames'
-import { HelpText } from './HelpText'
+import { HelpText, type HelpTextVariant } from './HelpText'
 import { Label } from './Label'
 
 export type TextAreaVariant = 'primary'
@@ -11,6 +11,7 @@ export interface TextAreaProps extends React.ComponentPropsWithoutRef<'textarea'
   accessibilityLabel?: string
   hideLabel?: boolean
   helpText?: string
+  helpTextVariant?: HelpTextVariant
   variant?: TextAreaVariant
   id?: string
   errors?: string[]
@@ -24,6 +25,7 @@ export function TextArea({
   accessibilityLabel,
   hideLabel = false,
   helpText,
+  helpTextVariant,
   variant = 'primary',
   disabled,
   name,
@@ -54,7 +56,7 @@ export function TextArea({
           {...props}
         />
       </div>
-      <HelpText helpText={helpText} errors={errors} />
+      <HelpText helpText={helpText} errors={errors} variant={helpTextVariant} />
     </div>
   )
 }
