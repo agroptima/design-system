@@ -34,4 +34,21 @@ describe('DateSinglePicker', () => {
 
     expect(getByRole('textbox')).toHaveValue('23/1/2025')
   })
+
+  it('disables the days before minDate', () => {
+    const { getByRole } = render(
+      <DateSinglePicker
+        defaultValue={'2025-01-23'}
+        minDate={'2025-01-20'}
+        lng={'es'}
+      />,
+    )
+
+    expect(getByRole('button', { name: /19 de enero/ })).toBeDisabled()
+    expect(getByRole('button', { name: /20 de enero/ })).toBeEnabled()
+    expect(getByRole('button', { name: /mes anterior/i })).toHaveAttribute(
+      'aria-disabled',
+      'true',
+    )
+  })
 })

@@ -24,6 +24,10 @@ const meta = {
     selected: {
       description: 'Selected date or date range',
     },
+    minDate: {
+      description:
+        'Optional ISO date (YYYY-MM-DD). Days before it are disabled and previous months cannot be navigated',
+    },
     lng: {
       description: 'String with the locale to be used on the translations',
     },
@@ -92,6 +96,17 @@ export const SingleDatePickerWithInput: Story = {
     defaultValue: '2024-01-20',
     lng: 'en',
     withInput: true,
+  },
+  parameters: figmaPrimaryDesign,
+}
+
+export const SingleDatePickerWithMinDate: Story = {
+  args: {
+    variant: 'primary',
+    onSelect: (date) => console.log('onSelect date:', date),
+    defaultValue: '2024-01-20',
+    minDate: '2024-01-15',
+    lng: 'en',
   },
   parameters: figmaPrimaryDesign,
 }

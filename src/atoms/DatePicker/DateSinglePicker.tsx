@@ -24,6 +24,7 @@ export type DateSinglePickerProps = {
   className?: string
   name?: string
   defaultValue?: string
+  minDate?: string
   onSelect?: (date: string) => void
   withInput?: boolean
   label?: string
@@ -36,6 +37,7 @@ export type DateSinglePickerProps = {
 export function DateSinglePicker({
   onSelect,
   defaultValue,
+  minDate,
   lng,
   className,
   name = 'date',
@@ -51,6 +53,7 @@ export function DateSinglePicker({
   const { isOpen, close, toggle } = useOpen(!withInput)
   const pickerRef = useRef(null)
   const helpTexts = buildHelpText(helpText, errors)
+  const firstSelectableDate = fromISOToDate(minDate)
   useOutsideClick(pickerRef, () => withInput && close())
 
   const cssClasses = classNames('date-picker', variant, className, {
@@ -99,6 +102,8 @@ export function DateSinglePicker({
           mode="single"
           selected={selected}
           onSelect={selectDate}
+          disabled={firstSelectableDate && { before: firstSelectableDate }}
+          startMonth={firstSelectableDate}
           footer={
             <Footer
               lng={lng}
