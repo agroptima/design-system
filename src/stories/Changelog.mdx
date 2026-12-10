@@ -4,6 +4,12 @@ import { Meta } from "@storybook/addon-docs/blocks";
 
 # Changelog
 
+## 2.0.16
+
+* Add a clear button to `DateSinglePicker` and `DateRangePicker` with `withInput`. It replaces the arrow icon when a date is selected and behaves like the `Select` one: it is also shown on `required` fields and it is not reachable with the Tab key. Clearing calls `onSelect` with an empty value (`''` or `{ from: '', to: '' }`). An empty `DateRangePicker` input now shows its placeholder instead of ` - `.
+* Remove `name` from the visible input of `DateRangePicker`, so forms no longer submit the field twice (the second time with the dates formatted for the locale).
+* Fix the value submitted by `DateRangePicker` forms: it was always `[object Object] - [object Object]` and now it is the selected range in ISO format (`2025-01-12 - 2025-01-20`), or an empty string when no date is selected.
+
 ## 2.0.14
 
 * Closed `Popover` content kept mounted with `keepMounted` is now `inert` instead of `aria-hidden`, so a focused option no longer triggers the browser's "Blocked aria-hidden" warning and the content is also removed from the tab order.

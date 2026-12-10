@@ -23,6 +23,8 @@ export const translations: Translation = {
     selectedRangeOfDates: 'Selected dates range: from ${from} to ${to}',
     singlePlaceholder: 'mm/dd/yyyy',
     rangePlaceholder: 'mm/dd/yyyy - mm/dd/yyyy',
+    clearDate: 'Clear date',
+    clearDates: 'Clear dates',
   },
   es: {
     pickDate: 'Selecciona una fecha o un rango de fechas',
@@ -30,5 +32,7 @@ export const translations: Translation = {
     selectedRangeOfDates: 'Rango de fechas seleccionado: desde ${from} a ${to}',
     singlePlaceholder: 'dd/mm/yyyy',
     rangePlaceholder: 'dd/mm/yyyy - dd/mm/yyyy',
+    clearDate: 'Borrar fecha',
+    clearDates: 'Borrar fechas',
   },
 }
