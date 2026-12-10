@@ -11,6 +11,7 @@ import {
   fromDateToISOString,
   fromISOToDate,
 } from '../../utils/dateHelpers'
+import { IconButton } from '../Button'
 import { Input } from '../Input'
 import { availableLocales, type Locale, translations } from './translations'
 
@@ -65,6 +66,11 @@ export function DateSinglePicker({
     onSelect?.(fromDateToISOString(date))
   }
 
+  function clearDate(event: React.MouseEvent) {
+    event.stopPropagation()
+    selectDate(undefined)
+  }
+
   return (
     <div className={cssClasses} ref={pickerRef}>
       <Input
@@ -78,7 +84,20 @@ export function DateSinglePicker({
           <Input
             type="text"
             label={label}
-            rightIcon={isOpen ? 'AngleUp' : 'AngleDown'}
+            rightIcon={selected ? undefined : isOpen ? 'AngleUp' : 'AngleDown'}
+            suffix={
+              selected && (
+                <IconButton
+                  type="button"
+                  tabIndex={-1}
+                  size="3"
+                  icon="Close"
+                  className="clear-button"
+                  accessibilityLabel={translations[lng].clearDate}
+                  onClick={clearDate}
+                />
+              )
+            }
             value={formatDatePickerFooterDate(selected, lng as string)}
             icon="Calendar"
             placeholder={translations[lng].singlePlaceholder}

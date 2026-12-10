@@ -1,6 +1,6 @@
 import 'react-day-picker/style.css'
 import './DatePicker.scss'
-import { type JSX, useState } from 'react'
+import React, { type JSX, useState } from 'react'
 import {
   type DateRange as DateRangeReactDayPicker,
   DayPicker,
@@ -12,6 +12,7 @@ import {
   fromDateToISOString,
   fromISOToDate,
 } from '../../utils/dateHelpers'
+import { IconButton } from '../Button'
 import { Input } from '../Input'
 import { availableLocales, type Locale, translations } from './translations'
 
@@ -78,12 +79,20 @@ export function DateRangePicker({
     onSelect?.(toDateRangeISO(selectedDateRange))
   }
 
+  function clearDates(event: React.MouseEvent) {
+    event.stopPropagation()
+    selectDate(undefined)
+  }
+
+  const isEmpty = !selected.from && !selected.to
+  const selectedISO = toDateRangeISO(selected)
+
   return (
     <div className={cssClasses}>
       <Input
         type="hidden"
         label=""
-        value={`${toDateRangeISO(selected)} - ${toDateRangeISO(selected)}`}
+        value={isEmpty ? '' : `${selectedISO.from} - ${selectedISO.to}`}
         name={name}
       />
       {withInput && (
@@ -91,10 +100,26 @@ export function DateRangePicker({
           <Input
             type="text"
             label={label}
-            rightIcon={isOpen ? 'AngleUp' : 'AngleDown'}
-            value={`${formatDatePickerFooterDate(selected.from, lng as string)} - ${formatDatePickerFooterDate(selected.to, lng as string)}`}
+            rightIcon={isEmpty ? (isOpen ? 'AngleUp' : 'AngleDown') : undefined}
+            suffix={
+              !isEmpty && (
+                <IconButton
+                  type="button"
+                  tabIndex={-1}
+                  size="3"
+                  icon="Close"
+                  className="clear-button"
+                  accessibilityLabel={translations[lng].clearDates}
+                  onClick={clearDates}
+                />
+              )
+            }
+            value={
+              isEmpty
+                ? ''
+                : `${formatDatePickerFooterDate(selected.from, lng as string)} - ${formatDatePickerFooterDate(selected.to, lng as string)}`
+            }
             icon="Calendar"
-            name={name}
             placeholder={translations[lng].rangePlaceholder}
             required={required}
             readOnly
