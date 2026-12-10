@@ -1,6 +1,6 @@
 import React from 'react'
 import { classNames } from '../../utils/classNames'
-import { HelpText } from '../HelpText'
+import { HelpText, type HelpTextVariant } from '../HelpText'
 import { Label } from '../Label'
 import { RadioItem } from './RadioItem'
 
@@ -22,6 +22,7 @@ export interface RadioGroupProps {
   disabled?: boolean
   variant?: Variant
   helpText?: string
+  helpTextVariant?: HelpTextVariant
   onChange?: (value: string) => void
 }
 
@@ -31,6 +32,7 @@ export function RadioGroup({
   label,
   defaultValue,
   helpText,
+  helpTextVariant,
   errors = [],
   className,
   required = false,
@@ -62,7 +64,7 @@ export function RadioGroup({
           />
         ))}
       </fieldset>
-      <HelpText helpText={helpText} errors={errors} />
+      <HelpText helpText={helpText} errors={errors} variant={helpTextVariant} />
     </div>
   )
 }

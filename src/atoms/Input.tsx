@@ -2,7 +2,7 @@ import './Input.scss'
 import React, { useState } from 'react'
 import { classNames } from '../utils/classNames'
 import { IconButton } from './Button'
-import { HelpText } from './HelpText'
+import { HelpText, type HelpTextVariant } from './HelpText'
 import type { IconType } from './Icon'
 import { Icon } from './Icon'
 import { Label } from './Label'
@@ -15,6 +15,7 @@ export interface InputProps extends React.ComponentPropsWithRef<'input'> {
   hideLabel?: boolean
   icon?: IconType
   helpText?: string
+  helpTextVariant?: HelpTextVariant
   variant?: InputVariant
   id?: string
   suffix?: React.ReactNode
@@ -33,6 +34,7 @@ export function Input({
   hideLabel = false,
   icon,
   helpText,
+  helpTextVariant,
   variant = 'primary',
   disabled,
   type = 'text',
@@ -121,7 +123,7 @@ export function Input({
           />
         )}
       </div>
-      <HelpText helpText={helpText} errors={errors} />
+      <HelpText helpText={helpText} errors={errors} variant={helpTextVariant} />
     </div>
   )
 }

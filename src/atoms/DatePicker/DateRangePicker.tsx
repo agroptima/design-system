@@ -12,6 +12,7 @@ import {
   fromDateToISOString,
   fromISOToDate,
 } from '../../utils/dateHelpers'
+import type { HelpTextVariant } from '../HelpText'
 import { Input } from '../Input'
 import { availableLocales, type Locale, translations } from './translations'
 
@@ -28,6 +29,7 @@ export type DateRangePickerProps = {
   label?: string
   name?: string
   helpText?: string
+  helpTextVariant?: HelpTextVariant
   errors?: string[]
   fullWidth?: boolean
 }
@@ -49,6 +51,7 @@ export function DateRangePicker({
   label = 'Date',
   errors,
   helpText,
+  helpTextVariant,
   fullWidth = false,
 }: DateRangePickerProps): JSX.Element {
   const cssClasses = classNames('date-picker', variant, className, {
@@ -96,6 +99,9 @@ export function DateRangePicker({
             icon="Calendar"
             name={name}
             placeholder={translations[lng].rangePlaceholder}
+            helpText={helpText}
+            helpTextVariant={helpTextVariant}
+            errors={errors}
             required={required}
             readOnly
           />

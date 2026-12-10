@@ -44,6 +44,7 @@ export function Select({
   errors,
   onChange = () => {},
   helpText,
+  helpTextVariant,
   defaultValue,
   isSearchable = false,
   disabled = false,
@@ -88,6 +89,7 @@ export function Select({
       selectRef={selectRef}
       identifier={identifier}
       helpText={helpText}
+      helpTextVariant={helpTextVariant}
       hideLabel={hideLabel}
       fullWidth={fullWidth}
       className={className}

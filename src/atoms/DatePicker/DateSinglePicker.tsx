@@ -11,6 +11,7 @@ import {
   fromDateToISOString,
   fromISOToDate,
 } from '../../utils/dateHelpers'
+import type { HelpTextVariant } from '../HelpText'
 import { Input } from '../Input'
 import { availableLocales, type Locale, translations } from './translations'
 
@@ -27,6 +28,7 @@ export type DateSinglePickerProps = {
   withInput?: boolean
   label?: string
   helpText?: string
+  helpTextVariant?: HelpTextVariant
   errors?: string[]
   fullWidth?: boolean
 }
@@ -43,6 +45,7 @@ export function DateSinglePicker({
   label = 'Date',
   errors,
   helpText,
+  helpTextVariant,
   fullWidth = false,
 }: DateSinglePickerProps): JSX.Element {
   const { isOpen, close, toggle } = useOpen(!withInput)
@@ -83,6 +86,7 @@ export function DateSinglePicker({
             icon="Calendar"
             placeholder={translations[lng].singlePlaceholder}
             helpText={helpText}
+            helpTextVariant={helpTextVariant}
             errors={errors}
             required={required}
             readOnly

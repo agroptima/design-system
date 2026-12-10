@@ -50,6 +50,13 @@ const meta = {
         default: 'Date',
       },
     },
+    helpText: {
+      description: 'Optional help text shown below the input',
+    },
+    helpTextVariant: {
+      description:
+        'Optional help text variant that renders its icon before the help text (only with `withInput`). Ignored when there are errors',
+    },
     fullWidth: {
       description:
         'Makes the DateSinglePicker take the full width of the container',
