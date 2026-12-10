@@ -22,6 +22,7 @@ export function LoadMoreMilestonesButton({
   title,
   disabled,
   leftIcon,
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
   prefetch = false,
   ...props
 }: LoadMoreMilestonesButtonProps): React.JSX.Element {

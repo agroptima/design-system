@@ -97,7 +97,7 @@ Super Nintendo come out."
       </div>
     </Drawer>
   ),
-} as unknown as Story
+}
 
 export const TimelineWithLinksDrawer: Story = {
   render: () => (
@@ -162,4 +162,4 @@ Super Nintendo come out."
       </div>
     </Drawer>
   ),
-} as unknown as Story
+}

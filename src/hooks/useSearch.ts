@@ -1,8 +1,11 @@
 import { useState } from 'react'
 import { normalizeSearch } from '../utils/normalizeSearch'
 
-export function useSearch(items: any[], key: string) {
-  const [findItems, setFindItems] = useState<any[]>(items)
+export function useSearch<K extends string, T extends Record<K, string>>(
+  items: T[],
+  key: K,
+) {
+  const [findItems, setFindItems] = useState<T[]>(items)
 
   function search(term: string) {
     const filteredList = items.filter((option) => {

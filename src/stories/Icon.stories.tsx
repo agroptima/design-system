@@ -1,7 +1,6 @@
 import type { StoryObj } from '@storybook/nextjs'
 import { ActionsMenu } from '../atoms/ActionsMenu'
-import { Badge } from '../atoms/Badge'
-import { Button, IconButton } from '../atoms/Button'
+import { Button } from '../atoms/Button'
 import { Icon } from '../atoms/Icon'
 
 const meta = {
