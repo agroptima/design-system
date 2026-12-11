@@ -40,6 +40,7 @@ import Filter from './filter.svg'
 import Import from './import.svg'
 import Improvements from './improvements.svg'
 import Info from './info.svg'
+import Integrations from './integrations.svg'
 import Inventory from './inventory.svg'
 import Invoice from './invoice.svg'
 import Link from './link.svg'
@@ -121,6 +122,7 @@ export const icons = {
   Import,
   Improvements,
   Info,
+  Integrations,
   Inventory,
   Invoice,
   Link,
