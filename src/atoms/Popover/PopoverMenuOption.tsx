@@ -24,6 +24,7 @@ export function PopoverMenuOption({
   disabled,
   active,
   leftIcon,
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
   prefetch = false,
   iconVariant = 'primary',
   ...props

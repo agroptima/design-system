@@ -138,4 +138,4 @@ export const WithLink: Story = {
       Do you like <NextLink href="link.com">videogames</NextLink>?
     </Checkbox>
   ),
-} as unknown as Story
+}

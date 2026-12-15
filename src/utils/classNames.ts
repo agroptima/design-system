@@ -1,4 +1,4 @@
-type classNameProp = string | { [key: string]: any } | undefined
+type classNameProp = string | Record<string, unknown> | undefined
 
 export const classNames = (...classNames: classNameProp[]): string => {
   const resultClasses: string[] = []

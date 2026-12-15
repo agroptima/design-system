@@ -8,7 +8,7 @@ function useOutsideClick(
   useEffect(() => {
     function handleClickOutside(event: MouseEvent) {
       const target = event.target as Node
-      if (!target || !target.isConnected) return
+      if (!target?.isConnected) return
 
       const isOutside = ref.current && !ref.current.contains(target)
       if (isOutside) {
