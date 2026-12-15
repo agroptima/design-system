@@ -74,6 +74,12 @@ describe('Icon', () => {
 
       expect(getByRole('img')).toHaveAttribute('aria-label', 'PriceList')
     })
+
+    it('renders the Integrations icon', () => {
+      const { getByRole } = render(<Icon name="Integrations" />)
+
+      expect(getByRole('img')).toHaveAttribute('aria-label', 'Integrations')
+    })
   })
 
   describe('Visibility control', () => {

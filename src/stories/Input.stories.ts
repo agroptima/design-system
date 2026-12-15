@@ -40,6 +40,10 @@ const meta = {
     helpText: {
       description: 'Optional help text',
     },
+    helpTextVariant: {
+      description:
+        'Optional help text variant that renders its icon before the help text. Ignored when there are errors',
+    },
     name: {
       description: 'Input name property',
     },

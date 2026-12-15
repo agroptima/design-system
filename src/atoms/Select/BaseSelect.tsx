@@ -1,7 +1,7 @@
 import './Select.scss'
 import React, { type RefObject } from 'react'
 import { classNames } from '../../utils/classNames'
-import { HelpText } from '../HelpText/HelpText'
+import { HelpText, type HelpTextVariant } from '../HelpText/HelpText'
 import { Label } from '../Label'
 
 export type Variant = 'primary'
@@ -14,6 +14,7 @@ type InputPropsWithoutOnChange = Omit<
 export interface BaseSelectProps extends InputPropsWithoutOnChange {
   identifier?: string
   helpText?: string
+  helpTextVariant?: HelpTextVariant
   errors?: string[]
   placeholder?: string
   label: string
@@ -31,6 +32,7 @@ export interface BaseSelectProps extends InputPropsWithoutOnChange {
 export function BaseSelect({
   identifier,
   helpText,
+  helpTextVariant,
   errors,
   label,
   children,
@@ -60,7 +62,7 @@ export function BaseSelect({
         </Label>
       )}
       {children}
-      <HelpText helpText={helpText} errors={errors} />
+      <HelpText helpText={helpText} errors={errors} variant={helpTextVariant} />
     </div>
   )
 }

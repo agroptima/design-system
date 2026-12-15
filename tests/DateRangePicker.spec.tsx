@@ -1,4 +1,4 @@
-import { render } from '@testing-library/react'
+import { fireEvent, render } from '@testing-library/react'
 import React from 'react'
 import { DateRangePicker } from '../src/atoms/DatePicker/DateRangePicker'
 
@@ -56,5 +56,66 @@ describe('DateRangePicker', () => {
     )
 
     expect(getByRole('textbox')).toHaveValue('3/2/2025 - 10/2/2025')
+  })
+
+  it('clears the selected range with the clear button', () => {
+    const onSelect = jest.fn()
+    const { getByRole, queryByRole } = render(
+      <DateRangePicker
+        defaultValue={{ from: '2025-01-12', to: '2025-01-20' }}
+        onSelect={onSelect}
+        lng={'es'}
+        withInput
+      />,
+    )
+
+    fireEvent.click(getByRole('button', { name: 'Borrar fechas' }))
+
+    expect(onSelect).toHaveBeenCalledWith({ from: '', to: '' })
+    expect(getByRole('textbox')).toHaveValue('')
+    expect(
+      queryByRole('button', { name: 'Borrar fechas' }),
+    ).not.toBeInTheDocument()
+    expect(queryByRole('grid')).not.toBeInTheDocument()
+  })
+
+  it('does not render the clear button without a selected range', () => {
+    const { getByRole, queryByRole } = render(
+      <DateRangePicker lng={'es'} withInput />,
+    )
+
+    expect(getByRole('textbox')).toHaveValue('')
+    expect(
+      queryByRole('button', { name: 'Borrar fechas' }),
+    ).not.toBeInTheDocument()
+  })
+
+  it('submits a single form field with the selected range in ISO format', () => {
+    const { container } = render(
+      <form>
+        <DateRangePicker
+          defaultValue={{ from: '2025-01-12', to: '2025-01-20' }}
+          lng={'es'}
+          name="period"
+          withInput
+        />
+      </form>,
+    )
+
+    const formData = new FormData(container.querySelector('form')!)
+
+    expect(formData.getAll('period')).toEqual(['2025-01-12 - 2025-01-20'])
+  })
+
+  it('submits an empty value without a selected range', () => {
+    const { container } = render(
+      <form>
+        <DateRangePicker lng={'es'} name="period" withInput />
+      </form>,
+    )
+
+    const formData = new FormData(container.querySelector('form')!)
+
+    expect(formData.getAll('period')).toEqual([''])
   })
 })
