@@ -1,0 +1,21 @@
+{
+  "components": {
+    "design-system-atoms-tabmenu": {
+      "id": "design-system-atoms-tabmenu",
+      "name": "TabMenu",
+      "path": "./src/stories/TabMenu.stories.tsx",
+      "import": "import { TabLink, TabMenu } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-tabmenu--tabs": {
+          "id": "design-system-atoms-tabmenu--tabs",
+          "name": "Tabs",
+          "snippet": "const Tabs = () => (\n  <TabMenu>\n    <TabLink title=\"Videogames\" href=\"some-link\" />\n    <TabLink title=\"Books\" href=\"some-link\" isActive />\n    <TabLink title=\"Cinema\" href=\"some-link\" />\n    <TabLink title=\"Graphic Novels\" href=\"some-link\" disabled />\n  </TabMenu>\n);",
+          "template": [
+            "const Tabs = () => (\n  <TabMenu>\n    <TabLink title=\"Videogames\" href=\"some-link\" />\n    <TabLink title=\"Books\" href=\"some-link\" isActive />\n    <TabLink title=\"Cinema\" href=\"some-link\" />\n    <TabLink title=\"Graphic Novels\" href=\"some-link\" disabled />\n  </TabMenu>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

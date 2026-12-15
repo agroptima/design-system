@@ -1,0 +1,854 @@
+{
+  "components": {
+    "design-system-atoms-card": {
+      "id": "design-system-atoms-card",
+      "path": "./src/stories/Card.stories.tsx",
+      "name": "Card",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Card",
+        "exportName": "Card",
+        "filePath": "src/atoms/Card/index.ts",
+        "props": {
+          "visible": {
+            "name": "visible",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/atoms/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/atoms/Card/Card.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/atoms/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/atoms/Card/Card.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/atoms/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/atoms/Card/Card.tsx"
+              }
+            ]
+          },
+          "layout": {
+            "name": "layout",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"product\" | \"line\"",
+              "value": [
+                {
+                  "value": "\"product\""
+                },
+                {
+                  "value": "\"line\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'product'"
+            },
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/atoms/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/atoms/Card/Card.tsx"
+              }
+            ]
+          },
+          "isDisabled": {
+            "name": "isDisabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/atoms/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/atoms/Card/Card.tsx"
+              }
+            ]
+          },
+          "isActive": {
+            "name": "isActive",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/atoms/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/atoms/Card/Card.tsx"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/atoms/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/atoms/Card/Card.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Optional event handler for when Link is clicked.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/atoms/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/atoms/Card/Card.tsx"
+              }
+            ]
+          },
+          "role": {
+            "name": "role",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/atoms/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/atoms/Card/Card.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/atoms/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/atoms/Card/Card.tsx"
+              }
+            ]
+          },
+          "href": {
+            "name": "href",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/atoms/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/atoms/Card/Card.tsx"
+              }
+            ]
+          },
+          "as": {
+            "name": "as",
+            "required": false,
+            "type": {
+              "name": "Url | undefined"
+            },
+            "description": "Optional decorator for the path that will be shown in the browser URL bar. Before Next.js 9.5.3 this was used for dynamic routes, check our [previous docs](https://github.com/vercel/next.js/blob/v9.5.2/docs/api-reference/next/link.md#dynamic-routes) to see how it worked. Note: when this path differs from the one provided in `href` the previous `href`/`as` behavior is used as shown in the [previous docs](https://github.com/vercel/next.js/blob/v9.5.2/docs/api-reference/next/link.md#dynamic-routes).",
+            "defaultValue": null,
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          },
+          "replace": {
+            "name": "replace",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Replace the current `history` state instead of adding a new url into the stack.",
+            "defaultValue": {
+              "value": "`false`"
+            },
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          },
+          "scroll": {
+            "name": "scroll",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether to override the default scroll behavior",
+            "defaultValue": {
+              "value": "`true`"
+            },
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          },
+          "shallow": {
+            "name": "shallow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Update the path of the current page without rerunning [`getStaticProps`](https://nextjs.org/docs/pages/building-your-application/data-fetching/get-static-props), [`getServerSideProps`](https://nextjs.org/docs/pages/building-your-application/data-fetching/get-server-side-props) or [`getInitialProps`](/docs/pages/api-reference/functions/get-initial-props).",
+            "defaultValue": {
+              "value": "`false`"
+            },
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          },
+          "passHref": {
+            "name": "passHref",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Forces `Link` to send the `href` property to its child.",
+            "defaultValue": {
+              "value": "`false`"
+            },
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          },
+          "prefetch": {
+            "name": "prefetch",
+            "required": false,
+            "type": {
+              "name": "boolean | \"auto\" | null | undefined"
+            },
+            "description": "Prefetch the page in the background.\nAny `<Link />` that is in the viewport (initially or through scroll) will be prefetched.\nPrefetch can be disabled by passing `prefetch={false}`. Prefetching is only enabled in production.\n\nIn App Router:\n- \"auto\", null, undefined (default): For statically generated pages, this will prefetch the full React Server Component data. For dynamic pages, this will prefetch up to the nearest route segment with a [`loading.js`](https://nextjs.org/docs/app/api-reference/file-conventions/loading) file. If there is no loading file, it will not fetch the full tree to avoid fetching too much data.\n- `true`: This will prefetch the full React Server Component data for all route segments, regardless of whether they contain a segment with `loading.js`.\n- `false`: This will not prefetch any data, even on hover.\n\nIn Pages Router:\n- `true` (default): The full route & its data will be prefetched.\n- `false`: Prefetching will not happen when entering the viewport, but will still happen on hover.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          },
+          "locale": {
+            "name": "locale",
+            "required": false,
+            "type": {
+              "name": "string | false | undefined"
+            },
+            "description": "The active locale is automatically prepended. `locale` allows for providing a different locale.\nWhen `false` `href` has to include the locale as the default behavior is disabled.\nNote: This is only available in the Pages Router.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          },
+          "legacyBehavior": {
+            "name": "legacyBehavior",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Enable legacy link behavior.",
+            "defaultValue": {
+              "value": "`false`"
+            },
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          },
+          "onMouseEnter": {
+            "name": "onMouseEnter",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<HTMLAnchorElement>"
+            },
+            "description": "Optional event handler for when the mouse pointer is moved onto Link",
+            "defaultValue": null,
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          },
+          "onTouchStart": {
+            "name": "onTouchStart",
+            "required": false,
+            "type": {
+              "name": "TouchEventHandler<HTMLAnchorElement>"
+            },
+            "description": "Optional event handler for when Link is touched.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          },
+          "onNavigate": {
+            "name": "onNavigate",
+            "required": false,
+            "type": {
+              "name": "OnNavigateEventHandler"
+            },
+            "description": "Optional event handler for when the `<Link>` is navigated.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          },
+          "transitionTypes": {
+            "name": "transitionTypes",
+            "required": false,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "Transition types to apply when navigating. These types are passed to\n[`React.addTransitionType`](https://react.dev/reference/react/addTransitionType)\ninside the navigation transition, enabling\n[`<ViewTransition>`](https://react.dev/reference/react/ViewTransition) components\nto apply different animations based on the type of navigation.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "visible": {
+          "name": "visible",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"primary\"",
+            "name": "enum",
+            "value": [
+              "primary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "layout": {
+          "name": "layout",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"product\" | \"line\"",
+            "name": "enum",
+            "value": [
+              "product",
+              "line"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"product\" | \"line\""
+            },
+            "defaultValue": {
+              "summary": "'product'"
+            }
+          }
+        },
+        "isDisabled": {
+          "name": "isDisabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "isActive": {
+          "name": "isActive",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "Optional event handler for when Link is clicked.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "role": {
+          "name": "role",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "href": {
+          "name": "href",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "as": {
+          "name": "as",
+          "description": "Optional decorator for the path that will be shown in the browser URL bar. Before Next.js 9.5.3 this was used for dynamic routes, check our [previous docs](https://github.com/vercel/next.js/blob/v9.5.2/docs/api-reference/next/link.md#dynamic-routes) to see how it worked. Note: when this path differs from the one provided in `href` the previous `href`/`as` behavior is used as shown in the [previous docs](https://github.com/vercel/next.js/blob/v9.5.2/docs/api-reference/next/link.md#dynamic-routes).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Url | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Url | undefined"
+            }
+          }
+        },
+        "replace": {
+          "name": "replace",
+          "description": "Replace the current `history` state instead of adding a new url into the stack.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "`false`"
+            }
+          }
+        },
+        "scroll": {
+          "name": "scroll",
+          "description": "Whether to override the default scroll behavior",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "`true`"
+            }
+          }
+        },
+        "shallow": {
+          "name": "shallow",
+          "description": "Update the path of the current page without rerunning [`getStaticProps`](https://nextjs.org/docs/pages/building-your-application/data-fetching/get-static-props), [`getServerSideProps`](https://nextjs.org/docs/pages/building-your-application/data-fetching/get-server-side-props) or [`getInitialProps`](/docs/pages/api-reference/functions/get-initial-props).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "`false`"
+            }
+          }
+        },
+        "passHref": {
+          "name": "passHref",
+          "description": "Forces `Link` to send the `href` property to its child.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "`false`"
+            }
+          }
+        },
+        "prefetch": {
+          "name": "prefetch",
+          "description": "Prefetch the page in the background.\nAny `<Link />` that is in the viewport (initially or through scroll) will be prefetched.\nPrefetch can be disabled by passing `prefetch={false}`. Prefetching is only enabled in production.\n\nIn App Router:\n- \"auto\", null, undefined (default): For statically generated pages, this will prefetch the full React Server Component data. For dynamic pages, this will prefetch up to the nearest route segment with a [`loading.js`](https://nextjs.org/docs/app/api-reference/file-conventions/loading) file. If there is no loading file, it will not fetch the full tree to avoid fetching too much data.\n- `true`: This will prefetch the full React Server Component data for all route segments, regardless of whether they contain a segment with `loading.js`.\n- `false`: This will not prefetch any data, even on hover.\n\nIn Pages Router:\n- `true` (default): The full route & its data will be prefetched.\n- `false`: Prefetching will not happen when entering the viewport, but will still happen on hover.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"auto\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"auto\" | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "locale": {
+          "name": "locale",
+          "description": "The active locale is automatically prepended. `locale` allows for providing a different locale.\nWhen `false` `href` has to include the locale as the default behavior is disabled.\nNote: This is only available in the Pages Router.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | false | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | false | undefined"
+            }
+          }
+        },
+        "legacyBehavior": {
+          "name": "legacyBehavior",
+          "description": "Enable legacy link behavior.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "`false`"
+            }
+          }
+        },
+        "onMouseEnter": {
+          "name": "onMouseEnter",
+          "description": "Optional event handler for when the mouse pointer is moved onto Link",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<HTMLAnchorElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<HTMLAnchorElement>"
+            }
+          }
+        },
+        "onTouchStart": {
+          "name": "onTouchStart",
+          "description": "Optional event handler for when Link is touched.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TouchEventHandler<HTMLAnchorElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "TouchEventHandler<HTMLAnchorElement>"
+            }
+          }
+        },
+        "onNavigate": {
+          "name": "onNavigate",
+          "description": "Optional event handler for when the `<Link>` is navigated.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "OnNavigateEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "OnNavigateEventHandler"
+            }
+          }
+        },
+        "transitionTypes": {
+          "name": "transitionTypes",
+          "description": "Transition types to apply when navigating. These types are passed to\n[`React.addTransitionType`](https://react.dev/reference/react/addTransitionType)\ninside the navigation transition, enabling\n[`<ViewTransition>`](https://react.dev/reference/react/ViewTransition) components\nto apply different animations based on the type of navigation.",
+          "type": {
+            "required": false,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

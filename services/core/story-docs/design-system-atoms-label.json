@@ -1,0 +1,102 @@
+{
+  "components": {
+    "design-system-atoms-label": {
+      "id": "design-system-atoms-label",
+      "name": "Label",
+      "path": "./src/stories/Label.stories.ts",
+      "import": "import { Label } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-label--default": {
+          "id": "design-system-atoms-label--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Label>Label text</Label>;",
+          "template": [
+            "const Default = () => <Label",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Label text"
+            },
+            "</Label>;"
+          ]
+        },
+        "design-system-atoms-label--with-required": {
+          "id": "design-system-atoms-label--with-required",
+          "name": "With Required",
+          "snippet": "const WithRequired = () => <Label required>Label text</Label>;",
+          "template": [
+            "const WithRequired = () => <Label",
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": " required",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "required",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Label text"
+            },
+            "</Label>;"
+          ]
+        },
+        "design-system-atoms-label--with-disabled": {
+          "id": "design-system-atoms-label--with-disabled",
+          "name": "With Disabled",
+          "snippet": "const WithDisabled = () => <Label disabled>Label text</Label>;",
+          "template": [
+            "const WithDisabled = () => <Label",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Label text"
+            },
+            "</Label>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

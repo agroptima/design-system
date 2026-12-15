@@ -1,0 +1,66 @@
+{
+  "components": {
+    "design-system-atoms-menu": {
+      "id": "design-system-atoms-menu",
+      "path": "./src/stories/Menu.stories.tsx",
+      "name": "Menu",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Menu",
+        "exportName": "Menu",
+        "filePath": "src/atoms/Menu/index.ts",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "MenuProps",
+              "fileName": "src/atoms/Menu/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "MenuProps",
+                "fileName": "src/atoms/Menu/Menu.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"primary\"",
+            "name": "enum",
+            "value": [
+              "primary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

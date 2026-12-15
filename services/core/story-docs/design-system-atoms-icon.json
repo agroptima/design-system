@@ -1,0 +1,45 @@
+{
+  "components": {
+    "design-system-atoms-icon": {
+      "id": "design-system-atoms-icon",
+      "name": "Icon",
+      "path": "./src/stories/Icon.stories.tsx",
+      "import": "import { ActionsMenu, Button, Icon } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-icon--decorative-adjacent-text": {
+          "id": "design-system-atoms-icon--decorative-adjacent-text",
+          "name": "Decorative (with adjacent text)",
+          "snippet": "const DecorativeAdjacentText = () => (\n  <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>\n    <Icon name=\"Check\" decorative variant=\"primary\" />\n    <span>Task completed</span>\n  </div>\n);",
+          "template": [
+            "const DecorativeAdjacentText = () => (\n  <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>\n    <Icon name=\"Check\" decorative variant=\"primary\" />\n    <span>Task completed</span>\n  </div>\n);"
+          ]
+        },
+        "design-system-atoms-icon--decorative-label-text": {
+          "id": "design-system-atoms-icon--decorative-label-text",
+          "name": "Decorative (in button with label)",
+          "snippet": "const DecorativeLabelText = () => (\n  <Button\n    label=\"Delete item\"\n    leftIcon=\"Delete\"\n    accessibilityLabel=\"Delete item\"\n    variant=\"primary\"\n  />\n);",
+          "template": [
+            "const DecorativeLabelText = () => (\n  <Button\n    label=\"Delete item\"\n    leftIcon=\"Delete\"\n    accessibilityLabel=\"Delete item\"\n    variant=\"primary\"\n  />\n);"
+          ]
+        },
+        "design-system-atoms-icon--informative-standalone": {
+          "id": "design-system-atoms-icon--informative-standalone",
+          "name": "Informative (standalone)",
+          "snippet": "const InformativeStandalone = () => <ActionsMenu accessibilityLabel=\"More options menu\" />;",
+          "template": [
+            "const InformativeStandalone = () => <ActionsMenu accessibilityLabel=\"More options menu\" />;"
+          ]
+        },
+        "design-system-atoms-icon--informative-control-state": {
+          "id": "design-system-atoms-icon--informative-control-state",
+          "name": "Informative (provide information to action)",
+          "snippet": "const InformativeControlState = () => (\n  <Button\n    label=\"Products\"\n    leftIcon=\"Add\"\n    accessibilityLabel=\"Add new product\"\n    variant=\"primary\"\n  />\n);",
+          "template": [
+            "const InformativeControlState = () => (\n  <Button\n    label=\"Products\"\n    leftIcon=\"Add\"\n    accessibilityLabel=\"Add new product\"\n    variant=\"primary\"\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

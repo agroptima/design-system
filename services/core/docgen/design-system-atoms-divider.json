@@ -1,0 +1,878 @@
+{
+  "components": {
+    "design-system-atoms-divider": {
+      "id": "design-system-atoms-divider",
+      "path": "./src/stories/Divider.stories.tsx",
+      "name": "Divider",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Divider",
+        "exportName": "Divider",
+        "filePath": "src/atoms/Divider.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DividerProps",
+              "fileName": "src/atoms/Divider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DividerProps",
+                "fileName": "src/atoms/Divider.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "DividerProps",
+              "fileName": "src/atoms/Divider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DividerProps",
+                "fileName": "src/atoms/Divider.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"Line\" | \"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\"",
+              "value": [
+                {
+                  "value": "\"Line\""
+                },
+                {
+                  "value": "\"Add\""
+                },
+                {
+                  "value": "\"AddCircle\""
+                },
+                {
+                  "value": "\"AngleDown\""
+                },
+                {
+                  "value": "\"AngleLeft\""
+                },
+                {
+                  "value": "\"AngleRight\""
+                },
+                {
+                  "value": "\"AngleUp\""
+                },
+                {
+                  "value": "\"ArrowBack\""
+                },
+                {
+                  "value": "\"Calendar\""
+                },
+                {
+                  "value": "\"ChangePassword\""
+                },
+                {
+                  "value": "\"ChangeStatus\""
+                },
+                {
+                  "value": "\"Charge\""
+                },
+                {
+                  "value": "\"Check\""
+                },
+                {
+                  "value": "\"CheckboxActive\""
+                },
+                {
+                  "value": "\"CheckboxInactive\""
+                },
+                {
+                  "value": "\"CheckboxIndeterminate\""
+                },
+                {
+                  "value": "\"ClassicView\""
+                },
+                {
+                  "value": "\"Client\""
+                },
+                {
+                  "value": "\"Close\""
+                },
+                {
+                  "value": "\"CloseOrder\""
+                },
+                {
+                  "value": "\"Comment\""
+                },
+                {
+                  "value": "\"Connect\""
+                },
+                {
+                  "value": "\"CreditCard\""
+                },
+                {
+                  "value": "\"CreditNote\""
+                },
+                {
+                  "value": "\"Delete\""
+                },
+                {
+                  "value": "\"Delivery\""
+                },
+                {
+                  "value": "\"DeliveryNote\""
+                },
+                {
+                  "value": "\"Discount\""
+                },
+                {
+                  "value": "\"Done\""
+                },
+                {
+                  "value": "\"DoubleArrowLeft\""
+                },
+                {
+                  "value": "\"DoubleArrowRight\""
+                },
+                {
+                  "value": "\"Download\""
+                },
+                {
+                  "value": "\"Duplicate\""
+                },
+                {
+                  "value": "\"Edit\""
+                },
+                {
+                  "value": "\"EditColumns\""
+                },
+                {
+                  "value": "\"ElectronicInvoice\""
+                },
+                {
+                  "value": "\"EmptyState\""
+                },
+                {
+                  "value": "\"Error\""
+                },
+                {
+                  "value": "\"Export\""
+                },
+                {
+                  "value": "\"Filter\""
+                },
+                {
+                  "value": "\"Import\""
+                },
+                {
+                  "value": "\"Improvements\""
+                },
+                {
+                  "value": "\"Info\""
+                },
+                {
+                  "value": "\"Integrations\""
+                },
+                {
+                  "value": "\"Inventory\""
+                },
+                {
+                  "value": "\"Invoice\""
+                },
+                {
+                  "value": "\"Link\""
+                },
+                {
+                  "value": "\"Loading\""
+                },
+                {
+                  "value": "\"Logout\""
+                },
+                {
+                  "value": "\"Minus\""
+                },
+                {
+                  "value": "\"More\""
+                },
+                {
+                  "value": "\"NewView\""
+                },
+                {
+                  "value": "\"Notification\""
+                },
+                {
+                  "value": "\"Orders\""
+                },
+                {
+                  "value": "\"PDF\""
+                },
+                {
+                  "value": "\"Picture\""
+                },
+                {
+                  "value": "\"Power\""
+                },
+                {
+                  "value": "\"PriceList\""
+                },
+                {
+                  "value": "\"Product\""
+                },
+                {
+                  "value": "\"Reason\""
+                },
+                {
+                  "value": "\"Receivables\""
+                },
+                {
+                  "value": "\"ReopenOrder\""
+                },
+                {
+                  "value": "\"Reports\""
+                },
+                {
+                  "value": "\"ResendEmail\""
+                },
+                {
+                  "value": "\"ReturnDeliveryNote\""
+                },
+                {
+                  "value": "\"Salesman\""
+                },
+                {
+                  "value": "\"Scrap\""
+                },
+                {
+                  "value": "\"Search\""
+                },
+                {
+                  "value": "\"Series\""
+                },
+                {
+                  "value": "\"Settings\""
+                },
+                {
+                  "value": "\"Show\""
+                },
+                {
+                  "value": "\"ShowOff\""
+                },
+                {
+                  "value": "\"Sorter\""
+                },
+                {
+                  "value": "\"TaxRule\""
+                },
+                {
+                  "value": "\"TimelineCircleDefault\""
+                },
+                {
+                  "value": "\"TimelineCircleSelected\""
+                },
+                {
+                  "value": "\"Traceability\""
+                },
+                {
+                  "value": "\"Upload\""
+                },
+                {
+                  "value": "\"UserMenu\""
+                },
+                {
+                  "value": "\"ValidateInvoice\""
+                },
+                {
+                  "value": "\"Warning\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DividerProps",
+              "fileName": "src/atoms/Divider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DividerProps",
+                "fileName": "src/atoms/Divider.tsx"
+              }
+            ]
+          },
+          "iconButton": {
+            "name": "iconButton",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\"",
+              "value": [
+                {
+                  "value": "\"Add\""
+                },
+                {
+                  "value": "\"AddCircle\""
+                },
+                {
+                  "value": "\"AngleDown\""
+                },
+                {
+                  "value": "\"AngleLeft\""
+                },
+                {
+                  "value": "\"AngleRight\""
+                },
+                {
+                  "value": "\"AngleUp\""
+                },
+                {
+                  "value": "\"ArrowBack\""
+                },
+                {
+                  "value": "\"Calendar\""
+                },
+                {
+                  "value": "\"ChangePassword\""
+                },
+                {
+                  "value": "\"ChangeStatus\""
+                },
+                {
+                  "value": "\"Charge\""
+                },
+                {
+                  "value": "\"Check\""
+                },
+                {
+                  "value": "\"CheckboxActive\""
+                },
+                {
+                  "value": "\"CheckboxInactive\""
+                },
+                {
+                  "value": "\"CheckboxIndeterminate\""
+                },
+                {
+                  "value": "\"ClassicView\""
+                },
+                {
+                  "value": "\"Client\""
+                },
+                {
+                  "value": "\"Close\""
+                },
+                {
+                  "value": "\"CloseOrder\""
+                },
+                {
+                  "value": "\"Comment\""
+                },
+                {
+                  "value": "\"Connect\""
+                },
+                {
+                  "value": "\"CreditCard\""
+                },
+                {
+                  "value": "\"CreditNote\""
+                },
+                {
+                  "value": "\"Delete\""
+                },
+                {
+                  "value": "\"Delivery\""
+                },
+                {
+                  "value": "\"DeliveryNote\""
+                },
+                {
+                  "value": "\"Discount\""
+                },
+                {
+                  "value": "\"Done\""
+                },
+                {
+                  "value": "\"DoubleArrowLeft\""
+                },
+                {
+                  "value": "\"DoubleArrowRight\""
+                },
+                {
+                  "value": "\"Download\""
+                },
+                {
+                  "value": "\"Duplicate\""
+                },
+                {
+                  "value": "\"Edit\""
+                },
+                {
+                  "value": "\"EditColumns\""
+                },
+                {
+                  "value": "\"ElectronicInvoice\""
+                },
+                {
+                  "value": "\"EmptyState\""
+                },
+                {
+                  "value": "\"Error\""
+                },
+                {
+                  "value": "\"Export\""
+                },
+                {
+                  "value": "\"Filter\""
+                },
+                {
+                  "value": "\"Import\""
+                },
+                {
+                  "value": "\"Improvements\""
+                },
+                {
+                  "value": "\"Info\""
+                },
+                {
+                  "value": "\"Integrations\""
+                },
+                {
+                  "value": "\"Inventory\""
+                },
+                {
+                  "value": "\"Invoice\""
+                },
+                {
+                  "value": "\"Link\""
+                },
+                {
+                  "value": "\"Loading\""
+                },
+                {
+                  "value": "\"Logout\""
+                },
+                {
+                  "value": "\"Minus\""
+                },
+                {
+                  "value": "\"More\""
+                },
+                {
+                  "value": "\"NewView\""
+                },
+                {
+                  "value": "\"Notification\""
+                },
+                {
+                  "value": "\"Orders\""
+                },
+                {
+                  "value": "\"PDF\""
+                },
+                {
+                  "value": "\"Picture\""
+                },
+                {
+                  "value": "\"Power\""
+                },
+                {
+                  "value": "\"PriceList\""
+                },
+                {
+                  "value": "\"Product\""
+                },
+                {
+                  "value": "\"Reason\""
+                },
+                {
+                  "value": "\"Receivables\""
+                },
+                {
+                  "value": "\"ReopenOrder\""
+                },
+                {
+                  "value": "\"Reports\""
+                },
+                {
+                  "value": "\"ResendEmail\""
+                },
+                {
+                  "value": "\"ReturnDeliveryNote\""
+                },
+                {
+                  "value": "\"Salesman\""
+                },
+                {
+                  "value": "\"Scrap\""
+                },
+                {
+                  "value": "\"Search\""
+                },
+                {
+                  "value": "\"Series\""
+                },
+                {
+                  "value": "\"Settings\""
+                },
+                {
+                  "value": "\"Show\""
+                },
+                {
+                  "value": "\"ShowOff\""
+                },
+                {
+                  "value": "\"Sorter\""
+                },
+                {
+                  "value": "\"TaxRule\""
+                },
+                {
+                  "value": "\"TimelineCircleDefault\""
+                },
+                {
+                  "value": "\"TimelineCircleSelected\""
+                },
+                {
+                  "value": "\"Traceability\""
+                },
+                {
+                  "value": "\"Upload\""
+                },
+                {
+                  "value": "\"UserMenu\""
+                },
+                {
+                  "value": "\"ValidateInvoice\""
+                },
+                {
+                  "value": "\"Warning\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DividerProps",
+              "fileName": "src/atoms/Divider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DividerProps",
+                "fileName": "src/atoms/Divider.tsx"
+              }
+            ]
+          },
+          "hasAction": {
+            "name": "hasAction",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DividerProps",
+              "fileName": "src/atoms/Divider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DividerProps",
+                "fileName": "src/atoms/Divider.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "() => {}"
+            },
+            "parent": {
+              "name": "DividerProps",
+              "fileName": "src/atoms/Divider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DividerProps",
+                "fileName": "src/atoms/Divider.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"Line\" | \"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\"",
+            "name": "enum",
+            "value": [
+              "Line",
+              "Add",
+              "AddCircle",
+              "AngleDown",
+              "AngleLeft",
+              "AngleRight",
+              "AngleUp",
+              "ArrowBack",
+              "Calendar",
+              "ChangePassword",
+              "ChangeStatus",
+              "Charge",
+              "Check",
+              "CheckboxActive",
+              "CheckboxInactive",
+              "CheckboxIndeterminate",
+              "ClassicView",
+              "Client",
+              "Close",
+              "CloseOrder",
+              "Comment",
+              "Connect",
+              "CreditCard",
+              "CreditNote",
+              "Delete",
+              "Delivery",
+              "DeliveryNote",
+              "Discount",
+              "Done",
+              "DoubleArrowLeft",
+              "DoubleArrowRight",
+              "Download",
+              "Duplicate",
+              "Edit",
+              "EditColumns",
+              "ElectronicInvoice",
+              "EmptyState",
+              "Error",
+              "Export",
+              "Filter",
+              "Import",
+              "Improvements",
+              "Info",
+              "Integrations",
+              "Inventory",
+              "Invoice",
+              "Link",
+              "Loading",
+              "Logout",
+              "Minus",
+              "More",
+              "NewView",
+              "Notification",
+              "Orders",
+              "PDF",
+              "Picture",
+              "Power",
+              "PriceList",
+              "Product",
+              "Reason",
+              "Receivables",
+              "ReopenOrder",
+              "Reports",
+              "ResendEmail",
+              "ReturnDeliveryNote",
+              "Salesman",
+              "Scrap",
+              "Search",
+              "Series",
+              "Settings",
+              "Show",
+              "ShowOff",
+              "Sorter",
+              "TaxRule",
+              "TimelineCircleDefault",
+              "TimelineCircleSelected",
+              "Traceability",
+              "Upload",
+              "UserMenu",
+              "ValidateInvoice",
+              "Warning"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"Line\" | \"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\""
+            }
+          }
+        },
+        "iconButton": {
+          "name": "iconButton",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\"",
+            "name": "enum",
+            "value": [
+              "Add",
+              "AddCircle",
+              "AngleDown",
+              "AngleLeft",
+              "AngleRight",
+              "AngleUp",
+              "ArrowBack",
+              "Calendar",
+              "ChangePassword",
+              "ChangeStatus",
+              "Charge",
+              "Check",
+              "CheckboxActive",
+              "CheckboxInactive",
+              "CheckboxIndeterminate",
+              "ClassicView",
+              "Client",
+              "Close",
+              "CloseOrder",
+              "Comment",
+              "Connect",
+              "CreditCard",
+              "CreditNote",
+              "Delete",
+              "Delivery",
+              "DeliveryNote",
+              "Discount",
+              "Done",
+              "DoubleArrowLeft",
+              "DoubleArrowRight",
+              "Download",
+              "Duplicate",
+              "Edit",
+              "EditColumns",
+              "ElectronicInvoice",
+              "EmptyState",
+              "Error",
+              "Export",
+              "Filter",
+              "Import",
+              "Improvements",
+              "Info",
+              "Integrations",
+              "Inventory",
+              "Invoice",
+              "Link",
+              "Loading",
+              "Logout",
+              "Minus",
+              "More",
+              "NewView",
+              "Notification",
+              "Orders",
+              "PDF",
+              "Picture",
+              "Power",
+              "PriceList",
+              "Product",
+              "Reason",
+              "Receivables",
+              "ReopenOrder",
+              "Reports",
+              "ResendEmail",
+              "ReturnDeliveryNote",
+              "Salesman",
+              "Scrap",
+              "Search",
+              "Series",
+              "Settings",
+              "Show",
+              "ShowOff",
+              "Sorter",
+              "TaxRule",
+              "TimelineCircleDefault",
+              "TimelineCircleSelected",
+              "Traceability",
+              "Upload",
+              "UserMenu",
+              "ValidateInvoice",
+              "Warning"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\""
+            }
+          }
+        },
+        "hasAction": {
+          "name": "hasAction",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {
+              "summary": "() => {}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

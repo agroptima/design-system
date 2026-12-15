@@ -1,0 +1,244 @@
+{
+  "components": {
+    "design-system-atoms-divider": {
+      "id": "design-system-atoms-divider",
+      "name": "Divider",
+      "path": "./src/stories/Divider.stories.tsx",
+      "import": "import { Divider, IconButton } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-divider--primary": {
+          "id": "design-system-atoms-divider--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <Divider\n    title=\"19/01/2025 - My gaming diary\"\n    variant=\"primary\"\n    icon=\"DeliveryNote\"\n  />\n);",
+          "template": [
+            "const Primary = () => (\n  <Divider",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"19/01/2025 - My gaming diary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"DeliveryNote\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "variant",
+                "icon"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-divider--with-line": {
+          "id": "design-system-atoms-divider--with-line",
+          "name": "With Line",
+          "snippet": "const WithLine = () => (\n  <Divider title=\"19/01/2025 - My gaming diary\" icon=\"Line\" />\n);",
+          "template": [
+            "const WithLine = () => (\n  <Divider",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"19/01/2025 - My gaming diary\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"Line\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "icon"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "design-system-atoms-divider--with-icon": {
+          "id": "design-system-atoms-divider--with-icon",
+          "name": "With Icon",
+          "snippet": "const WithIcon = () => (\n  <Divider title=\"19/01/2025 - My gaming diary\" icon=\"DeliveryNote\" />\n);",
+          "template": [
+            "const WithIcon = () => (\n  <Divider",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"19/01/2025 - My gaming diary\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"DeliveryNote\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "icon"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "design-system-atoms-divider--with-link": {
+          "id": "design-system-atoms-divider--with-link",
+          "name": "With Link",
+          "snippet": "const WithLink = () => (\n  <Divider\n    title=\"19/01/2025 - My gaming diary\"\n    variant=\"primary\"\n    hasAction\n    onClick={() => alert('click')}\n  />\n);",
+          "template": [
+            "const WithLink = () => (\n  <Divider",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"19/01/2025 - My gaming diary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hasAction",
+              "text": "\n    hasAction",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n    onClick={() => alert('click')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "variant",
+                "hasAction",
+                "onClick"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-divider--with-button": {
+          "id": "design-system-atoms-divider--with-button",
+          "name": "With Button",
+          "snippet": "const WithButton = () => (\n  <Divider title=\"19/01/2025 - My gaming diary\" icon=\"Delete\">\n    <IconButton icon=\"Delete\" accessibilityLabel=\"Delete\" />\n  </Divider>\n);",
+          "template": [
+            "const WithButton = () => (\n  <Divider",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"19/01/2025 - My gaming diary\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"Delete\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "icon",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <IconButton icon=\"Delete\" accessibilityLabel=\"Delete\" />",
+              "space": "\n    "
+            },
+            "\n  </Divider>\n);"
+          ]
+        },
+        "design-system-atoms-divider--no-icon": {
+          "id": "design-system-atoms-divider--no-icon",
+          "name": "No Icon",
+          "snippet": "const NoIcon = () => <Divider title=\"19/01/2025 - My gaming diary\" />;",
+          "template": [
+            "const NoIcon = () => <Divider",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"19/01/2025 - My gaming diary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "design-system-atoms-divider--no-title": {
+          "id": "design-system-atoms-divider--no-title",
+          "name": "No Title",
+          "snippet": "const NoTitle = () => <Divider />;",
+          "template": [
+            "const NoTitle = () => <Divider",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

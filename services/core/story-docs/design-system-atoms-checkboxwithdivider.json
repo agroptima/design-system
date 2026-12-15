@@ -1,0 +1,158 @@
+{
+  "components": {
+    "design-system-atoms-checkboxwithdivider": {
+      "id": "design-system-atoms-checkboxwithdivider",
+      "name": "CheckboxWithDivider",
+      "path": "./src/stories/CheckboxWithDivider.stories.tsx",
+      "import": "import { CheckboxWithDivider } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-checkboxwithdivider--default": {
+          "id": "design-system-atoms-checkboxwithdivider--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <CheckboxWithDivider\n    title=\"19/01/2025 - My gaming diary\"\n    name=\"select-all\"\n    checked={false}\n    onChange={() => console.log('change')}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <CheckboxWithDivider",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"19/01/2025 - My gaming diary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"select-all\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": "\n    checked={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={() => console.log('change')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "name",
+                "checked",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-checkboxwithdivider--checked": {
+          "id": "design-system-atoms-checkboxwithdivider--checked",
+          "name": "Checked",
+          "snippet": "const Checked = () => (\n  <CheckboxWithDivider\n    title=\"19/01/2025 - My gaming diary\"\n    name=\"select-all\"\n    checked\n    onChange={() => console.log('change')}\n  />\n);",
+          "template": [
+            "const Checked = () => (\n  <CheckboxWithDivider",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"19/01/2025 - My gaming diary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"select-all\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": "\n    checked",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={() => console.log('change')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "name",
+                "checked",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-checkboxwithdivider--indeterminate": {
+          "id": "design-system-atoms-checkboxwithdivider--indeterminate",
+          "name": "Indeterminate",
+          "snippet": "const Indeterminate = () => (\n  <CheckboxWithDivider\n    title=\"19/01/2025 - My gaming diary\"\n    name=\"select-all\"\n    checked\n    indeterminate\n    onChange={() => console.log('change')}\n  />\n);",
+          "template": [
+            "const Indeterminate = () => (\n  <CheckboxWithDivider",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"19/01/2025 - My gaming diary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"select-all\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": "\n    checked",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "indeterminate",
+              "text": "\n    indeterminate",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={() => console.log('change')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "name",
+                "checked",
+                "indeterminate",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

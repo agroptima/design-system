@@ -1,0 +1,387 @@
+{
+  "components": {
+    "design-system-atoms-notification": {
+      "id": "design-system-atoms-notification",
+      "path": "./src/stories/Notification.stories.tsx",
+      "name": "NotificationCenter",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NotificationCenter",
+        "exportName": "NotificationCenter",
+        "filePath": "src/atoms/Notification/index.ts",
+        "props": {
+          "position": {
+            "name": "position",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"left\" | \"right\" | \"center\" | \"top-center\" | \"top-left\" | \"top-right\"",
+              "value": [
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"top-center\""
+                },
+                {
+                  "value": "\"top-left\""
+                },
+                {
+                  "value": "\"top-right\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'right'"
+            },
+            "parent": {
+              "name": "NotificationCenterProps",
+              "fileName": "src/atoms/Notification/NotificationCenter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NotificationCenterProps",
+                "fileName": "src/atoms/Notification/NotificationCenter.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NotificationCenterProps",
+              "fileName": "src/atoms/Notification/NotificationCenter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NotificationCenterProps",
+                "fileName": "src/atoms/Notification/NotificationCenter.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"secondary\" | \"tertiary\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"tertiary\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'secondary'"
+            },
+            "parent": {
+              "name": "NotificationCenterProps",
+              "fileName": "src/atoms/Notification/NotificationCenter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NotificationCenterProps",
+                "fileName": "src/atoms/Notification/NotificationCenter.tsx"
+              }
+            ]
+          },
+          "accessibilityLabel": {
+            "name": "accessibilityLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Open notifications center'"
+            },
+            "parent": {
+              "name": "NotificationCenterProps",
+              "fileName": "src/atoms/Notification/NotificationCenter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NotificationCenterProps",
+                "fileName": "src/atoms/Notification/NotificationCenter.tsx"
+              }
+            ]
+          },
+          "hasNewNotifications": {
+            "name": "hasNewNotifications",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "NotificationCenterProps",
+              "fileName": "src/atoms/Notification/NotificationCenter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NotificationCenterProps",
+                "fileName": "src/atoms/Notification/NotificationCenter.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"1\" | \"2\" | \"3\" | \"4\" | \"5\" | \"6\" | \"7\" | \"8\"",
+              "value": [
+                {
+                  "value": "\"1\""
+                },
+                {
+                  "value": "\"2\""
+                },
+                {
+                  "value": "\"3\""
+                },
+                {
+                  "value": "\"4\""
+                },
+                {
+                  "value": "\"5\""
+                },
+                {
+                  "value": "\"6\""
+                },
+                {
+                  "value": "\"7\""
+                },
+                {
+                  "value": "\"8\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'6'"
+            },
+            "parent": {
+              "name": "NotificationCenterProps",
+              "fileName": "src/atoms/Notification/NotificationCenter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NotificationCenterProps",
+                "fileName": "src/atoms/Notification/NotificationCenter.tsx"
+              }
+            ]
+          },
+          "keepMounted": {
+            "name": "keepMounted",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NotificationCenterProps",
+              "fileName": "src/atoms/Notification/NotificationCenter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NotificationCenterProps",
+                "fileName": "src/atoms/Notification/NotificationCenter.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NotificationCenterProps",
+              "fileName": "src/atoms/Notification/NotificationCenter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NotificationCenterProps",
+                "fileName": "src/atoms/Notification/NotificationCenter.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "position": {
+          "name": "position",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"left\" | \"right\" | \"center\" | \"top-center\" | \"top-left\" | \"top-right\"",
+            "name": "enum",
+            "value": [
+              "left",
+              "right",
+              "center",
+              "top-center",
+              "top-left",
+              "top-right"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"left\" | \"right\" | \"center\" | \"top-center\" | \"top-left\" | \"top-right\""
+            },
+            "defaultValue": {
+              "summary": "'right'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"secondary\" | \"tertiary\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary",
+              "tertiary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\" | \"tertiary\""
+            },
+            "defaultValue": {
+              "summary": "'secondary'"
+            }
+          }
+        },
+        "accessibilityLabel": {
+          "name": "accessibilityLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Open notifications center'"
+            }
+          }
+        },
+        "hasNewNotifications": {
+          "name": "hasNewNotifications",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"1\" | \"2\" | \"3\" | \"4\" | \"5\" | \"6\" | \"7\" | \"8\"",
+            "name": "enum",
+            "value": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"1\" | \"2\" | \"3\" | \"4\" | \"5\" | \"6\" | \"7\" | \"8\""
+            },
+            "defaultValue": {
+              "summary": "'6'"
+            }
+          }
+        },
+        "keepMounted": {
+          "name": "keepMounted",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

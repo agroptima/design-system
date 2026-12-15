@@ -1,0 +1,247 @@
+{
+  "components": {
+    "design-system-atoms-badge": {
+      "id": "design-system-atoms-badge",
+      "name": "Badge",
+      "path": "./src/stories/Badge.stories.ts",
+      "import": "import { Badge } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-badge--badge-with-text": {
+          "id": "design-system-atoms-badge--badge-with-text",
+          "name": "Badge With Text",
+          "snippet": "const BadgeWithText = () => (\n  <Badge\n    variant=\"error\"\n    text=\"Game over\"\n    accessibilityLabel=\"You have lost the game\"\n  />\n);",
+          "template": [
+            "const BadgeWithText = () => (\n  <Badge",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"error\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"Game over\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"You have lost the game\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "text",
+                "accessibilityLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-badge--badge-with-number": {
+          "id": "design-system-atoms-badge--badge-with-number",
+          "name": "Badge With Number",
+          "snippet": "const BadgeWithNumber = () => (\n  <Badge\n    variant=\"warning\"\n    text=\"1\"\n    accessibilityLabel=\"There is one item to review\"\n  />\n);",
+          "template": [
+            "const BadgeWithNumber = () => (\n  <Badge",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"warning\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"There is one item to review\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "text",
+                "accessibilityLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-badge--badge-with-numbers": {
+          "id": "design-system-atoms-badge--badge-with-numbers",
+          "name": "Badge With Numbers",
+          "snippet": "const BadgeWithNumbers = () => (\n  <Badge\n    variant=\"success-outlined\"\n    text=\"88\"\n    accessibilityLabel=\"You have earned 88 points\"\n  />\n);",
+          "template": [
+            "const BadgeWithNumbers = () => (\n  <Badge",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"success-outlined\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"88\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"You have earned 88 points\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "text",
+                "accessibilityLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-badge--badge-with-dot": {
+          "id": "design-system-atoms-badge--badge-with-dot",
+          "name": "Badge With Dot",
+          "snippet": "const BadgeWithDot = () => (\n  <Badge variant=\"success\" isDot accessibilityLabel=\"There are items enabled\" />\n);",
+          "template": [
+            "const BadgeWithDot = () => (\n  <Badge",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"success\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "isDot",
+              "text": " isDot",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": " accessibilityLabel=\"There are items enabled\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "isDot",
+                "accessibilityLabel"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "design-system-atoms-badge--badge-with-icon": {
+          "id": "design-system-atoms-badge--badge-with-icon",
+          "name": "Badge With Icon",
+          "snippet": "const BadgeWithIcon = () => (\n  <Badge\n    variant=\"success-outlined\"\n    accessibilityLabel=\"There are items enabled\"\n    icon=\"PDF\"\n  />\n);",
+          "template": [
+            "const BadgeWithIcon = () => (\n  <Badge",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"success-outlined\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"There are items enabled\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"PDF\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "accessibilityLabel",
+                "icon"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-badge--badge-with-text-and-icon": {
+          "id": "design-system-atoms-badge--badge-with-text-and-icon",
+          "name": "Badge With Text And Icon",
+          "snippet": "const BadgeWithTextAndIcon = () => (\n  <Badge variant=\"success-outlined\" icon=\"Improvements\" text=\"Game over\" />\n);",
+          "template": [
+            "const BadgeWithTextAndIcon = () => (\n  <Badge",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"success-outlined\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon=\"Improvements\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": " text=\"Game over\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "icon",
+                "text"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

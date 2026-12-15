@@ -1,0 +1,32 @@
+{
+  "components": {
+    "design-system-atoms-form": {
+      "id": "design-system-atoms-form",
+      "name": "Form",
+      "path": "./src/stories/Form.stories.tsx",
+      "import": "import { Actions, Button, Form, Input } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-form--form-with-actions": {
+          "id": "design-system-atoms-form--form-with-actions",
+          "name": "Form With Actions",
+          "snippet": "const FormWithActions = () => <Form>\n  <Input label=\"First Name\" placeholder=\"First Name\" name=\"firstName\" />\n  <Input label=\"Last Name\" placeholder=\"Last Name\" name=\"lastName\" />\n  <Input label=\"Username\" placeholder=\"Username\" name=\"username\" />\n  <Input label=\"Email\" placeholder=\"Email\" type=\"email\" name=\"email\" />\n  <Input\n    label=\"Password\"\n    placeholder=\"Password\"\n    type=\"password\"\n    name=\"password\"\n  />\n  <Input\n    label=\"Repeat password\"\n    placeholder=\"Repeat password\"\n    type=\"repeatPassword\"\n    name=\"repeatPassword\"\n  />\n  <Actions>\n    <Button type=\"button\" label=\"Cancel\" variant=\"primary-outlined\" />\n    <Button type=\"submit\" label=\"Sign in\" variant=\"primary\" />\n  </Actions>\n</Form>;",
+          "template": [
+            "const FormWithActions = () => <Form",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <Input label=\"First Name\" placeholder=\"First Name\" name=\"firstName\" />\n  <Input label=\"Last Name\" placeholder=\"Last Name\" name=\"lastName\" />\n  <Input label=\"Username\" placeholder=\"Username\" name=\"username\" />\n  <Input label=\"Email\" placeholder=\"Email\" type=\"email\" name=\"email\" />\n  <Input\n    label=\"Password\"\n    placeholder=\"Password\"\n    type=\"password\"\n    name=\"password\"\n  />\n  <Input\n    label=\"Repeat password\"\n    placeholder=\"Repeat password\"\n    type=\"repeatPassword\"\n    name=\"repeatPassword\"\n  />\n  <Actions>\n    <Button type=\"button\" label=\"Cancel\" variant=\"primary-outlined\" />\n    <Button type=\"submit\" label=\"Sign in\" variant=\"primary\" />\n  </Actions>\n</Form>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

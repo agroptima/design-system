@@ -1,0 +1,297 @@
+{
+  "components": {
+    "design-system-atoms-collapsible": {
+      "id": "design-system-atoms-collapsible",
+      "name": "Collapsible",
+      "path": "./src/stories/Collapsible.stories.tsx",
+      "import": "import {\n  Actions,\n  Button,\n  Collapsible,\n  Divider,\n  Form as FormComponent,\n  FormContainer,\n  Input,\n  Select,\n} from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-collapsible--primary": {
+          "id": "design-system-atoms-collapsible--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <Collapsible\n    title=\"My personal data\"\n    name=\"personal-data\"\n    variant=\"primary\"\n    disabled={false}\n  >\n    <FormContainer fluid>\n      <Input\n        accessibilityLabel=\"Fill the form name\"\n        helpText=\"This text can help you\"\n        id=\"name_input\"\n        label=\"Name\"\n        name=\"name\"\n        placeholder=\"name...\"\n        type=\"name\"\n        variant=\"primary\"\n      />\n      <Input\n        accessibilityLabel=\"Fill the form email\"\n        helpText=\"This text can help you\"\n        id=\"email_input\"\n        label=\"Email\"\n        name=\"email\"\n        placeholder=\"janedoe@mail.com\"\n        type=\"email\"\n        variant=\"primary\"\n      />\n      <Select\n        clearAccessibilityLabel=\"Clear selected option\"\n        helpText=\"This text can help you\"\n        id=\"select-videogames\"\n        label=\"Videogames\"\n        name=\"example\"\n        onChange={() => {}}\n        options={[\n          {\n            id: '1',\n            label: 'Nintendo Switch',\n          },\n          {\n            id: '2',\n            label: 'PlayStation 5',\n          },\n          {\n            id: '3',\n            label: 'Xbox Series S/X',\n          },\n        ]}\n        placeholder=\"Select your favourite gaming system...\"\n        variant=\"primary\"\n      />\n    </FormContainer>\n  </Collapsible>\n);",
+          "template": [
+            "const Primary = () => (\n  <Collapsible",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"My personal data\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"personal-data\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "name",
+                "variant",
+                "disabled",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <FormContainer fluid>\n      <Input\n        accessibilityLabel=\"Fill the form name\"\n        helpText=\"This text can help you\"\n        id=\"name_input\"\n        label=\"Name\"\n        name=\"name\"\n        placeholder=\"name...\"\n        type=\"name\"\n        variant=\"primary\"\n      />\n      <Input\n        accessibilityLabel=\"Fill the form email\"\n        helpText=\"This text can help you\"\n        id=\"email_input\"\n        label=\"Email\"\n        name=\"email\"\n        placeholder=\"janedoe@mail.com\"\n        type=\"email\"\n        variant=\"primary\"\n      />\n      <Select\n        clearAccessibilityLabel=\"Clear selected option\"\n        helpText=\"This text can help you\"\n        id=\"select-videogames\"\n        label=\"Videogames\"\n        name=\"example\"\n        onChange={() => {}}\n        options={[\n          {\n            id: '1',\n            label: 'Nintendo Switch',\n          },\n          {\n            id: '2',\n            label: 'PlayStation 5',\n          },\n          {\n            id: '3',\n            label: 'Xbox Series S/X',\n          },\n        ]}\n        placeholder=\"Select your favourite gaming system...\"\n        variant=\"primary\"\n      />\n    </FormContainer>",
+              "space": "\n    "
+            },
+            "\n  </Collapsible>\n);"
+          ]
+        },
+        "design-system-atoms-collapsible--secondary": {
+          "id": "design-system-atoms-collapsible--secondary",
+          "name": "Secondary",
+          "snippet": "const Secondary = () => (\n  <Collapsible\n    open\n    title=\"My personal data\"\n    name=\"personal-data\"\n    variant=\"secondary\"\n  >\n    <Input\n      accessibilityLabel=\"Fill the form name\"\n      helpText=\"This text can help you\"\n      id=\"name_input\"\n      label=\"Name\"\n      name=\"name\"\n      placeholder=\"name...\"\n      type=\"name\"\n      variant=\"primary\"\n    />\n  </Collapsible>\n);",
+          "template": [
+            "const Secondary = () => (\n  <Collapsible",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"My personal data\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"personal-data\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"secondary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "title",
+                "name",
+                "variant",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Input\n      accessibilityLabel=\"Fill the form name\"\n      helpText=\"This text can help you\"\n      id=\"name_input\"\n      label=\"Name\"\n      name=\"name\"\n      placeholder=\"name...\"\n      type=\"name\"\n      variant=\"primary\"\n    />",
+              "space": "\n    "
+            },
+            "\n  </Collapsible>\n);"
+          ]
+        },
+        "design-system-atoms-collapsible--primary-opened": {
+          "id": "design-system-atoms-collapsible--primary-opened",
+          "name": "Primary Opened",
+          "snippet": "const PrimaryOpened = () => (\n  <Collapsible\n    title=\"My personal data\"\n    name=\"personal-data\"\n    variant=\"primary\"\n    disabled={false}\n    open\n  >\n    <>\n      <Divider title=\"19/01/2025 - My gaming diary\" variant=\"primary\" />\n      <FormContainer fluid>\n        <Input\n          accessibilityLabel=\"Fill the form name\"\n          helpText=\"This text can help you\"\n          id=\"name_input\"\n          label=\"Name\"\n          name=\"name\"\n          placeholder=\"name...\"\n          type=\"name\"\n          variant=\"primary\"\n        />\n        <Input\n          accessibilityLabel=\"Fill the form email\"\n          helpText=\"This text can help you\"\n          id=\"email_input\"\n          label=\"Email\"\n          name=\"email\"\n          placeholder=\"janedoe@mail.com\"\n          type=\"email\"\n          variant=\"primary\"\n        />\n        <Select\n          clearAccessibilityLabel=\"Clear selected option\"\n          helpText=\"This text can help you\"\n          id=\"select-videogames\"\n          label=\"Videogames\"\n          name=\"example\"\n          onChange={() => {}}\n          options={[\n            {\n              id: '1',\n              label: 'Nintendo Switch',\n            },\n            {\n              id: '2',\n              label: 'PlayStation 5',\n            },\n            {\n              id: '3',\n              label: 'Xbox Series S/X',\n            },\n          ]}\n          placeholder=\"Select your favourite gaming system...\"\n          variant=\"primary\"\n        />\n      </FormContainer>\n    </>\n  </Collapsible>\n);",
+          "template": [
+            "const PrimaryOpened = () => (\n  <Collapsible",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"My personal data\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"personal-data\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n    open",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "name",
+                "variant",
+                "disabled",
+                "open",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <Divider title=\"19/01/2025 - My gaming diary\" variant=\"primary\" />\n      <FormContainer fluid>\n        <Input\n          accessibilityLabel=\"Fill the form name\"\n          helpText=\"This text can help you\"\n          id=\"name_input\"\n          label=\"Name\"\n          name=\"name\"\n          placeholder=\"name...\"\n          type=\"name\"\n          variant=\"primary\"\n        />\n        <Input\n          accessibilityLabel=\"Fill the form email\"\n          helpText=\"This text can help you\"\n          id=\"email_input\"\n          label=\"Email\"\n          name=\"email\"\n          placeholder=\"janedoe@mail.com\"\n          type=\"email\"\n          variant=\"primary\"\n        />\n        <Select\n          clearAccessibilityLabel=\"Clear selected option\"\n          helpText=\"This text can help you\"\n          id=\"select-videogames\"\n          label=\"Videogames\"\n          name=\"example\"\n          onChange={() => {}}\n          options={[\n            {\n              id: '1',\n              label: 'Nintendo Switch',\n            },\n            {\n              id: '2',\n              label: 'PlayStation 5',\n            },\n            {\n              id: '3',\n              label: 'Xbox Series S/X',\n            },\n          ]}\n          placeholder=\"Select your favourite gaming system...\"\n          variant=\"primary\"\n        />\n      </FormContainer>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Collapsible>\n);"
+          ]
+        },
+        "design-system-atoms-collapsible--primary-disabled": {
+          "id": "design-system-atoms-collapsible--primary-disabled",
+          "name": "Primary Disabled",
+          "snippet": "const PrimaryDisabled = () => (\n  <Collapsible\n    title=\"My personal data\"\n    name=\"personal-data\"\n    variant=\"primary\"\n    disabled\n  >\n    <FormContainer fluid>\n      <Input\n        accessibilityLabel=\"Fill the form name\"\n        helpText=\"This text can help you\"\n        id=\"name_input\"\n        label=\"Name\"\n        name=\"name\"\n        placeholder=\"name...\"\n        type=\"name\"\n        variant=\"primary\"\n      />\n      <Input\n        accessibilityLabel=\"Fill the form email\"\n        helpText=\"This text can help you\"\n        id=\"email_input\"\n        label=\"Email\"\n        name=\"email\"\n        placeholder=\"janedoe@mail.com\"\n        type=\"email\"\n        variant=\"primary\"\n      />\n      <Select\n        clearAccessibilityLabel=\"Clear selected option\"\n        helpText=\"This text can help you\"\n        id=\"select-videogames\"\n        label=\"Videogames\"\n        name=\"example\"\n        onChange={() => {}}\n        options={[\n          {\n            id: '1',\n            label: 'Nintendo Switch',\n          },\n          {\n            id: '2',\n            label: 'PlayStation 5',\n          },\n          {\n            id: '3',\n            label: 'Xbox Series S/X',\n          },\n        ]}\n        placeholder=\"Select your favourite gaming system...\"\n        variant=\"primary\"\n      />\n    </FormContainer>\n  </Collapsible>\n);",
+          "template": [
+            "const PrimaryDisabled = () => (\n  <Collapsible",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"My personal data\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"personal-data\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "name",
+                "variant",
+                "disabled",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <FormContainer fluid>\n      <Input\n        accessibilityLabel=\"Fill the form name\"\n        helpText=\"This text can help you\"\n        id=\"name_input\"\n        label=\"Name\"\n        name=\"name\"\n        placeholder=\"name...\"\n        type=\"name\"\n        variant=\"primary\"\n      />\n      <Input\n        accessibilityLabel=\"Fill the form email\"\n        helpText=\"This text can help you\"\n        id=\"email_input\"\n        label=\"Email\"\n        name=\"email\"\n        placeholder=\"janedoe@mail.com\"\n        type=\"email\"\n        variant=\"primary\"\n      />\n      <Select\n        clearAccessibilityLabel=\"Clear selected option\"\n        helpText=\"This text can help you\"\n        id=\"select-videogames\"\n        label=\"Videogames\"\n        name=\"example\"\n        onChange={() => {}}\n        options={[\n          {\n            id: '1',\n            label: 'Nintendo Switch',\n          },\n          {\n            id: '2',\n            label: 'PlayStation 5',\n          },\n          {\n            id: '3',\n            label: 'Xbox Series S/X',\n          },\n        ]}\n        placeholder=\"Select your favourite gaming system...\"\n        variant=\"primary\"\n      />\n    </FormContainer>",
+              "space": "\n    "
+            },
+            "\n  </Collapsible>\n);"
+          ]
+        },
+        "design-system-atoms-collapsible--form": {
+          "id": "design-system-atoms-collapsible--form",
+          "name": "Form",
+          "snippet": "const Form = () => (\n  <Collapsible form open title=\"User\" name=\"user-form\" variant=\"primary\">\n    <FormComponent>\n      <Input label=\"First Name\" placeholder=\"First Name\" name=\"firstName\" />\n      <Input label=\"Last Name\" placeholder=\"Last Name\" name=\"lastName\" />\n      <Actions>\n        <Button type=\"button\" label=\"Cancel\" variant=\"primary-outlined\" />\n        <Button type=\"submit\" label=\"Sign in\" variant=\"primary\" />\n      </Actions>\n    </FormComponent>\n  </Collapsible>\n);",
+          "template": [
+            "const Form = () => (\n  <Collapsible",
+            {
+              "kind": "attr",
+              "arg": "form",
+              "text": " form",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": " open",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"User\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"user-form\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"primary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "form",
+                "open",
+                "title",
+                "name",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <FormComponent>\n      <Input label=\"First Name\" placeholder=\"First Name\" name=\"firstName\" />\n      <Input label=\"Last Name\" placeholder=\"Last Name\" name=\"lastName\" />\n      <Actions>\n        <Button type=\"button\" label=\"Cancel\" variant=\"primary-outlined\" />\n        <Button type=\"submit\" label=\"Sign in\" variant=\"primary\" />\n      </Actions>\n    </FormComponent>",
+              "space": "\n    "
+            },
+            "\n  </Collapsible>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

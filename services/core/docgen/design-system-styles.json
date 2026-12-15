@@ -1,0 +1,17 @@
+{
+  "components": {
+    "design-system-styles": {
+      "id": "design-system-styles",
+      "path": "./src/stories/Typography.stories.tsx",
+      "name": "TypographyExamples",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Typography",
+        "exportName": "Typography",
+        "filePath": "src/examples/Typography.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

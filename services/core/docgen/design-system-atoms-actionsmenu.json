@@ -1,0 +1,138 @@
+{
+  "components": {
+    "design-system-atoms-actionsmenu": {
+      "id": "design-system-atoms-actionsmenu",
+      "path": "./src/stories/ActionsMenu.stories.tsx",
+      "name": "ActionsMenu",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ActionsMenu",
+        "exportName": "ActionsMenu",
+        "filePath": "src/atoms/ActionsMenu.tsx",
+        "props": {
+          "position": {
+            "name": "position",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"left\" | \"right\" | \"center\"",
+              "value": [
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"center\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'left'"
+            },
+            "parent": {
+              "name": "ActionsMenuProps",
+              "fileName": "src/atoms/ActionsMenu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ActionsMenuProps",
+                "fileName": "src/atoms/ActionsMenu.tsx"
+              }
+            ]
+          },
+          "accessibilityLabel": {
+            "name": "accessibilityLabel",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ActionsMenuProps",
+              "fileName": "src/atoms/ActionsMenu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ActionsMenuProps",
+                "fileName": "src/atoms/ActionsMenu.tsx"
+              }
+            ]
+          },
+          "keepMounted": {
+            "name": "keepMounted",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ActionsMenuProps",
+              "fileName": "src/atoms/ActionsMenu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ActionsMenuProps",
+                "fileName": "src/atoms/ActionsMenu.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "position": {
+          "name": "position",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"left\" | \"right\" | \"center\"",
+            "name": "enum",
+            "value": [
+              "left",
+              "right",
+              "center"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"left\" | \"right\" | \"center\""
+            },
+            "defaultValue": {
+              "summary": "'left'"
+            }
+          }
+        },
+        "accessibilityLabel": {
+          "name": "accessibilityLabel",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "keepMounted": {
+          "name": "keepMounted",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

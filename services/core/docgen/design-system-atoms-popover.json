@@ -1,0 +1,258 @@
+{
+  "components": {
+    "design-system-atoms-popover": {
+      "id": "design-system-atoms-popover",
+      "path": "./src/stories/Popover.stories.tsx",
+      "name": "Popover",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Popover",
+        "exportName": "Popover",
+        "filePath": "src/atoms/Popover/index.ts",
+        "props": {
+          "renderButton": {
+            "name": "renderButton",
+            "required": true,
+            "type": {
+              "name": "(props: Actions) => ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/atoms/Popover/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopoverProps",
+                "fileName": "src/atoms/Popover/Popover.tsx"
+              }
+            ]
+          },
+          "position": {
+            "name": "position",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"left\" | \"right\" | \"center\" | \"top-center\" | \"top-left\" | \"top-right\"",
+              "value": [
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"top-center\""
+                },
+                {
+                  "value": "\"top-left\""
+                },
+                {
+                  "value": "\"top-right\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'left'"
+            },
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/atoms/Popover/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopoverProps",
+                "fileName": "src/atoms/Popover/Popover.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/atoms/Popover/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopoverProps",
+                "fileName": "src/atoms/Popover/Popover.tsx"
+              }
+            ]
+          },
+          "closeOnClick": {
+            "name": "closeOnClick",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/atoms/Popover/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopoverProps",
+                "fileName": "src/atoms/Popover/Popover.tsx"
+              }
+            ]
+          },
+          "keepMounted": {
+            "name": "keepMounted",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/atoms/Popover/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopoverProps",
+                "fileName": "src/atoms/Popover/Popover.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/atoms/Popover/Popover.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PopoverProps",
+                "fileName": "src/atoms/Popover/Popover.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "renderButton": {
+          "name": "renderButton",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(props: Actions) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(props: Actions) => ReactNode"
+            }
+          }
+        },
+        "position": {
+          "name": "position",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"left\" | \"right\" | \"center\" | \"top-center\" | \"top-left\" | \"top-right\"",
+            "name": "enum",
+            "value": [
+              "left",
+              "right",
+              "center",
+              "top-center",
+              "top-left",
+              "top-right"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"left\" | \"right\" | \"center\" | \"top-center\" | \"top-left\" | \"top-right\""
+            },
+            "defaultValue": {
+              "summary": "'left'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "closeOnClick": {
+          "name": "closeOnClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "keepMounted": {
+          "name": "keepMounted",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

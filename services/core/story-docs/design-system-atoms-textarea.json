@@ -1,0 +1,168 @@
+{
+  "components": {
+    "design-system-atoms-textarea": {
+      "id": "design-system-atoms-textarea",
+      "name": "TextArea",
+      "path": "./src/stories/TextArea.stories.ts",
+      "import": "import { TextArea } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-textarea--primary": {
+          "id": "design-system-atoms-textarea--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <TextArea\n    label=\"Textarea\"\n    accessibilityLabel=\"Fill the textarea\"\n    placeholder=\"Write here...\"\n    variant=\"primary\"\n    disabled={false}\n    helpText=\"This text can help you\"\n    name=\"textarea\"\n    id=\"textarea\"\n  />\n);",
+          "template": [
+            "const Primary = () => (\n  <TextArea",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Textarea\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Fill the textarea\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Write here...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This text can help you\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"textarea\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"textarea\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "accessibilityLabel",
+                "placeholder",
+                "variant",
+                "disabled",
+                "helpText",
+                "name",
+                "id"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-textarea--with-errors": {
+          "id": "design-system-atoms-textarea--with-errors",
+          "name": "With Errors",
+          "snippet": "const WithErrors = () => (\n  <TextArea\n    label=\"Textarea\"\n    accessibilityLabel=\"Fill the form textarea\"\n    placeholder=\"Write here...\"\n    variant=\"primary\"\n    disabled={false}\n    helpText=\"This text can help you\"\n    name=\"textarea\"\n    id=\"textarea\"\n    errors={['Che che che', 'Another error']}\n  />\n);",
+          "template": [
+            "const WithErrors = () => (\n  <TextArea",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Textarea\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Fill the form textarea\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Write here...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This text can help you\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"textarea\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"textarea\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errors",
+              "text": "\n    errors={['Che che che', 'Another error']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "accessibilityLabel",
+                "placeholder",
+                "variant",
+                "disabled",
+                "helpText",
+                "name",
+                "id",
+                "errors"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,29 @@
+{
+  "components": {
+    "design-system-atoms-emptystate": {
+      "id": "design-system-atoms-emptystate",
+      "name": "EmptyState",
+      "path": "./src/stories/EmptyState.stories.tsx",
+      "import": "import { Button, EmptyState } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-emptystate--primary-custom": {
+          "id": "design-system-atoms-emptystate--primary-custom",
+          "name": "Primary Custom",
+          "snippet": "const PrimaryCustom = () => (\n  <EmptyState variant=\"primary\">\n    <p>\n      There are no videogames yet. You can import videogames to your{' '}\n      <a href=\"#\">list</a>.\n    </p>\n    <Button label=\"Import videogames\" onClick={() => alert('click')}></Button>\n  </EmptyState>\n);",
+          "template": [
+            "const PrimaryCustom = () => (\n  <EmptyState variant=\"primary\">\n    <p>\n      There are no videogames yet. You can import videogames to your{' '}\n      <a href=\"#\">list</a>.\n    </p>\n    <Button label=\"Import videogames\" onClick={() => alert('click')}></Button>\n  </EmptyState>\n);"
+          ]
+        },
+        "design-system-atoms-emptystate--primary-basic": {
+          "id": "design-system-atoms-emptystate--primary-basic",
+          "name": "Primary Basic",
+          "snippet": "const PrimaryBasic = () => (\n  <EmptyState variant=\"primary\">\n    <p>No data</p>\n  </EmptyState>\n);",
+          "template": [
+            "const PrimaryBasic = () => (\n  <EmptyState variant=\"primary\">\n    <p>No data</p>\n  </EmptyState>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

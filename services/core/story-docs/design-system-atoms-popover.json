@@ -1,0 +1,62 @@
+{
+  "components": {
+    "design-system-atoms-popover": {
+      "id": "design-system-atoms-popover",
+      "name": "Popover",
+      "path": "./src/stories/Popover.stories.tsx",
+      "import": "import { Button, Popover, PopoverMenu, PopoverMenuOption } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-popover--menu-with-link-options": {
+          "id": "design-system-atoms-popover--menu-with-link-options",
+          "name": "Menu With Link Options",
+          "snippet": "const MenuWithLinkOptions = (props: PopoverProps) => (\n  <div style={{ display: 'flex', justifyContent: 'center' }}>\n    <Popover\n      {...props}\n      renderButton={({ toggle }) => (\n        <Button\n          variant=\"primary-outlined\"\n          label=\"Open popover\"\n          onClick={toggle}\n        />\n      )}\n    >\n      <PopoverMenu>\n        <PopoverMenuOption\n          active\n          href=\"#\"\n          variant=\"primary\"\n          title=\"Profile\"\n        />\n        <PopoverMenuOption\n          href=\"#\"\n          variant=\"primary\"\n          title=\"Change password\"\n        />\n        <PopoverMenuOption\n          disabled\n          href=\"#\"\n          variant=\"primary\"\n          title=\"Logout\"\n        />\n      </PopoverMenu>\n    </Popover>\n  </div>\n);",
+          "template": [
+            "const MenuWithLinkOptions = (props: PopoverProps) => (\n  <div style={{ display: 'flex', justifyContent: 'center' }}>\n    <Popover\n      {...props}\n      renderButton={({ toggle }) => (\n        <Button\n          variant=\"primary-outlined\"\n          label=\"Open popover\"\n          onClick={toggle}\n        />\n      )}\n    >\n      <PopoverMenu>\n        <PopoverMenuOption\n          active\n          href=\"#\"\n          variant=\"primary\"\n          title=\"Profile\"\n        />\n        <PopoverMenuOption\n          href=\"#\"\n          variant=\"primary\"\n          title=\"Change password\"\n        />\n        <PopoverMenuOption\n          disabled\n          href=\"#\"\n          variant=\"primary\"\n          title=\"Logout\"\n        />\n      </PopoverMenu>\n    </Popover>\n  </div>\n);"
+          ]
+        },
+        "design-system-atoms-popover--menu-with-button-options": {
+          "id": "design-system-atoms-popover--menu-with-button-options",
+          "name": "Menu With Button Options",
+          "snippet": "const MenuWithButtonOptions = () => (\n  <Popover\n    renderButton={({ toggle }) => (\n      <Button\n        variant=\"primary-outlined\"\n        label=\"Open popover\"\n        onClick={toggle}\n      />\n    )}\n  >\n    <PopoverMenu>\n      <PopoverMenuOption\n        active\n        onClick={() => alert('Profile')}\n        variant=\"primary\"\n        title=\"Profile\"\n      />\n      <PopoverMenuOption\n        onClick={() => alert('Change password')}\n        variant=\"primary\"\n        title=\"Change password\"\n      />\n      <PopoverMenuOption\n        disabled\n        onClick={() => alert('Logout')}\n        variant=\"primary\"\n        title=\"Logout\"\n      />\n    </PopoverMenu>\n  </Popover>\n);",
+          "template": [
+            "const MenuWithButtonOptions = () => (\n  <Popover",
+            {
+              "kind": "attr",
+              "arg": "renderButton",
+              "text": "\n    renderButton={({ toggle }) => (\n      <Button\n        variant=\"primary-outlined\"\n        label=\"Open popover\"\n        onClick={toggle}\n      />\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "renderButton",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <PopoverMenu>\n      <PopoverMenuOption\n        active\n        onClick={() => alert('Profile')}\n        variant=\"primary\"\n        title=\"Profile\"\n      />\n      <PopoverMenuOption\n        onClick={() => alert('Change password')}\n        variant=\"primary\"\n        title=\"Change password\"\n      />\n      <PopoverMenuOption\n        disabled\n        onClick={() => alert('Logout')}\n        variant=\"primary\"\n        title=\"Logout\"\n      />\n    </PopoverMenu>",
+              "space": "\n    "
+            },
+            "\n  </Popover>\n);"
+          ]
+        },
+        "design-system-atoms-popover--menu-with-icons": {
+          "id": "design-system-atoms-popover--menu-with-icons",
+          "name": "Menu With Icons",
+          "snippet": "const MenuWithIcons = (props: PopoverProps) => (\n  <div style={{ display: 'flex', justifyContent: 'center' }}>\n    <Popover\n      {...props}\n      renderButton={({ toggle }) => (\n        <Button\n          variant=\"primary-outlined\"\n          label=\"Open popover\"\n          onClick={toggle}\n        />\n      )}\n    >\n      <PopoverMenu>\n        <PopoverMenuOption\n          active\n          href=\"#\"\n          variant=\"primary\"\n          title=\"Profile\"\n          leftIcon=\"Export\"\n        />\n        <PopoverMenuOption\n          href=\"#\"\n          variant=\"primary\"\n          title=\"Change password\"\n          leftIcon=\"Export\"\n        />\n        <PopoverMenuOption\n          disabled\n          href=\"#\"\n          variant=\"primary\"\n          title=\"Logout\"\n          leftIcon=\"Export\"\n        />\n      </PopoverMenu>\n    </Popover>\n  </div>\n);",
+          "template": [
+            "const MenuWithIcons = (props: PopoverProps) => (\n  <div style={{ display: 'flex', justifyContent: 'center' }}>\n    <Popover\n      {...props}\n      renderButton={({ toggle }) => (\n        <Button\n          variant=\"primary-outlined\"\n          label=\"Open popover\"\n          onClick={toggle}\n        />\n      )}\n    >\n      <PopoverMenu>\n        <PopoverMenuOption\n          active\n          href=\"#\"\n          variant=\"primary\"\n          title=\"Profile\"\n          leftIcon=\"Export\"\n        />\n        <PopoverMenuOption\n          href=\"#\"\n          variant=\"primary\"\n          title=\"Change password\"\n          leftIcon=\"Export\"\n        />\n        <PopoverMenuOption\n          disabled\n          href=\"#\"\n          variant=\"primary\"\n          title=\"Logout\"\n          leftIcon=\"Export\"\n        />\n      </PopoverMenu>\n    </Popover>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

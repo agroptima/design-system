@@ -1,0 +1,165 @@
+{
+  "components": {
+    "design-system-atoms-daterangepicker": {
+      "id": "design-system-atoms-daterangepicker",
+      "name": "DateRangePicker",
+      "path": "./src/stories/DateRangePicker.stories.ts",
+      "import": "import { DateRangePicker } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-daterangepicker--with-date-range-selected": {
+          "id": "design-system-atoms-daterangepicker--with-date-range-selected",
+          "name": "With Date Range Selected",
+          "snippet": "const WithDateRangeSelected = () => (\n  <DateRangePicker\n    variant=\"primary\"\n    onSelect={(date) => console.log('onSelect date:', date)}\n    defaultValue={{ from: '2024-01-02', to: '2024-01-12' }}\n    lng=\"en\"\n  />\n);",
+          "template": [
+            "const WithDateRangeSelected = () => (\n  <DateRangePicker",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelect",
+              "text": "\n    onSelect={(date) => console.log('onSelect date:', date)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={{ from: '2024-01-02', to: '2024-01-12' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lng",
+              "text": "\n    lng=\"en\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "onSelect",
+                "defaultValue",
+                "lng"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-daterangepicker--date-range-picker-with-input": {
+          "id": "design-system-atoms-daterangepicker--date-range-picker-with-input",
+          "name": "Date Range Picker With Input",
+          "snippet": "const DateRangePickerWithInput = () => (\n  <DateRangePicker\n    variant=\"primary\"\n    onSelect={(date) => console.log('onSelect date:', date)}\n    defaultValue={{ from: '2024-01-02', to: '2024-01-12' }}\n    lng=\"en\"\n    withInput\n  />\n);",
+          "template": [
+            "const DateRangePickerWithInput = () => (\n  <DateRangePicker",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelect",
+              "text": "\n    onSelect={(date) => console.log('onSelect date:', date)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={{ from: '2024-01-02', to: '2024-01-12' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lng",
+              "text": "\n    lng=\"en\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "withInput",
+              "text": "\n    withInput",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "onSelect",
+                "defaultValue",
+                "lng",
+                "withInput"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-daterangepicker--date-range-picker-with-errors": {
+          "id": "design-system-atoms-daterangepicker--date-range-picker-with-errors",
+          "name": "Date Range Picker With Errors",
+          "snippet": "const DateRangePickerWithErrors = () => (\n  <DateRangePicker\n    variant=\"primary\"\n    onSelect={(date) => console.log('onSelect date:', date)}\n    lng=\"en\"\n    defaultValue={{ from: '2024-01-02', to: '2024-01-12' }}\n    errors={['Date is required', 'Another error']}\n  />\n);",
+          "template": [
+            "const DateRangePickerWithErrors = () => (\n  <DateRangePicker",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelect",
+              "text": "\n    onSelect={(date) => console.log('onSelect date:', date)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lng",
+              "text": "\n    lng=\"en\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={{ from: '2024-01-02', to: '2024-01-12' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errors",
+              "text": "\n    errors={['Date is required', 'Another error']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "onSelect",
+                "lng",
+                "defaultValue",
+                "errors"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

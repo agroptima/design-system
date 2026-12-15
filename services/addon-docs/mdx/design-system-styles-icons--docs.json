@@ -1,0 +1,18 @@
+{
+  "components": {
+    "design-system-styles-icons--docs": {
+      "id": "design-system-styles-icons--docs",
+      "name": "design-system-styles-icons--docs",
+      "docs": {
+        "design-system-styles-icons--docs": {
+          "id": "design-system-styles-icons--docs",
+          "name": "Docs",
+          "path": "./src/stories/Icons.mdx",
+          "title": "Design System/Styles/Icons",
+          "content": "import { Meta, Title, IconGallery, IconItem } from '@storybook/addon-docs/blocks'\nimport { icons } from '../icons'\n\n<Meta title=\"Design System/Styles/Icons\" tags={['Styles', 'Documentation','!Components']} />\n\n# Icons\n\n📁 You can find the source icons on this [link](https://groupeisagri.sharepoint.com/sites/Maya_Espana/Drive%20Agroptima/Forms/AllItems.aspx?id=%2Fsites%2FMaya%5FEspana%2FDrive%20Agroptima%2F06%20%2D%20DESIGN%2F01%2E%20Bodegas%2FDesign%20system%2FRecursos%2Ficons\\&viewid=c0618b1a%2Dc398%2D461b%2D85e6%2Df088fc5fee72).\n\nℹ️ If you need to edit the svgo default options, check this [link](https://stackoverflow.com/a/70360615).\n\n<IconGallery>\n  {\n    Object.values(icons).map((Icon) => {\n      return(\n        <IconItem name={Icon['name'].substring(3)}>\n          <Icon />\n        </IconItem>\n      )\n    })\n  }\n</IconGallery>\n",
+          "summary": "# Icons 📁 You can find the source icons on this [link](https://groupeisagri.sharepoint.co..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "components": {
+    "design-system-atoms-popovermenu": {
+      "id": "design-system-atoms-popovermenu",
+      "name": "PopoverMenuOption",
+      "path": "./src/stories/PopoverMenu.stories.tsx",
+      "import": "import { PopoverMenu, PopoverMenuOption } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-popovermenu--menu": {
+          "id": "design-system-atoms-popovermenu--menu",
+          "name": "Menu",
+          "snippet": "const Menu = () => (\n  <PopoverMenu>\n    <PopoverMenuOption active href=\"#\" variant=\"primary\" title=\"Profile\" />\n    <PopoverMenuOption href=\"#\" variant=\"primary\" title=\"Change password\" />\n    <PopoverMenuOption disabled href=\"#\" variant=\"primary\" title=\"Logout\" />\n  </PopoverMenu>\n);",
+          "template": [
+            "const Menu = () => (\n  <PopoverMenu>\n    <PopoverMenuOption active href=\"#\" variant=\"primary\" title=\"Profile\" />\n    <PopoverMenuOption href=\"#\" variant=\"primary\" title=\"Change password\" />\n    <PopoverMenuOption disabled href=\"#\" variant=\"primary\" title=\"Logout\" />\n  </PopoverMenu>\n);"
+          ]
+        },
+        "design-system-atoms-popovermenu--menu-with-icons": {
+          "id": "design-system-atoms-popovermenu--menu-with-icons",
+          "name": "Menu With Icons",
+          "snippet": "const MenuWithIcons = () => (\n  <PopoverMenu>\n    <PopoverMenuOption\n      active\n      href=\"#\"\n      variant=\"primary\"\n      title=\"Profile\"\n      leftIcon=\"Export\"\n    />\n    <PopoverMenuOption\n      href=\"#\"\n      variant=\"primary\"\n      title=\"Change password\"\n      leftIcon=\"Export\"\n    />\n    <PopoverMenuOption\n      disabled\n      href=\"#\"\n      variant=\"primary\"\n      title=\"Logout\"\n      leftIcon=\"Export\"\n    />\n  </PopoverMenu>\n);",
+          "template": [
+            "const MenuWithIcons = () => (\n  <PopoverMenu>\n    <PopoverMenuOption\n      active\n      href=\"#\"\n      variant=\"primary\"\n      title=\"Profile\"\n      leftIcon=\"Export\"\n    />\n    <PopoverMenuOption\n      href=\"#\"\n      variant=\"primary\"\n      title=\"Change password\"\n      leftIcon=\"Export\"\n    />\n    <PopoverMenuOption\n      disabled\n      href=\"#\"\n      variant=\"primary\"\n      title=\"Logout\"\n      leftIcon=\"Export\"\n    />\n  </PopoverMenu>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

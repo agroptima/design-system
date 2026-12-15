@@ -1,0 +1,29 @@
+{
+  "components": {
+    "design-system-atoms-actionsmenu": {
+      "id": "design-system-atoms-actionsmenu",
+      "name": "ActionsMenu",
+      "path": "./src/stories/ActionsMenu.stories.tsx",
+      "import": "import { ActionsMenu, PopoverMenuOption } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-actionsmenu--with-links": {
+          "id": "design-system-atoms-actionsmenu--with-links",
+          "name": "With Links",
+          "snippet": "const WithLinks = () => (\n  <ActionsMenu accessibilityLabel=\"More options\">\n    <PopoverMenuOption\n      active\n      href=\"#\"\n      variant=\"primary\"\n      title=\"Save\"\n      leftIcon=\"Export\"\n    />\n    <PopoverMenuOption\n      href=\"#\"\n      variant=\"primary\"\n      title=\"Restart level\"\n      leftIcon=\"Export\"\n    />\n    <PopoverMenuOption\n      disabled\n      href=\"#\"\n      variant=\"primary\"\n      title=\"Back to main menu\"\n      leftIcon=\"Export\"\n    />\n  </ActionsMenu>\n);",
+          "template": [
+            "const WithLinks = () => (\n  <ActionsMenu accessibilityLabel=\"More options\">\n    <PopoverMenuOption\n      active\n      href=\"#\"\n      variant=\"primary\"\n      title=\"Save\"\n      leftIcon=\"Export\"\n    />\n    <PopoverMenuOption\n      href=\"#\"\n      variant=\"primary\"\n      title=\"Restart level\"\n      leftIcon=\"Export\"\n    />\n    <PopoverMenuOption\n      disabled\n      href=\"#\"\n      variant=\"primary\"\n      title=\"Back to main menu\"\n      leftIcon=\"Export\"\n    />\n  </ActionsMenu>\n);"
+          ]
+        },
+        "design-system-atoms-actionsmenu--with-buttons": {
+          "id": "design-system-atoms-actionsmenu--with-buttons",
+          "name": "With Buttons",
+          "snippet": "const WithButtons = () => (\n  <ActionsMenu accessibilityLabel=\"More options\">\n    <PopoverMenuOption\n      active\n      onClick={() => alert('Save')}\n      variant=\"primary\"\n      title=\"Save\"\n      leftIcon=\"Export\"\n    />\n    <PopoverMenuOption\n      onClick={() => alert('Restart level')}\n      variant=\"primary\"\n      title=\"Restart level\"\n      leftIcon=\"Export\"\n    />\n    <PopoverMenuOption\n      disabled\n      onClick={() => alert('Back to main menu')}\n      variant=\"primary\"\n      title=\"Back to main menu\"\n      leftIcon=\"Export\"\n    />\n  </ActionsMenu>\n);",
+          "template": [
+            "const WithButtons = () => (\n  <ActionsMenu accessibilityLabel=\"More options\">\n    <PopoverMenuOption\n      active\n      onClick={() => alert('Save')}\n      variant=\"primary\"\n      title=\"Save\"\n      leftIcon=\"Export\"\n    />\n    <PopoverMenuOption\n      onClick={() => alert('Restart level')}\n      variant=\"primary\"\n      title=\"Restart level\"\n      leftIcon=\"Export\"\n    />\n    <PopoverMenuOption\n      disabled\n      onClick={() => alert('Back to main menu')}\n      variant=\"primary\"\n      title=\"Back to main menu\"\n      leftIcon=\"Export\"\n    />\n  </ActionsMenu>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

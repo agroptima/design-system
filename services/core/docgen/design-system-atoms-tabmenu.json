@@ -1,0 +1,66 @@
+{
+  "components": {
+    "design-system-atoms-tabmenu": {
+      "id": "design-system-atoms-tabmenu",
+      "path": "./src/stories/TabMenu.stories.tsx",
+      "name": "TabMenu",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TabMenu",
+        "exportName": "TabMenu",
+        "filePath": "src/atoms/TabMenu/index.ts",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "TabMenuProps",
+              "fileName": "src/atoms/TabMenu/TabMenu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TabMenuProps",
+                "fileName": "src/atoms/TabMenu/TabMenu.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"primary\"",
+            "name": "enum",
+            "value": [
+              "primary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

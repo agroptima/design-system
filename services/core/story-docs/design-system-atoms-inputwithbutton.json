@@ -1,0 +1,65 @@
+{
+  "components": {
+    "design-system-atoms-inputwithbutton": {
+      "id": "design-system-atoms-inputwithbutton",
+      "name": "InputWithButton",
+      "path": "./src/stories/InputWithButton.stories.tsx",
+      "import": "import { Button, Input, InputWithButton } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-inputwithbutton--primary": {
+          "id": "design-system-atoms-inputwithbutton--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <InputWithButton>\n    <>\n      <Input\n        fullWidth\n        ellipsis\n        defaultValue=\"Lorem ipsum dolor sit amet, consectetur adipiscing elit\"\n        variant=\"borderless\"\n        label=\"Input with button\"\n        id=\"input-with-button\"\n        readOnly\n      />\n      <Button type=\"button\" label=\"Action\" className=\"button\" />\n    </>\n  </InputWithButton>\n);",
+          "template": [
+            "const Primary = () => (\n  <InputWithButton",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <Input\n        fullWidth\n        ellipsis\n        defaultValue=\"Lorem ipsum dolor sit amet, consectetur adipiscing elit\"\n        variant=\"borderless\"\n        label=\"Input with button\"\n        id=\"input-with-button\"\n        readOnly\n      />\n      <Button type=\"button\" label=\"Action\" className=\"button\" />\n    </>",
+              "space": "\n    "
+            },
+            "\n  </InputWithButton>\n);"
+          ]
+        },
+        "design-system-atoms-inputwithbutton--with-error": {
+          "id": "design-system-atoms-inputwithbutton--with-error",
+          "name": "With Error",
+          "snippet": "const WithError = () => (\n  <InputWithButton>\n    <>\n      <Input\n        fullWidth\n        ellipsis\n        defaultValue=\"Lorem ipsum dolor sit amet, consectetur adipiscing elit\"\n        variant=\"borderless\"\n        label=\"Input with button\"\n        id=\"input-with-button\"\n        readOnly\n        errors={['This is an error message']}\n      />\n      <Button type=\"button\" label=\"Action\" className=\"button\" />\n    </>\n  </InputWithButton>\n);",
+          "template": [
+            "const WithError = () => (\n  <InputWithButton",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <Input\n        fullWidth\n        ellipsis\n        defaultValue=\"Lorem ipsum dolor sit amet, consectetur adipiscing elit\"\n        variant=\"borderless\"\n        label=\"Input with button\"\n        id=\"input-with-button\"\n        readOnly\n        errors={['This is an error message']}\n      />\n      <Button type=\"button\" label=\"Action\" className=\"button\" />\n    </>",
+              "space": "\n    "
+            },
+            "\n  </InputWithButton>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

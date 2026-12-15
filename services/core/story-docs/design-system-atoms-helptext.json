@@ -1,0 +1,102 @@
+{
+  "components": {
+    "design-system-atoms-helptext": {
+      "id": "design-system-atoms-helptext",
+      "name": "HelpText",
+      "path": "./src/stories/HelpText.stories.ts",
+      "import": "import { HelpText } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-helptext--default": {
+          "id": "design-system-atoms-helptext--default",
+          "name": "Default",
+          "snippet": "const Default = () => <HelpText helpText=\"This text can help you\" />;",
+          "template": [
+            "const Default = () => <HelpText",
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": " helpText=\"This text can help you\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "helpText"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "design-system-atoms-helptext--with-variant-icon": {
+          "id": "design-system-atoms-helptext--with-variant-icon",
+          "name": "With Variant Icon",
+          "snippet": "const WithVariantIcon = () => (\n  <HelpText helpText=\"This text can help you\" variant=\"warning\" />\n);",
+          "template": [
+            "const WithVariantIcon = () => (\n  <HelpText",
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": " helpText=\"This text can help you\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"warning\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "helpText",
+                "variant"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "design-system-atoms-helptext--width-errors": {
+          "id": "design-system-atoms-helptext--width-errors",
+          "name": "Width Errors",
+          "snippet": "const WidthErrors = () => (\n  <HelpText\n    helpText=\"This text can help you\"\n    errors={[\n      'This is an error',\n      'This is another error',\n      'This is a third error',\n    ]}\n  />\n);",
+          "template": [
+            "const WidthErrors = () => (\n  <HelpText",
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This text can help you\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errors",
+              "text": "\n    errors={[\n      'This is an error',\n      'This is another error',\n      'This is a third error',\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "helpText",
+                "errors"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

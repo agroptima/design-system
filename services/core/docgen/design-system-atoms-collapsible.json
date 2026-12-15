@@ -1,0 +1,240 @@
+{
+  "components": {
+    "design-system-atoms-collapsible": {
+      "id": "design-system-atoms-collapsible",
+      "path": "./src/stories/Collapsible.stories.tsx",
+      "name": "Collapsible",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Collapsible",
+        "exportName": "Collapsible",
+        "filePath": "src/atoms/Collapsible/index.ts",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CollapsibleProps",
+              "fileName": "src/atoms/Collapsible/Collapsible.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CollapsibleProps",
+                "fileName": "src/atoms/Collapsible/Collapsible.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"secondary\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "CollapsibleProps",
+              "fileName": "src/atoms/Collapsible/Collapsible.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CollapsibleProps",
+                "fileName": "src/atoms/Collapsible/Collapsible.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CollapsibleProps",
+              "fileName": "src/atoms/Collapsible/Collapsible.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CollapsibleProps",
+                "fileName": "src/atoms/Collapsible/Collapsible.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CollapsibleProps",
+              "fileName": "src/atoms/Collapsible/Collapsible.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CollapsibleProps",
+                "fileName": "src/atoms/Collapsible/Collapsible.tsx"
+              }
+            ]
+          },
+          "form": {
+            "name": "form",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CollapsibleProps",
+              "fileName": "src/atoms/Collapsible/Collapsible.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CollapsibleProps",
+                "fileName": "src/atoms/Collapsible/Collapsible.tsx"
+              }
+            ]
+          },
+          "noHorizontalPadding": {
+            "name": "noHorizontalPadding",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CollapsibleProps",
+              "fileName": "src/atoms/Collapsible/Collapsible.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CollapsibleProps",
+                "fileName": "src/atoms/Collapsible/Collapsible.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"secondary\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "form": {
+          "name": "form",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "noHorizontalPadding": {
+          "name": "noHorizontalPadding",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

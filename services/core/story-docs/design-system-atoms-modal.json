@@ -1,0 +1,458 @@
+{
+  "components": {
+    "design-system-atoms-modal": {
+      "id": "design-system-atoms-modal",
+      "name": "Modal",
+      "path": "./src/stories/Modal.stories.tsx",
+      "import": "import {\n  Button,\n  Collapsible,\n  Divider,\n  FormContainer,\n  Input,\n  LoremIpsum,\n  Modal,\n  ModalBody,\n  ModalCloseButton,\n  ModalDialog,\n  ModalFooter,\n  ModalHeader,\n  ModalTitle,\n  Select,\n} from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-modal--info": {
+          "id": "design-system-atoms-modal--info",
+          "name": "Info",
+          "snippet": "const Info = () => (\n  <Modal\n    isOpen\n    id=\"info-dangerous-alone\"\n    variant=\"info\"\n    title=\"It's dangerous to go alone!\"\n    buttons={[\n      {\n        label: 'Done',\n        onClick: () => alert('click'),\n      },\n    ]}\n  >\n    Take this 🗡️\n  </Modal>\n);",
+          "template": [
+            "const Info = () => (\n  <Modal",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"info-dangerous-alone\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"info\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"It's dangerous to go alone!\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "buttons",
+              "text": "\n    buttons={[\n      {\n        label: 'Done',\n        onClick: () => alert('click'),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "id",
+                "variant",
+                "title",
+                "buttons",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Take this 🗡️",
+              "space": "\n    "
+            },
+            "\n  </Modal>\n);"
+          ]
+        },
+        "design-system-atoms-modal--success": {
+          "id": "design-system-atoms-modal--success",
+          "name": "Success",
+          "snippet": "const Success = () => (\n  <Modal\n    isOpen\n    id=\"success-dangerous-alone\"\n    variant=\"success\"\n    title=\"It's dangerous to go alone!\"\n    buttons={[\n      {\n        label: 'Done',\n        onClick: () => alert('click'),\n      },\n    ]}\n  >\n    Take this 🗡️\n  </Modal>\n);",
+          "template": [
+            "const Success = () => (\n  <Modal",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"success-dangerous-alone\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"success\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"It's dangerous to go alone!\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "buttons",
+              "text": "\n    buttons={[\n      {\n        label: 'Done',\n        onClick: () => alert('click'),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "id",
+                "variant",
+                "title",
+                "buttons",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Take this 🗡️",
+              "space": "\n    "
+            },
+            "\n  </Modal>\n);"
+          ]
+        },
+        "design-system-atoms-modal--warning": {
+          "id": "design-system-atoms-modal--warning",
+          "name": "Warning",
+          "snippet": "const Warning = () => (\n  <Modal\n    isOpen\n    id=\"warning-dangerous-alone\"\n    variant=\"warning\"\n    title=\"It's dangerous to go alone!\"\n    buttons={[\n      {\n        label: 'Done',\n        onClick: () => alert('click'),\n      },\n    ]}\n  >\n    Take this 🗡️\n  </Modal>\n);",
+          "template": [
+            "const Warning = () => (\n  <Modal",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"warning-dangerous-alone\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"warning\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"It's dangerous to go alone!\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "buttons",
+              "text": "\n    buttons={[\n      {\n        label: 'Done',\n        onClick: () => alert('click'),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "id",
+                "variant",
+                "title",
+                "buttons",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Take this 🗡️",
+              "space": "\n    "
+            },
+            "\n  </Modal>\n);"
+          ]
+        },
+        "design-system-atoms-modal--error": {
+          "id": "design-system-atoms-modal--error",
+          "name": "Error",
+          "snippet": "const Error = () => (\n  <Modal\n    isOpen\n    id=\"error-dangerous-alone\"\n    variant=\"error\"\n    title=\"It's dangerous to go alone!\"\n    buttons={[\n      {\n        label: 'Done',\n        onClick: () => alert('click'),\n      },\n    ]}\n  >\n    Take this 🗡️\n  </Modal>\n);",
+          "template": [
+            "const Error = () => (\n  <Modal",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"error-dangerous-alone\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"error\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"It's dangerous to go alone!\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "buttons",
+              "text": "\n    buttons={[\n      {\n        label: 'Done',\n        onClick: () => alert('click'),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "id",
+                "variant",
+                "title",
+                "buttons",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Take this 🗡️",
+              "space": "\n    "
+            },
+            "\n  </Modal>\n);"
+          ]
+        },
+        "design-system-atoms-modal--delete-or-discard": {
+          "id": "design-system-atoms-modal--delete-or-discard",
+          "name": "Delete Or Discard",
+          "snippet": "const DeleteOrDiscard = () => (\n  <Modal\n    isOpen\n    id=\"discard-dangerous-alone\"\n    variant=\"discard\"\n    title=\"The far horizon was always steamy and indistinct\"\n    buttons={[\n      {\n        label: 'Cancel',\n        variant: 'neutral',\n        onClick: () => alert('click'),\n      },\n      {\n        label: 'Delete',\n        variant: 'error',\n        onClick: () => alert('click'),\n      },\n    ]}\n  >\n    {'But I could see that great jungles of unknown tree-ferns, calamites, \\n' +\n    'lepidodendra, and sigillaria lay outside the city, their fantastic \\n' +\n    'frondage waving mockingly in the shifting vapours. Now and then there \\n' +\n    'would be suggestions of motion in the sky, but these my early visions \\n' +\n    'never resolved.'}\n  </Modal>\n);",
+          "template": [
+            "const DeleteOrDiscard = () => (\n  <Modal",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"discard-dangerous-alone\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"discard\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"The far horizon was always steamy and indistinct\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "buttons",
+              "text": "\n    buttons={[\n      {\n        label: 'Cancel',\n        variant: 'neutral',\n        onClick: () => alert('click'),\n      },\n      {\n        label: 'Delete',\n        variant: 'error',\n        onClick: () => alert('click'),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "id",
+                "variant",
+                "title",
+                "buttons",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {'But I could see that great jungles of unknown tree-ferns, calamites, \\n' +\n    'lepidodendra, and sigillaria lay outside the city, their fantastic \\n' +\n    'frondage waving mockingly in the shifting vapours. Now and then there \\n' +\n    'would be suggestions of motion in the sky, but these my early visions \\n' +\n    'never resolved.'}",
+              "space": "\n    "
+            },
+            "\n  </Modal>\n);"
+          ]
+        },
+        "design-system-atoms-modal--large-modal": {
+          "id": "design-system-atoms-modal--large-modal",
+          "name": "Large Modal",
+          "snippet": "const LargeModal = () => (\n  <Modal\n    isOpen\n    id=\"large-modal\"\n    title=\"Large Modal Example\"\n    buttons={[\n      {\n        label: 'Close',\n        type: 'button',\n        variant: 'neutral',\n        onClick: () => alert('Close'),\n      },\n      { label: 'Save' },\n    ]}\n  >\n    <ALotOfContent />\n  </Modal>\n);",
+          "template": [
+            "const LargeModal = () => (\n  <Modal",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"large-modal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Large Modal Example\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "buttons",
+              "text": "\n    buttons={[\n      {\n        label: 'Close',\n        type: 'button',\n        variant: 'neutral',\n        onClick: () => alert('Close'),\n      },\n      { label: 'Save' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "id",
+                "title",
+                "buttons",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <ALotOfContent />",
+              "space": "\n    "
+            },
+            "\n  </Modal>\n);"
+          ],
+          "warning": "Incomplete snippet: `ALotOfContent` could not be resolved statically."
+        },
+        "design-system-atoms-modal--scrollable-modal": {
+          "id": "design-system-atoms-modal--scrollable-modal",
+          "name": "Scrollable Modal",
+          "snippet": "const ScrollableModal = () => (\n  <Modal\n    isOpen\n    id=\"scrollable-modal\"\n    scrollable\n    onClose={() => alert('close')}\n    title=\"Scrollable Modal Example\"\n    buttons={[\n      {\n        label: 'Close',\n        variant: 'neutral',\n        onClick: () => alert('close'),\n      },\n    ]}\n  >\n    <ALotOfContent />\n  </Modal>\n);",
+          "template": [
+            "const ScrollableModal = () => (\n  <Modal",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"scrollable-modal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "scrollable",
+              "text": "\n    scrollable",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => alert('close')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Scrollable Modal Example\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "buttons",
+              "text": "\n    buttons={[\n      {\n        label: 'Close',\n        variant: 'neutral',\n        onClick: () => alert('close'),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "id",
+                "scrollable",
+                "onClose",
+                "title",
+                "buttons",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <ALotOfContent />",
+              "space": "\n    "
+            },
+            "\n  </Modal>\n);"
+          ],
+          "warning": "Incomplete snippet: `ALotOfContent` could not be resolved statically."
+        },
+        "design-system-atoms-modal--detail-modal": {
+          "id": "design-system-atoms-modal--detail-modal",
+          "name": "Detail Modal",
+          "snippet": "const DetailModal = () => {\n  return <OpenAndCloseDetailModal />\n};",
+          "template": [
+            "const DetailModal = () => {\n  return <OpenAndCloseDetailModal />\n};"
+          ]
+        },
+        "design-system-atoms-modal--form-modal": {
+          "id": "design-system-atoms-modal--form-modal",
+          "name": "Form Modal",
+          "snippet": "const FormModal = () => {\n  return <OpenAndCloseFormModal />\n};",
+          "template": [
+            "const FormModal = () => {\n  return <OpenAndCloseFormModal />\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

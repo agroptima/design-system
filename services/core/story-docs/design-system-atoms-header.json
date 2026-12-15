@@ -1,0 +1,21 @@
+{
+  "components": {
+    "design-system-atoms-header": {
+      "id": "design-system-atoms-header",
+      "name": "Header",
+      "path": "./src/stories/Header.stories.tsx",
+      "import": "import { Header, IconButton } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-header--primary": {
+          "id": "design-system-atoms-header--primary",
+          "name": "Primary",
+          "snippet": "const Primary = (props: HeaderProps) => (\n  <div style={{ position: 'absolute', top: 0, left: 0 }}>\n    <Header {...props}>\n      <h1>Header Title</h1>\n\n      <IconButton\n        icon=\"UserMenu\"\n        variant=\"secondary\"\n        accessibilityLabel=\"User menu button\"\n      />\n    </Header>\n  </div>\n);",
+          "template": [
+            "const Primary = (props: HeaderProps) => (\n  <div style={{ position: 'absolute', top: 0, left: 0 }}>\n    <Header {...props}>\n      <h1>Header Title</h1>\n\n      <IconButton\n        icon=\"UserMenu\"\n        variant=\"secondary\"\n        accessibilityLabel=\"User menu button\"\n      />\n    </Header>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

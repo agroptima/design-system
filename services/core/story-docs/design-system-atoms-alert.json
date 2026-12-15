@@ -1,0 +1,237 @@
+{
+  "components": {
+    "design-system-atoms-alert": {
+      "id": "design-system-atoms-alert",
+      "name": "Alert",
+      "path": "./src/stories/Alert.stories.tsx",
+      "import": "import { Alert } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-alert--info": {
+          "id": "design-system-atoms-alert--info",
+          "name": "Info",
+          "snippet": "const Info = () => (\n  <Alert\n    id=\"info-alert\"\n    variant=\"info\"\n    text=\"Thank you! But our princess is in another castle!\"\n  />\n);",
+          "template": [
+            "const Info = () => (\n  <Alert",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"info-alert\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"info\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"Thank you! But our princess is in another castle!\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "variant",
+                "text"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-alert--success": {
+          "id": "design-system-atoms-alert--success",
+          "name": "Success",
+          "snippet": "const Success = () => (\n  <Alert\n    id=\"success-alert\"\n    variant=\"success\"\n    text=\"Thank you! But our princess is in another castle!\"\n  />\n);",
+          "template": [
+            "const Success = () => (\n  <Alert",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"success-alert\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"success\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"Thank you! But our princess is in another castle!\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "variant",
+                "text"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-alert--success-with-link": {
+          "id": "design-system-atoms-alert--success-with-link",
+          "name": "Success With Link",
+          "snippet": "const SuccessWithLink = () => (\n  <Alert\n    id=\"success-alert\"\n    variant=\"success\"\n    text={<a href=\"http://fakelink.com\">Go to another castle</a>}\n  />\n);",
+          "template": [
+            "const SuccessWithLink = () => (\n  <Alert\n    id=\"success-alert\"\n    variant=\"success\"\n    text={<a href=\"http://fakelink.com\">Go to another castle</a>}\n  />\n);"
+          ]
+        },
+        "design-system-atoms-alert--success-with-fade-out": {
+          "id": "design-system-atoms-alert--success-with-fade-out",
+          "name": "Success With Fade Out",
+          "snippet": "const SuccessWithFadeOut = () => (\n  <Alert\n    id=\"success-alert\"\n    variant=\"success\"\n    text=\"Thank you! But our princess is in another castle!\"\n    fadeOut\n  />\n);",
+          "template": [
+            "const SuccessWithFadeOut = () => (\n  <Alert",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"success-alert\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"success\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"Thank you! But our princess is in another castle!\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fadeOut",
+              "text": "\n    fadeOut",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "variant",
+                "text",
+                "fadeOut"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-alert--warning": {
+          "id": "design-system-atoms-alert--warning",
+          "name": "Warning",
+          "snippet": "const Warning = () => (\n  <Alert\n    id=\"warning-alert\"\n    variant=\"warning\"\n    text=\"Thank you! But our princess is in another castle!\"\n    button={{\n      accessibilityLabel: 'Close alert',\n      onClick: () => alert('click'),\n      icon: 'Close',\n    }}\n  />\n);",
+          "template": [
+            "const Warning = () => (\n  <Alert",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"warning-alert\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"warning\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"Thank you! But our princess is in another castle!\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "button",
+              "text": "\n    button={{\n      accessibilityLabel: 'Close alert',\n      onClick: () => alert('click'),\n      icon: 'Close',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "variant",
+                "text",
+                "button"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-alert--error": {
+          "id": "design-system-atoms-alert--error",
+          "name": "Error",
+          "snippet": "const Error = () => (\n  <Alert\n    id=\"error-alert\"\n    variant=\"error\"\n    text=\"Thank you! But our princess is in another castle!\"\n    button={{\n      accessibilityLabel: 'Close alert',\n      onClick: () => alert('click'),\n      icon: 'Close',\n    }}\n  />\n);",
+          "template": [
+            "const Error = () => (\n  <Alert",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"error-alert\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"error\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": "\n    text=\"Thank you! But our princess is in another castle!\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "button",
+              "text": "\n    button={{\n      accessibilityLabel: 'Close alert',\n      onClick: () => alert('click'),\n      icon: 'Close',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "variant",
+                "text",
+                "button"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

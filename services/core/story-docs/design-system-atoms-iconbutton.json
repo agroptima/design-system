@@ -1,0 +1,204 @@
+{
+  "components": {
+    "design-system-atoms-iconbutton": {
+      "id": "design-system-atoms-iconbutton",
+      "name": "IconButton",
+      "path": "./src/stories/IconButton.stories.ts",
+      "import": "import { IconButton } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-iconbutton--link": {
+          "id": "design-system-atoms-iconbutton--link",
+          "name": "Link",
+          "snippet": "const Link = () => (\n  <IconButton\n    icon=\"Edit\"\n    variant=\"primary\"\n    accessibilityLabel=\"Edit game\"\n    href=\"link.com\"\n    disabled={false}\n  />\n);",
+          "template": [
+            "const Link = () => (\n  <IconButton",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"Edit\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Edit game\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"link.com\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "variant",
+                "accessibilityLabel",
+                "href",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-iconbutton--primary": {
+          "id": "design-system-atoms-iconbutton--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <IconButton\n    icon=\"Delete\"\n    variant=\"primary\"\n    accessibilityLabel=\"Delete game\"\n    disabled={false}\n  />\n);",
+          "template": [
+            "const Primary = () => (\n  <IconButton",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"Delete\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Delete game\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "variant",
+                "accessibilityLabel",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-iconbutton--secondary": {
+          "id": "design-system-atoms-iconbutton--secondary",
+          "name": "Secondary",
+          "snippet": "const Secondary = () => (\n  <IconButton\n    icon=\"Delete\"\n    variant=\"secondary\"\n    accessibilityLabel=\"Delete game\"\n    disabled={false}\n  />\n);",
+          "template": [
+            "const Secondary = () => (\n  <IconButton",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"Delete\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"secondary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Delete game\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "variant",
+                "accessibilityLabel",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-iconbutton--tertiary": {
+          "id": "design-system-atoms-iconbutton--tertiary",
+          "name": "Tertiary",
+          "snippet": "const Tertiary = () => (\n  <IconButton\n    icon=\"Delete\"\n    variant=\"tertiary\"\n    accessibilityLabel=\"Delete game\"\n    disabled={false}\n  />\n);",
+          "template": [
+            "const Tertiary = () => (\n  <IconButton",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"Delete\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"tertiary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Delete game\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "variant",
+                "accessibilityLabel",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

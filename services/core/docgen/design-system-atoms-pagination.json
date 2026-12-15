@@ -1,0 +1,70 @@
+{
+  "components": {
+    "design-system-atoms-pagination": {
+      "id": "design-system-atoms-pagination",
+      "path": "./src/stories/Pagination.stories.tsx",
+      "name": "Pagination",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Pagination",
+        "exportName": "Pagination",
+        "filePath": "src/atoms/Pagination/index.ts",
+        "props": {
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"small\" | \"medium\"",
+              "value": [
+                {
+                  "value": "\"small\""
+                },
+                {
+                  "value": "\"medium\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'medium'"
+            },
+            "parent": {
+              "name": "PaginationProps",
+              "fileName": "src/atoms/Pagination/Pagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PaginationProps",
+                "fileName": "src/atoms/Pagination/Pagination.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"small\" | \"medium\"",
+            "name": "enum",
+            "value": [
+              "small",
+              "medium"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"small\" | \"medium\""
+            },
+            "defaultValue": {
+              "summary": "'medium'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

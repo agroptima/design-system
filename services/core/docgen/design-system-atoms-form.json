@@ -1,0 +1,84 @@
+{
+  "components": {
+    "design-system-atoms-form": {
+      "id": "design-system-atoms-form",
+      "path": "./src/stories/Form.stories.tsx",
+      "name": "Form",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Form",
+        "exportName": "Form",
+        "filePath": "src/atoms/Form/index.ts",
+        "props": {
+          "fluid": {
+            "name": "fluid",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormProps",
+              "fileName": "src/atoms/Form/Form.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FormProps",
+                "fileName": "src/atoms/Form/Form.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormProps",
+              "fileName": "src/atoms/Form/Form.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FormProps",
+                "fileName": "src/atoms/Form/Form.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "fluid": {
+          "name": "fluid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

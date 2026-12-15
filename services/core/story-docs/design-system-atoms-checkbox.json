@@ -1,0 +1,394 @@
+{
+  "components": {
+    "design-system-atoms-checkbox": {
+      "id": "design-system-atoms-checkbox",
+      "name": "Checkbox",
+      "path": "./src/stories/Checkbox.stories.tsx",
+      "import": "import { Checkbox } from 'agroptima-design-system';\nimport NextLink from 'next/link';",
+      "stories": {
+        "design-system-atoms-checkbox--primary": {
+          "id": "design-system-atoms-checkbox--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <Checkbox\n    accessibilityLabel=\"Marks if the user likes videogames\"\n    variant=\"primary\"\n    disabled={false}\n    id=\"checkbox-videogames-preference\"\n  >\n    Do you like videogames?\n  </Checkbox>\n);",
+          "template": [
+            "const Primary = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Marks if the user likes videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"checkbox-videogames-preference\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "accessibilityLabel",
+                "variant",
+                "disabled",
+                "id",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Do you like videogames?",
+              "space": "\n    "
+            },
+            "\n  </Checkbox>\n);"
+          ]
+        },
+        "design-system-atoms-checkbox--primary-without-label": {
+          "id": "design-system-atoms-checkbox--primary-without-label",
+          "name": "Primary Without Label",
+          "snippet": "const PrimaryWithoutLabel = () => (\n  <Checkbox\n    accessibilityLabel=\"Marks if the user likes videogames\"\n    variant=\"primary\"\n    disabled={false}\n    id=\"checkbox-videogames-preference\"\n    hideLabel\n  >\n    Do you like videogames?\n  </Checkbox>\n);",
+          "template": [
+            "const PrimaryWithoutLabel = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Marks if the user likes videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"checkbox-videogames-preference\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hideLabel",
+              "text": "\n    hideLabel",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "accessibilityLabel",
+                "variant",
+                "disabled",
+                "id",
+                "hideLabel",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Do you like videogames?",
+              "space": "\n    "
+            },
+            "\n  </Checkbox>\n);"
+          ]
+        },
+        "design-system-atoms-checkbox--disabled": {
+          "id": "design-system-atoms-checkbox--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Checkbox\n    accessibilityLabel=\"Marks if the user likes videogames\"\n    variant=\"primary\"\n    disabled\n    defaultChecked={false}\n    id=\"checkbox-videogames-preference\"\n  >\n    Do you like videogames?\n  </Checkbox>\n);",
+          "template": [
+            "const Disabled = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Marks if the user likes videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": "\n    defaultChecked={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"checkbox-videogames-preference\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "accessibilityLabel",
+                "variant",
+                "disabled",
+                "defaultChecked",
+                "id",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Do you like videogames?",
+              "space": "\n    "
+            },
+            "\n  </Checkbox>\n);"
+          ]
+        },
+        "design-system-atoms-checkbox--disabled-checked": {
+          "id": "design-system-atoms-checkbox--disabled-checked",
+          "name": "Disabled Checked",
+          "snippet": "const DisabledChecked = () => (\n  <Checkbox\n    accessibilityLabel=\"Marks if the user likes videogames\"\n    variant=\"primary\"\n    disabled\n    defaultChecked\n    id=\"checkbox-videogames-preference\"\n  >\n    Do you like videogames?\n  </Checkbox>\n);",
+          "template": [
+            "const DisabledChecked = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Marks if the user likes videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": "\n    defaultChecked",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"checkbox-videogames-preference\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "accessibilityLabel",
+                "variant",
+                "disabled",
+                "defaultChecked",
+                "id",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Do you like videogames?",
+              "space": "\n    "
+            },
+            "\n  </Checkbox>\n);"
+          ]
+        },
+        "design-system-atoms-checkbox--indeterminate": {
+          "id": "design-system-atoms-checkbox--indeterminate",
+          "name": "Indeterminate",
+          "snippet": "const Indeterminate = () => (\n  <Checkbox\n    accessibilityLabel=\"Marks if the user likes videogames\"\n    variant=\"primary\"\n    disabled={false}\n    defaultChecked\n    id=\"checkbox-videogames-preference\"\n    indeterminate\n  >\n    Do you like videogames?\n  </Checkbox>\n);",
+          "template": [
+            "const Indeterminate = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Marks if the user likes videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": "\n    defaultChecked",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"checkbox-videogames-preference\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "indeterminate",
+              "text": "\n    indeterminate",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "accessibilityLabel",
+                "variant",
+                "disabled",
+                "defaultChecked",
+                "id",
+                "indeterminate",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Do you like videogames?",
+              "space": "\n    "
+            },
+            "\n  </Checkbox>\n);"
+          ]
+        },
+        "design-system-atoms-checkbox--intermediate-disabled": {
+          "id": "design-system-atoms-checkbox--intermediate-disabled",
+          "name": "Intermediate Disabled",
+          "snippet": "const IntermediateDisabled = () => (\n  <Checkbox\n    accessibilityLabel=\"Marks if the user likes videogames\"\n    variant=\"primary\"\n    disabled\n    defaultChecked\n    indeterminate\n    id=\"checkbox-videogames-preference\"\n  >\n    Do you like videogames?\n  </Checkbox>\n);",
+          "template": [
+            "const IntermediateDisabled = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Marks if the user likes videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": "\n    defaultChecked",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "indeterminate",
+              "text": "\n    indeterminate",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"checkbox-videogames-preference\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "accessibilityLabel",
+                "variant",
+                "disabled",
+                "defaultChecked",
+                "indeterminate",
+                "id",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Do you like videogames?",
+              "space": "\n    "
+            },
+            "\n  </Checkbox>\n);"
+          ]
+        },
+        "design-system-atoms-checkbox--with-link": {
+          "id": "design-system-atoms-checkbox--with-link",
+          "name": "With Link",
+          "snippet": "const WithLink = () => (\n  <Checkbox\n    accessibilityLabel=\"Marks if the user likes videogames\"\n    id=\"checkbox-videogames-preference\"\n    variant=\"primary\"\n  >\n    Do you like <NextLink href=\"link.com\">videogames</NextLink>?\n  </Checkbox>\n);",
+          "template": [
+            "const WithLink = () => (\n  <Checkbox\n    accessibilityLabel=\"Marks if the user likes videogames\"\n    id=\"checkbox-videogames-preference\"\n    variant=\"primary\"\n  >\n    Do you like <NextLink href=\"link.com\">videogames</NextLink>?\n  </Checkbox>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

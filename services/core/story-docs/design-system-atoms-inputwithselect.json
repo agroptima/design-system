@@ -1,0 +1,249 @@
+{
+  "components": {
+    "design-system-atoms-inputwithselect": {
+      "id": "design-system-atoms-inputwithselect",
+      "name": "InputWithSelect",
+      "path": "./src/stories/InputWithSelect.stories.tsx",
+      "import": "import { InputWithSelect } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-inputwithselect--primary": {
+          "id": "design-system-atoms-inputwithselect--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <InputWithSelect\n    label=\"Weight\"\n    name=\"weight\"\n    type=\"number\"\n    defaultValue={10}\n    helpText=\"This text can help you\"\n    selectAccessibilityLabel=\"Select weight unit\"\n    options={[\n      { id: 'kg', label: 'kg' },\n      { id: 'g', label: 'g' },\n      { id: 'lb', label: 'lb' },\n    ]}\n    id=\"weight\"\n  />\n);",
+          "template": [
+            "const Primary = () => (\n  <InputWithSelect",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Weight\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"weight\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"number\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This text can help you\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectAccessibilityLabel",
+              "text": "\n    selectAccessibilityLabel=\"Select weight unit\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { id: 'kg', label: 'kg' },\n      { id: 'g', label: 'g' },\n      { id: 'lb', label: 'lb' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"weight\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "name",
+                "type",
+                "defaultValue",
+                "helpText",
+                "selectAccessibilityLabel",
+                "options",
+                "id"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-inputwithselect--with-errors": {
+          "id": "design-system-atoms-inputwithselect--with-errors",
+          "name": "With Errors",
+          "snippet": "const WithErrors = () => (\n  <InputWithSelect\n    label=\"Weight\"\n    name=\"weight\"\n    type=\"number\"\n    defaultValue={10}\n    helpText=\"This text can help you\"\n    selectAccessibilityLabel=\"Select weight unit\"\n    options={[\n      { id: 'kg', label: 'kg' },\n      { id: 'g', label: 'g' },\n      { id: 'lb', label: 'lb' },\n    ]}\n    id=\"weight\"\n    errors={['Weight must be greater than 0']}\n  />\n);",
+          "template": [
+            "const WithErrors = () => (\n  <InputWithSelect",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Weight\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"weight\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"number\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This text can help you\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectAccessibilityLabel",
+              "text": "\n    selectAccessibilityLabel=\"Select weight unit\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { id: 'kg', label: 'kg' },\n      { id: 'g', label: 'g' },\n      { id: 'lb', label: 'lb' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"weight\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errors",
+              "text": "\n    errors={['Weight must be greater than 0']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "name",
+                "type",
+                "defaultValue",
+                "helpText",
+                "selectAccessibilityLabel",
+                "options",
+                "id",
+                "errors"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-inputwithselect--disabled": {
+          "id": "design-system-atoms-inputwithselect--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <InputWithSelect\n    label=\"Weight\"\n    name=\"weight\"\n    type=\"number\"\n    defaultValue={10}\n    helpText=\"This text can help you\"\n    selectAccessibilityLabel=\"Select weight unit\"\n    options={[\n      { id: 'kg', label: 'kg' },\n      { id: 'g', label: 'g' },\n      { id: 'lb', label: 'lb' },\n    ]}\n    id=\"weight\"\n    disabled\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <InputWithSelect",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Weight\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"weight\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"number\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This text can help you\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectAccessibilityLabel",
+              "text": "\n    selectAccessibilityLabel=\"Select weight unit\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { id: 'kg', label: 'kg' },\n      { id: 'g', label: 'g' },\n      { id: 'lb', label: 'lb' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"weight\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "name",
+                "type",
+                "defaultValue",
+                "helpText",
+                "selectAccessibilityLabel",
+                "options",
+                "id",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,52 @@
+{
+  "components": {
+    "design-system-atoms-inputwithbutton": {
+      "id": "design-system-atoms-inputwithbutton",
+      "path": "./src/stories/InputWithButton.stories.tsx",
+      "name": "InputWithButton",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "InputWithButton",
+        "exportName": "InputWithButton",
+        "filePath": "src/atoms/InputWithButton/index.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputWithButtonProps",
+              "fileName": "src/atoms/InputWithButton/InputWithButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputWithButtonProps",
+                "fileName": "src/atoms/InputWithButton/InputWithButton.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

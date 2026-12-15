@@ -1,0 +1,61 @@
+{
+  "components": {
+    "design-system-atoms-cardmenu": {
+      "id": "design-system-atoms-cardmenu",
+      "name": "CardMenuOption",
+      "path": "./src/stories/CardMenu.stories.tsx",
+      "import": "import { CardMenu, CardMenuOption } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-cardmenu--link-option": {
+          "id": "design-system-atoms-cardmenu--link-option",
+          "name": "Link Option",
+          "snippet": "const LinkOption = () => (\n  <CardMenu>\n    <CardMenuOption\n      id=\"first-menu-option\"\n      href=\"http://fakelink.com\"\n      icon=\"Info\"\n      variant=\"primary\"\n      title=\"It's dangerous to go alone!\"\n      description=\"Take this 🗡️ and this 🛡️ and this 💣 and this 🏹 and this 🔪 and this 🐴 and this 🔫 and this 🔪\"\n    />\n  </CardMenu>\n);",
+          "template": [
+            "const LinkOption = () => (\n  <CardMenu>\n    <CardMenuOption\n      id=\"first-menu-option\"\n      href=\"http://fakelink.com\"\n      icon=\"Info\"\n      variant=\"primary\"\n      title=\"It's dangerous to go alone!\"\n      description=\"Take this 🗡️ and this 🛡️ and this 💣 and this 🏹 and this 🔪 and this 🐴 and this 🔫 and this 🔪\"\n    />\n  </CardMenu>\n);"
+          ]
+        },
+        "design-system-atoms-cardmenu--link-disabled-option": {
+          "id": "design-system-atoms-cardmenu--link-disabled-option",
+          "name": "Link Disabled Option",
+          "snippet": "const LinkDisabledOption = () => (\n  <CardMenu>\n    <CardMenuOption\n      id=\"first-menu-option\"\n      href=\"#\"\n      icon=\"Info\"\n      variant=\"primary\"\n      title=\"It's dangerous to go alone!\"\n      description=\"Take this 🗡️\"\n      disabled\n    />\n  </CardMenu>\n);",
+          "template": [
+            "const LinkDisabledOption = () => (\n  <CardMenu>\n    <CardMenuOption\n      id=\"first-menu-option\"\n      href=\"#\"\n      icon=\"Info\"\n      variant=\"primary\"\n      title=\"It's dangerous to go alone!\"\n      description=\"Take this 🗡️\"\n      disabled\n    />\n  </CardMenu>\n);"
+          ]
+        },
+        "design-system-atoms-cardmenu--link-active-option": {
+          "id": "design-system-atoms-cardmenu--link-active-option",
+          "name": "Link Active Option",
+          "snippet": "const LinkActiveOption = () => (\n  <CardMenu>\n    <CardMenuOption\n      id=\"first-menu-option\"\n      href=\"#\"\n      icon=\"Info\"\n      variant=\"primary\"\n      title=\"It's dangerous to go alone!\"\n      description=\"Take this 🗡️\"\n      active\n    />\n  </CardMenu>\n);",
+          "template": [
+            "const LinkActiveOption = () => (\n  <CardMenu>\n    <CardMenuOption\n      id=\"first-menu-option\"\n      href=\"#\"\n      icon=\"Info\"\n      variant=\"primary\"\n      title=\"It's dangerous to go alone!\"\n      description=\"Take this 🗡️\"\n      active\n    />\n  </CardMenu>\n);"
+          ]
+        },
+        "design-system-atoms-cardmenu--link-error-option": {
+          "id": "design-system-atoms-cardmenu--link-error-option",
+          "name": "Link Error Option",
+          "snippet": "const LinkErrorOption = () => (\n  <CardMenu>\n    <CardMenuOption\n      id=\"first-menu-option\"\n      href=\"#\"\n      icon=\"Info\"\n      variant=\"primary\"\n      title=\"It's dangerous to go alone!\"\n      description=\"Take this 🗡️\"\n      error\n    />\n  </CardMenu>\n);",
+          "template": [
+            "const LinkErrorOption = () => (\n  <CardMenu>\n    <CardMenuOption\n      id=\"first-menu-option\"\n      href=\"#\"\n      icon=\"Info\"\n      variant=\"primary\"\n      title=\"It's dangerous to go alone!\"\n      description=\"Take this 🗡️\"\n      error\n    />\n  </CardMenu>\n);"
+          ]
+        },
+        "design-system-atoms-cardmenu--link-menu": {
+          "id": "design-system-atoms-cardmenu--link-menu",
+          "name": "Link Menu",
+          "snippet": "const LinkMenu = () => (\n  <CardMenu>\n    <CardMenuOption\n      active\n      id=\"first-menu-option\"\n      href=\"#\"\n      icon=\"AddCircle\"\n      variant=\"primary\"\n      title=\"Title\"\n      description=\"Name of the videogame\"\n    />\n    <CardMenuOption\n      id=\"second-menu-option\"\n      href=\"#\"\n      icon=\"Edit\"\n      variant=\"primary\"\n      title=\"Address\"\n      description=\"Videogame company address\"\n    />\n    <CardMenuOption\n      id=\"third-menu-option\"\n      href=\"#\"\n      icon=\"Info\"\n      variant=\"primary\"\n      title=\"Email\"\n      description=\"Videogame company email\"\n    />\n  </CardMenu>\n);",
+          "template": [
+            "const LinkMenu = () => (\n  <CardMenu>\n    <CardMenuOption\n      active\n      id=\"first-menu-option\"\n      href=\"#\"\n      icon=\"AddCircle\"\n      variant=\"primary\"\n      title=\"Title\"\n      description=\"Name of the videogame\"\n    />\n    <CardMenuOption\n      id=\"second-menu-option\"\n      href=\"#\"\n      icon=\"Edit\"\n      variant=\"primary\"\n      title=\"Address\"\n      description=\"Videogame company address\"\n    />\n    <CardMenuOption\n      id=\"third-menu-option\"\n      href=\"#\"\n      icon=\"Info\"\n      variant=\"primary\"\n      title=\"Email\"\n      description=\"Videogame company email\"\n    />\n  </CardMenu>\n);"
+          ]
+        },
+        "design-system-atoms-cardmenu--button-option": {
+          "id": "design-system-atoms-cardmenu--button-option",
+          "name": "Button Option",
+          "snippet": "const ButtonOption = () => (\n  <CardMenu>\n    <CardMenuOption\n      id=\"first-menu-option\"\n      icon=\"Info\"\n      variant=\"primary\"\n      title=\"It's dangerous to go alone!\"\n      description=\"Take this 🗡️ and this 🛡️ and this 💣 and this 🏹 and this 🔪 and this 🐴 and this 🔫 and this 🔪\"\n      onClick={() => alert('Clicked!')}\n    />\n  </CardMenu>\n);",
+          "template": [
+            "const ButtonOption = () => (\n  <CardMenu>\n    <CardMenuOption\n      id=\"first-menu-option\"\n      icon=\"Info\"\n      variant=\"primary\"\n      title=\"It's dangerous to go alone!\"\n      description=\"Take this 🗡️ and this 🛡️ and this 💣 and this 🏹 and this 🔪 and this 🐴 and this 🔫 and this 🔪\"\n      onClick={() => alert('Clicked!')}\n    />\n  </CardMenu>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "design-system-styles": {
+      "id": "design-system-styles",
+      "name": "TypographyExamples",
+      "path": "./src/stories/Typography.stories.tsx",
+      "import": "import { Typography as TypographyExamples } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-styles--typography": {
+          "id": "design-system-styles--typography",
+          "name": "Typography",
+          "snippet": "const Typography = () => (\n  <div\n    style={{\n      fontStyle: '1rem',\n      fontVariant: 'normal',\n      fontWeight: 400,\n      fontFamily: 'Mulish, sans-serif',\n      color: '#444444FF',\n      fontSize: '1rem',\n      lineHeight: 'normal',\n      display: 'flex',\n      flexDirection: 'column',\n      gap: '15px',\n    }}\n  >\n    <h1>Typography</h1>\n    <TypographyExamples />\n  </div>\n);",
+          "template": [
+            "const Typography = () => (\n  <div\n    style={{\n      fontStyle: '1rem',\n      fontVariant: 'normal',\n      fontWeight: 400,\n      fontFamily: 'Mulish, sans-serif',\n      color: '#444444FF',\n      fontSize: '1rem',\n      lineHeight: 'normal',\n      display: 'flex',\n      flexDirection: 'column',\n      gap: '15px',\n    }}\n  >\n    <h1>Typography</h1>\n    <TypographyExamples />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

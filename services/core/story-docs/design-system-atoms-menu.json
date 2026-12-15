@@ -1,0 +1,29 @@
+{
+  "components": {
+    "design-system-atoms-menu": {
+      "id": "design-system-atoms-menu",
+      "name": "Menu",
+      "path": "./src/stories/Menu.stories.tsx",
+      "import": "import { Menu, MenuDropdown, MenuLink } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-menu--menu-with-links": {
+          "id": "design-system-atoms-menu--menu-with-links",
+          "name": "Menu With Links",
+          "snippet": "const MenuWithLinks = () => (\n  <Menu>\n    <MenuLink title=\"Tekken 8\" href=\"some-link\" />\n    <MenuLink\n      title=\"The Legend of Zelda: Tears of the Kingdom\"\n      icon=\"Delete\"\n      href=\"some-link\"\n      isActive\n    />\n    <MenuLink\n      title=\"Metal Gear Solid 5: Ground Zeroes + The Phantom Pain\"\n      icon=\"Show\"\n      href=\"some-link\"\n    />\n    <MenuDropdown title=\"Open\" icon=\"AddCircle\" name=\"menu\" isOpen>\n      <MenuLink title=\"Stray\" href=\"some-link\" isActive />\n      <MenuLink title=\"Fallout 3\" href=\"some-link\" />\n    </MenuDropdown>\n    <MenuDropdown title=\"Close\" name=\"menu\">\n      <MenuLink title=\"Dark souls\" href=\"some-link\" />\n      <MenuLink title=\"Elder ring\" href=\"some-link\" />\n    </MenuDropdown>\n    <MenuDropdown\n      title=\"Three level menu\"\n      icon=\"AddCircle\"\n      name=\"menu\"\n      isOpen\n    >\n      <MenuDropdown title=\"Second Level\" name=\"submenu\">\n        <MenuLink title=\"Third Level 1\" href=\"some-link\" />\n        <MenuLink title=\"Third Level 2\" href=\"some-link\" />\n      </MenuDropdown>\n    </MenuDropdown>\n  </Menu>\n);",
+          "template": [
+            "const MenuWithLinks = () => (\n  <Menu>\n    <MenuLink title=\"Tekken 8\" href=\"some-link\" />\n    <MenuLink\n      title=\"The Legend of Zelda: Tears of the Kingdom\"\n      icon=\"Delete\"\n      href=\"some-link\"\n      isActive\n    />\n    <MenuLink\n      title=\"Metal Gear Solid 5: Ground Zeroes + The Phantom Pain\"\n      icon=\"Show\"\n      href=\"some-link\"\n    />\n    <MenuDropdown title=\"Open\" icon=\"AddCircle\" name=\"menu\" isOpen>\n      <MenuLink title=\"Stray\" href=\"some-link\" isActive />\n      <MenuLink title=\"Fallout 3\" href=\"some-link\" />\n    </MenuDropdown>\n    <MenuDropdown title=\"Close\" name=\"menu\">\n      <MenuLink title=\"Dark souls\" href=\"some-link\" />\n      <MenuLink title=\"Elder ring\" href=\"some-link\" />\n    </MenuDropdown>\n    <MenuDropdown\n      title=\"Three level menu\"\n      icon=\"AddCircle\"\n      name=\"menu\"\n      isOpen\n    >\n      <MenuDropdown title=\"Second Level\" name=\"submenu\">\n        <MenuLink title=\"Third Level 1\" href=\"some-link\" />\n        <MenuLink title=\"Third Level 2\" href=\"some-link\" />\n      </MenuDropdown>\n    </MenuDropdown>\n  </Menu>\n);"
+          ]
+        },
+        "design-system-atoms-menu--menu-third-level": {
+          "id": "design-system-atoms-menu--menu-third-level",
+          "name": "Menu Third Level",
+          "snippet": "const MenuThirdLevel = () => (\n  <Menu>\n    <MenuDropdown title=\"Final Fantasy\" icon=\"AddCircle\" name=\"menu\" isOpen>\n      <MenuDropdown title=\"Bestiary\" name=\"submenu\">\n        <MenuLink title=\"Chocobo\" href=\"some-link\" />\n        <MenuLink title=\"Moguri\" href=\"some-link\" isActive />\n      </MenuDropdown>\n    </MenuDropdown>\n    <MenuLink title=\"Metroid\" icon=\"Delete\" href=\"#\" />\n  </Menu>\n);",
+          "template": [
+            "const MenuThirdLevel = () => (\n  <Menu>\n    <MenuDropdown title=\"Final Fantasy\" icon=\"AddCircle\" name=\"menu\" isOpen>\n      <MenuDropdown title=\"Bestiary\" name=\"submenu\">\n        <MenuLink title=\"Chocobo\" href=\"some-link\" />\n        <MenuLink title=\"Moguri\" href=\"some-link\" isActive />\n      </MenuDropdown>\n    </MenuDropdown>\n    <MenuLink title=\"Metroid\" icon=\"Delete\" href=\"#\" />\n  </Menu>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

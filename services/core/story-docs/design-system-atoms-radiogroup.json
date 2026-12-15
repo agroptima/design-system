@@ -1,0 +1,257 @@
+{
+  "components": {
+    "design-system-atoms-radiogroup": {
+      "id": "design-system-atoms-radiogroup",
+      "name": "RadioGroup",
+      "path": "./src/stories/RadioGroup.stories.ts",
+      "import": "import { RadioGroup } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-radiogroup--default": {
+          "id": "design-system-atoms-radiogroup--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <RadioGroup\n    label=\"Select your videogame preference\"\n    name=\"videogames-preference\"\n    helpText=\"This is a help text\"\n    onChange={(itemId) => {\n      console.log('onChange itemId', itemId)\n    }}\n    options={[\n      { label: 'Action games', value: 'action' },\n      { label: 'Party games', value: 'party' },\n      { label: 'Platform games', value: 'platform' },\n    ]}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Select your videogame preference\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"videogames-preference\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This is a help text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(itemId) => {\n      console.log('onChange itemId', itemId)\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { label: 'Action games', value: 'action' },\n      { label: 'Party games', value: 'party' },\n      { label: 'Platform games', value: 'platform' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "name",
+                "helpText",
+                "onChange",
+                "options"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-radiogroup--enabled": {
+          "id": "design-system-atoms-radiogroup--enabled",
+          "name": "Enabled",
+          "snippet": "const Enabled = () => (\n  <RadioGroup\n    label=\"Select your videogame preference\"\n    name=\"videogames-preference\"\n    required\n    options={[\n      { label: 'Action games', value: 'action' },\n      { label: 'Party games', value: 'party' },\n      { label: 'Platform games', value: 'platform' },\n    ]}\n  />\n);",
+          "template": [
+            "const Enabled = () => (\n  <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Select your videogame preference\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"videogames-preference\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { label: 'Action games', value: 'action' },\n      { label: 'Party games', value: 'party' },\n      { label: 'Platform games', value: 'platform' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "name",
+                "required",
+                "options"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-radiogroup--disabled": {
+          "id": "design-system-atoms-radiogroup--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <RadioGroup\n    label=\"Select your videogame preference\"\n    name=\"videogames-preference\"\n    disabled\n    options={[\n      { label: 'Action games', value: 'action' },\n      { label: 'Party games', value: 'party' },\n      { label: 'Platform games', value: 'platform' },\n    ]}\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Select your videogame preference\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"videogames-preference\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { label: 'Action games', value: 'action' },\n      { label: 'Party games', value: 'party' },\n      { label: 'Platform games', value: 'platform' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "name",
+                "disabled",
+                "options"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-radiogroup--with-default-value": {
+          "id": "design-system-atoms-radiogroup--with-default-value",
+          "name": "With Default Value",
+          "snippet": "const WithDefaultValue = () => (\n  <RadioGroup\n    label=\"Select your videogame preference\"\n    name=\"videogames-preference\"\n    defaultValue=\"action\"\n    options={[\n      { label: 'Action games', value: 'action' },\n      { label: 'Party games', value: 'party' },\n      { label: 'Platform games', value: 'platform' },\n    ]}\n  />\n);",
+          "template": [
+            "const WithDefaultValue = () => (\n  <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Select your videogame preference\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"videogames-preference\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"action\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { label: 'Action games', value: 'action' },\n      { label: 'Party games', value: 'party' },\n      { label: 'Platform games', value: 'platform' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "name",
+                "defaultValue",
+                "options"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-radiogroup--with-errors": {
+          "id": "design-system-atoms-radiogroup--with-errors",
+          "name": "With Errors",
+          "snippet": "const WithErrors = () => (\n  <RadioGroup\n    label=\"Select your videogame preference\"\n    name=\"videogames-preference\"\n    helpText=\"This is a help text\"\n    errors={['This is an error message']}\n    options={[\n      { label: 'Action games', value: 'action' },\n      { label: 'Party games', value: 'party' },\n      { label: 'Platform games', value: 'platform' },\n    ]}\n  />\n);",
+          "template": [
+            "const WithErrors = () => (\n  <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Select your videogame preference\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"videogames-preference\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This is a help text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errors",
+              "text": "\n    errors={['This is an error message']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { label: 'Action games', value: 'action' },\n      { label: 'Party games', value: 'party' },\n      { label: 'Platform games', value: 'platform' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "name",
+                "helpText",
+                "errors",
+                "options"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

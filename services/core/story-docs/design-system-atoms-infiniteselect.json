@@ -1,0 +1,231 @@
+{
+  "components": {
+    "design-system-atoms-infiniteselect": {
+      "id": "design-system-atoms-infiniteselect",
+      "name": "InfiniteSelect",
+      "path": "./src/stories/InfiniteSelect.stories.ts",
+      "import": "import { InfiniteSelect } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-infiniteselect--primary": {
+          "id": "design-system-atoms-infiniteselect--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <InfiniteSelect\n    id=\"select-videogames\"\n    name=\"example\"\n    helpText=\"This text can help you\"\n    label=\"Videogames\"\n    placeholder=\"Select your favourite gaming system...\"\n    searchLabel=\"Search videogames\"\n    clearAccessibilityLabel=\"Clear selected option\"\n    loadingAccessibilityLabel=\"Loading options\"\n    disabled={false}\n    required\n    displayItem={(item: { uid: string; name?: string }) => {\n      return item.name || ''\n    }}\n    query={async ({\n      page = '1',\n    }) => {\n      const pages: Record<string, Item[]> = {\n        '1': [\n          { uid: '1', name: 'Nintendo Switch' },\n          { uid: '2', name: 'PlayStation 5' },\n          { uid: '3', name: 'Xbox Series S/X' },\n          { uid: '4', name: 'PC' },\n          { uid: '5', name: 'Mobile' },\n          { uid: '6', name: 'VR Headset' },\n          { uid: '7', name: 'Retro Console' },\n          { uid: '8', name: 'Handheld Console' },\n          { uid: '9', name: 'Arcade Machine' },\n          { uid: '10', name: 'Streaming Device' },\n        ],\n        '2': [\n          { uid: '11', name: 'Gaming Laptop' },\n          { uid: '12', name: 'Smart TV' },\n          { uid: '13', name: 'Tablet' },\n          { uid: '14', name: 'Smartphone' },\n          { uid: '15', name: 'Cloud Gaming Service' },\n          { uid: '16', name: 'Emulator' },\n          { uid: '17', name: 'Gaming Monitor' },\n          { uid: '18', name: 'Gaming Chair' },\n          { uid: '19', name: 'Gaming Headset' },\n          { uid: '20', name: 'Gaming Keyboard' },\n        ],\n      }\n      return new Promise((resolve) => {\n        setTimeout(() => {\n          resolve({ items: pages[page] || [], totalPages: 2 })\n        }, 1000)\n      })\n    }}\n    onChange={(value) => {\n      console.log('selected', value)\n    }}\n  />\n);",
+          "template": [
+            "const Primary = () => (\n  <InfiniteSelect",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"select-videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"example\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This text can help you\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Select your favourite gaming system...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "searchLabel",
+              "text": "\n    searchLabel=\"Search videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearAccessibilityLabel",
+              "text": "\n    clearAccessibilityLabel=\"Clear selected option\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loadingAccessibilityLabel",
+              "text": "\n    loadingAccessibilityLabel=\"Loading options\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "displayItem",
+              "text": "\n    displayItem={(item: { uid: string; name?: string }) => {\n      return item.name || ''\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "query",
+              "text": "\n    query={async ({\n      page = '1',\n    }) => {\n      const pages: Record<string, Item[]> = {\n        '1': [\n          { uid: '1', name: 'Nintendo Switch' },\n          { uid: '2', name: 'PlayStation 5' },\n          { uid: '3', name: 'Xbox Series S/X' },\n          { uid: '4', name: 'PC' },\n          { uid: '5', name: 'Mobile' },\n          { uid: '6', name: 'VR Headset' },\n          { uid: '7', name: 'Retro Console' },\n          { uid: '8', name: 'Handheld Console' },\n          { uid: '9', name: 'Arcade Machine' },\n          { uid: '10', name: 'Streaming Device' },\n        ],\n        '2': [\n          { uid: '11', name: 'Gaming Laptop' },\n          { uid: '12', name: 'Smart TV' },\n          { uid: '13', name: 'Tablet' },\n          { uid: '14', name: 'Smartphone' },\n          { uid: '15', name: 'Cloud Gaming Service' },\n          { uid: '16', name: 'Emulator' },\n          { uid: '17', name: 'Gaming Monitor' },\n          { uid: '18', name: 'Gaming Chair' },\n          { uid: '19', name: 'Gaming Headset' },\n          { uid: '20', name: 'Gaming Keyboard' },\n        ],\n      }\n      return new Promise((resolve) => {\n        setTimeout(() => {\n          resolve({ items: pages[page] || [], totalPages: 2 })\n        }, 1000)\n      })\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value) => {\n      console.log('selected', value)\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "name",
+                "helpText",
+                "label",
+                "placeholder",
+                "searchLabel",
+                "clearAccessibilityLabel",
+                "loadingAccessibilityLabel",
+                "disabled",
+                "required",
+                "displayItem",
+                "query",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-infiniteselect--primary-with-selected-options": {
+          "id": "design-system-atoms-infiniteselect--primary-with-selected-options",
+          "name": "Primary With Selected Options",
+          "snippet": "const PrimaryWithSelectedOptions = () => (\n  <InfiniteSelect\n    id=\"select-videogames\"\n    name=\"example\"\n    helpText=\"This text can help you\"\n    label=\"Videogames\"\n    placeholder=\"Select your favourite gaming system...\"\n    searchLabel=\"Search videogames\"\n    clearAccessibilityLabel=\"Clear selected option\"\n    loadingAccessibilityLabel=\"Loading options\"\n    disabled={false}\n    required\n    defaultValue={{ uid: '1', name: 'Nintendo Switch' }}\n    displayItem={(item: { uid: string; name?: string }) => {\n      return item.name || ''\n    }}\n    query={async ({\n      page = '1',\n    }) => {\n      const pages: Record<string, Item[]> = {\n        '1': [\n          { uid: '1', name: 'Nintendo Switch' },\n          { uid: '2', name: 'PlayStation 5' },\n          { uid: '3', name: 'Xbox Series S/X' },\n          { uid: '4', name: 'PC' },\n          { uid: '5', name: 'Mobile' },\n          { uid: '6', name: 'VR Headset' },\n          { uid: '7', name: 'Retro Console' },\n          { uid: '8', name: 'Handheld Console' },\n          { uid: '9', name: 'Arcade Machine' },\n          { uid: '10', name: 'Streaming Device' },\n        ],\n        '2': [\n          { uid: '11', name: 'Gaming Laptop' },\n          { uid: '12', name: 'Smart TV' },\n          { uid: '13', name: 'Tablet' },\n          { uid: '14', name: 'Smartphone' },\n          { uid: '15', name: 'Cloud Gaming Service' },\n          { uid: '16', name: 'Emulator' },\n          { uid: '17', name: 'Gaming Monitor' },\n          { uid: '18', name: 'Gaming Chair' },\n          { uid: '19', name: 'Gaming Headset' },\n          { uid: '20', name: 'Gaming Keyboard' },\n        ],\n      }\n      return new Promise((resolve) => {\n        setTimeout(() => {\n          resolve({ items: pages[page] || [], totalPages: 2 })\n        }, 1000)\n      })\n    }}\n  />\n);",
+          "template": [
+            "const PrimaryWithSelectedOptions = () => (\n  <InfiniteSelect",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"select-videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"example\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This text can help you\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Select your favourite gaming system...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "searchLabel",
+              "text": "\n    searchLabel=\"Search videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearAccessibilityLabel",
+              "text": "\n    clearAccessibilityLabel=\"Clear selected option\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loadingAccessibilityLabel",
+              "text": "\n    loadingAccessibilityLabel=\"Loading options\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={{ uid: '1', name: 'Nintendo Switch' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "displayItem",
+              "text": "\n    displayItem={(item: { uid: string; name?: string }) => {\n      return item.name || ''\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "query",
+              "text": "\n    query={async ({\n      page = '1',\n    }) => {\n      const pages: Record<string, Item[]> = {\n        '1': [\n          { uid: '1', name: 'Nintendo Switch' },\n          { uid: '2', name: 'PlayStation 5' },\n          { uid: '3', name: 'Xbox Series S/X' },\n          { uid: '4', name: 'PC' },\n          { uid: '5', name: 'Mobile' },\n          { uid: '6', name: 'VR Headset' },\n          { uid: '7', name: 'Retro Console' },\n          { uid: '8', name: 'Handheld Console' },\n          { uid: '9', name: 'Arcade Machine' },\n          { uid: '10', name: 'Streaming Device' },\n        ],\n        '2': [\n          { uid: '11', name: 'Gaming Laptop' },\n          { uid: '12', name: 'Smart TV' },\n          { uid: '13', name: 'Tablet' },\n          { uid: '14', name: 'Smartphone' },\n          { uid: '15', name: 'Cloud Gaming Service' },\n          { uid: '16', name: 'Emulator' },\n          { uid: '17', name: 'Gaming Monitor' },\n          { uid: '18', name: 'Gaming Chair' },\n          { uid: '19', name: 'Gaming Headset' },\n          { uid: '20', name: 'Gaming Keyboard' },\n        ],\n      }\n      return new Promise((resolve) => {\n        setTimeout(() => {\n          resolve({ items: pages[page] || [], totalPages: 2 })\n        }, 1000)\n      })\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "name",
+                "helpText",
+                "label",
+                "placeholder",
+                "searchLabel",
+                "clearAccessibilityLabel",
+                "loadingAccessibilityLabel",
+                "disabled",
+                "required",
+                "defaultValue",
+                "displayItem",
+                "query"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "design-system-atoms-alertcontainer": {
+      "id": "design-system-atoms-alertcontainer",
+      "name": "AlertContainer",
+      "path": "./src/stories/AlertContainer.stories.tsx",
+      "import": "import { Alert, AlertContainer } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-alertcontainer--primary": {
+          "id": "design-system-atoms-alertcontainer--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <AlertContainer>\n    <Alert variant=\"success\" id=\"success\" text=\"This is a success alert\" />\n    <Alert variant=\"error\" id=\"error\" text=\"This is an error alert\" />\n  </AlertContainer>\n);",
+          "template": [
+            "const Primary = () => (\n  <AlertContainer>\n    <Alert variant=\"success\" id=\"success\" text=\"This is a success alert\" />\n    <Alert variant=\"error\" id=\"error\" text=\"This is an error alert\" />\n  </AlertContainer>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

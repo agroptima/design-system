@@ -1,0 +1,91 @@
+{
+  "components": {
+    "design-system-atoms-buttongroup": {
+      "id": "design-system-atoms-buttongroup",
+      "name": "ButtonGroup",
+      "path": "./src/stories/ButtonGroup.stories.tsx",
+      "import": "import { Button, ButtonGroup, Popover, PopoverMenu, PopoverMenuOption } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-buttongroup--two-buttons": {
+          "id": "design-system-atoms-buttongroup--two-buttons",
+          "name": "Two Buttons",
+          "snippet": "const TwoButtons = () => (\n  <ButtonGroup>\n    <>\n      <Button type=\"button\" label=\"Button\" className=\"button\" />\n      <Button\n        icon=\"AngleDown\"\n        type=\"button\"\n        label=\"Button\"\n        className=\"button\"\n      />\n    </>\n  </ButtonGroup>\n);",
+          "template": [
+            "const TwoButtons = () => (\n  <ButtonGroup",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <Button type=\"button\" label=\"Button\" className=\"button\" />\n      <Button\n        icon=\"AngleDown\"\n        type=\"button\"\n        label=\"Button\"\n        className=\"button\"\n      />\n    </>",
+              "space": "\n    "
+            },
+            "\n  </ButtonGroup>\n);"
+          ]
+        },
+        "design-system-atoms-buttongroup--three-buttons": {
+          "id": "design-system-atoms-buttongroup--three-buttons",
+          "name": "Three Buttons",
+          "snippet": "const ThreeButtons = () => (\n  <ButtonGroup>\n    <>\n      <Button\n        icon=\"AngleLeft\"\n        type=\"button\"\n        label=\"Button\"\n        className=\"button\"\n      />\n      <Button type=\"button\" label=\"Button\" className=\"button\" />\n      <Button\n        icon=\"AngleRight\"\n        type=\"button\"\n        label=\"Button\"\n        className=\"button\"\n      />\n    </>\n  </ButtonGroup>\n);",
+          "template": [
+            "const ThreeButtons = () => (\n  <ButtonGroup",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <Button\n        icon=\"AngleLeft\"\n        type=\"button\"\n        label=\"Button\"\n        className=\"button\"\n      />\n      <Button type=\"button\" label=\"Button\" className=\"button\" />\n      <Button\n        icon=\"AngleRight\"\n        type=\"button\"\n        label=\"Button\"\n        className=\"button\"\n      />\n    </>",
+              "space": "\n    "
+            },
+            "\n  </ButtonGroup>\n);"
+          ]
+        },
+        "design-system-atoms-buttongroup--with-popover": {
+          "id": "design-system-atoms-buttongroup--with-popover",
+          "name": "With Popover",
+          "snippet": "const WithPopover = () => (\n  <ButtonGroup>\n    <>\n      <Button type=\"button\" label=\"Button\" className=\"button\" />\n      <Popover\n        renderButton={({ toggle }) => (\n          <Button label=\"More options\" icon=\"More\" onClick={toggle} />\n        )}\n      >\n        <PopoverMenu>\n          <PopoverMenuOption\n            active\n            href=\"#\"\n            title=\"Profile\"\n            variant=\"primary\"\n          />\n          <PopoverMenuOption\n            href=\"#\"\n            title=\"Change password\"\n            variant=\"primary\"\n          />\n          <PopoverMenuOption\n            disabled\n            href=\"#\"\n            title=\"Logout\"\n            variant=\"primary\"\n          />\n        </PopoverMenu>\n      </Popover>\n    </>\n  </ButtonGroup>\n);",
+          "template": [
+            "const WithPopover = () => (\n  <ButtonGroup",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <Button type=\"button\" label=\"Button\" className=\"button\" />\n      <Popover\n        renderButton={({ toggle }) => (\n          <Button label=\"More options\" icon=\"More\" onClick={toggle} />\n        )}\n      >\n        <PopoverMenu>\n          <PopoverMenuOption\n            active\n            href=\"#\"\n            title=\"Profile\"\n            variant=\"primary\"\n          />\n          <PopoverMenuOption\n            href=\"#\"\n            title=\"Change password\"\n            variant=\"primary\"\n          />\n          <PopoverMenuOption\n            disabled\n            href=\"#\"\n            title=\"Logout\"\n            variant=\"primary\"\n          />\n        </PopoverMenu>\n      </Popover>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </ButtonGroup>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

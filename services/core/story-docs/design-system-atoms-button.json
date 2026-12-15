@@ -1,0 +1,477 @@
+{
+  "components": {
+    "design-system-atoms-button": {
+      "id": "design-system-atoms-button",
+      "name": "Button",
+      "path": "./src/stories/Button.stories.ts",
+      "import": "import { Button } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-button--link": {
+          "id": "design-system-atoms-button--link",
+          "name": "Link",
+          "snippet": "const Link = () => (\n  <Button\n    label=\"Button\"\n    variant=\"primary\"\n    disabled={false}\n    loading={false}\n    href=\"link.com\"\n  />\n);",
+          "template": [
+            "const Link = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Button\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    loading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"link.com\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "disabled",
+                "loading",
+                "href"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-button--primary": {
+          "id": "design-system-atoms-button--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <Button\n    label=\"Button\"\n    variant=\"primary\"\n    disabled={false}\n    loading={false}\n    accessibilityLabel=\"Triggers a custom action\"\n  />\n);",
+          "template": [
+            "const Primary = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Button\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    loading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Triggers a custom action\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "disabled",
+                "loading",
+                "accessibilityLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-button--primary-with-left-icon": {
+          "id": "design-system-atoms-button--primary-with-left-icon",
+          "name": "Primary With Left Icon",
+          "snippet": "const PrimaryWithLeftIcon = () => (\n  <Button\n    label=\"Button\"\n    variant=\"primary\"\n    disabled={false}\n    leftIcon=\"AngleLeft\"\n  />\n);",
+          "template": [
+            "const PrimaryWithLeftIcon = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Button\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "leftIcon",
+              "text": "\n    leftIcon=\"AngleLeft\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "disabled",
+                "leftIcon"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-button--primary-outlined": {
+          "id": "design-system-atoms-button--primary-outlined",
+          "name": "Primary Outlined",
+          "snippet": "const PrimaryOutlined = () => (\n  <Button label=\"Button\" variant=\"primary-outlined\" disabled={false} />\n);",
+          "template": [
+            "const PrimaryOutlined = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Button\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"primary-outlined\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "design-system-atoms-button--primary-ghost": {
+          "id": "design-system-atoms-button--primary-ghost",
+          "name": "Primary Ghost",
+          "snippet": "const PrimaryGhost = () => (\n  <Button label=\"Button\" variant=\"primary-ghost\" disabled={false} />\n);",
+          "template": [
+            "const PrimaryGhost = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Button\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"primary-ghost\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "design-system-atoms-button--transparent": {
+          "id": "design-system-atoms-button--transparent",
+          "name": "Transparent",
+          "snippet": "const Transparent = () => (\n  <Button label=\"Button\" variant=\"transparent\" disabled={false} />\n);",
+          "template": [
+            "const Transparent = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Button\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"transparent\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "design-system-atoms-button--neutral": {
+          "id": "design-system-atoms-button--neutral",
+          "name": "Neutral",
+          "snippet": "const Neutral = () => (\n  <Button label=\"Button\" variant=\"neutral\" disabled={false} />\n);",
+          "template": [
+            "const Neutral = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Button\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"neutral\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "design-system-atoms-button--error": {
+          "id": "design-system-atoms-button--error",
+          "name": "Error",
+          "snippet": "const Error = () => <Button label=\"Button\" variant=\"error\" disabled={false} />;",
+          "template": [
+            "const Error = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Button\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "design-system-atoms-button--success": {
+          "id": "design-system-atoms-button--success",
+          "name": "Success",
+          "snippet": "const Success = () => (\n  <Button label=\"Button\" variant=\"success\" disabled={false} />\n);",
+          "template": [
+            "const Success = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Button\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"success\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "design-system-atoms-button--warning": {
+          "id": "design-system-atoms-button--warning",
+          "name": "Warning",
+          "snippet": "const Warning = () => (\n  <Button label=\"Button\" variant=\"warning\" disabled={false} />\n);",
+          "template": [
+            "const Warning = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Button\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"warning\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "design-system-atoms-button--info": {
+          "id": "design-system-atoms-button--info",
+          "name": "Info",
+          "snippet": "const Info = () => <Button label=\"Button\" variant=\"info\" disabled={false} />;",
+          "template": [
+            "const Info = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Button\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"info\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

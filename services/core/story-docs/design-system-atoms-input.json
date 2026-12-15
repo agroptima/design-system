@@ -1,0 +1,602 @@
+{
+  "components": {
+    "design-system-atoms-input": {
+      "id": "design-system-atoms-input",
+      "name": "Input",
+      "path": "./src/stories/Input.stories.ts",
+      "import": "import { Input } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-input--primary": {
+          "id": "design-system-atoms-input--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <Input\n    label=\"Email\"\n    accessibilityLabel=\"Fill the form email\"\n    placeholder=\"janedoe@mail.com\"\n    variant=\"primary\"\n    disabled={false}\n    helpText=\"This text can help you\"\n    name=\"email\"\n    type=\"email\"\n    id=\"email_input\"\n  />\n);",
+          "template": [
+            "const Primary = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Email\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Fill the form email\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"janedoe@mail.com\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This text can help you\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"email\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"email\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"email_input\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "accessibilityLabel",
+                "placeholder",
+                "variant",
+                "disabled",
+                "helpText",
+                "name",
+                "type",
+                "id"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-input--password": {
+          "id": "design-system-atoms-input--password",
+          "name": "Password",
+          "snippet": "const Password = () => (\n  <Input\n    label=\"Password\"\n    placeholder=\"Password123\"\n    variant=\"primary\"\n    disabled={false}\n    helpText=\"This text can help you\"\n    name=\"login_password\"\n    type=\"password\"\n    id=\"password_input\"\n  />\n);",
+          "template": [
+            "const Password = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Password\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Password123\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This text can help you\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"login_password\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"password\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"password_input\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "variant",
+                "disabled",
+                "helpText",
+                "name",
+                "type",
+                "id"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-input--file": {
+          "id": "design-system-atoms-input--file",
+          "name": "File",
+          "snippet": "const File = () => (\n  <Input\n    label=\"Label for input file\"\n    variant=\"primary\"\n    disabled={false}\n    helpText=\"This text can help you\"\n    name=\"file\"\n    type=\"file\"\n  />\n);",
+          "template": [
+            "const File = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Label for input file\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This text can help you\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"file\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"file\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "variant",
+                "disabled",
+                "helpText",
+                "name",
+                "type"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-input--with-errors": {
+          "id": "design-system-atoms-input--with-errors",
+          "name": "With Errors",
+          "snippet": "const WithErrors = () => (\n  <Input\n    label=\"Email\"\n    accessibilityLabel=\"Fill the form email\"\n    placeholder=\"janedoe@mail.com\"\n    variant=\"primary\"\n    disabled={false}\n    helpText=\"This text can help you\"\n    name=\"email\"\n    type=\"email\"\n    id=\"email_input\"\n    errors={['error1', 'error2']}\n  />\n);",
+          "template": [
+            "const WithErrors = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Email\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Fill the form email\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"janedoe@mail.com\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This text can help you\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"email\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"email\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"email_input\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errors",
+              "text": "\n    errors={['error1', 'error2']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "accessibilityLabel",
+                "placeholder",
+                "variant",
+                "disabled",
+                "helpText",
+                "name",
+                "type",
+                "id",
+                "errors"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-input--invalid": {
+          "id": "design-system-atoms-input--invalid",
+          "name": "Invalid",
+          "snippet": "const Invalid = () => (\n  <Input\n    label=\"Email\"\n    placeholder=\"janedoe@mail.com\"\n    helpText=\"This text can help you\"\n    name=\"email\"\n    type=\"email\"\n    invalid\n  />\n);",
+          "template": [
+            "const Invalid = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Email\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"janedoe@mail.com\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This text can help you\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"email\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"email\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "invalid",
+              "text": "\n    invalid",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "helpText",
+                "name",
+                "type",
+                "invalid"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-input--with-suffix": {
+          "id": "design-system-atoms-input--with-suffix",
+          "name": "With Suffix",
+          "snippet": "const WithSuffix = () => (\n  <Input\n    label=\"Input with suffix\"\n    helpText=\"This text can help you\"\n    name=\"price\"\n    type=\"number\"\n    suffix=\"€/Bottle\"\n  />\n);",
+          "template": [
+            "const WithSuffix = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Input with suffix\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This text can help you\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"price\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"number\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "suffix",
+              "text": "\n    suffix=\"€/Bottle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "helpText",
+                "name",
+                "type",
+                "suffix"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-input--borderless": {
+          "id": "design-system-atoms-input--borderless",
+          "name": "Borderless",
+          "snippet": "const Borderless = () => (\n  <Input\n    label=\"Delivery data\"\n    defaultValue=\"221b Baker St, London NW1, 6XE, United Kingdom\"\n    variant=\"borderless\"\n    readOnly\n    helpText=\"This text can help you\"\n    name=\"delivery_data\"\n  />\n);",
+          "template": [
+            "const Borderless = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Delivery data\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"221b Baker St, London NW1, 6XE, United Kingdom\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"borderless\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "readOnly",
+              "text": "\n    readOnly",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This text can help you\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"delivery_data\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "defaultValue",
+                "variant",
+                "readOnly",
+                "helpText",
+                "name"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-input--loading": {
+          "id": "design-system-atoms-input--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => (\n  <Input\n    label=\"Unit price\"\n    defaultValue=\"12.50\"\n    helpText=\"This text can help you\"\n    name=\"price\"\n    type=\"number\"\n    suffix=\"€/Bottle\"\n    loading\n  />\n);",
+          "template": [
+            "const Loading = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Unit price\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"12.50\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This text can help you\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"price\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"number\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "suffix",
+              "text": "\n    suffix=\"€/Bottle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    loading",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "defaultValue",
+                "helpText",
+                "name",
+                "type",
+                "suffix",
+                "loading"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-input--ellipsis": {
+          "id": "design-system-atoms-input--ellipsis",
+          "name": "Ellipsis",
+          "snippet": "const Ellipsis = () => (\n  <Input\n    label=\"Label for input with ellipsis\"\n    defaultValue=\"Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn., Nnnhafh'drn bug ep Tsathoggua sgn'wahl nghupadgh, nglui syha'h y-ee y-n'gha. NaflDagon y-zhro lw'nafh stell'bsna h'li'hee vulgtm R'lyeh hafh'drnyar, goka nnnAzathoth sgn'wahl gebor shogg ftaghu y'hah, naorr'e lloig hupadghog nageb k'yarnakagl ph'sgn'wahl. Nnngnaiih stell'bsna 'bthnk mnahn' h'goka hrii zhro hai 'fhalma h'geb, goka f'vulgtlagln nilgh'ri y-chtenff Hastur 'fhalma mnahn' fm'latgh. Nauln vulgtm y-shtunggli uaaah li'hee y'hah hlirgh, orr'e nglui hafh'drn ngstell'bsna ngep hupadgh, 'bthnkagl hafh'drnog s'uhn chtenff ya. Syha'h 'bthnk vulgtlagln ah zhro f'n'gha uh'e Nyarlathotep sgn'wahl ebunma 'ai fhtagn sll'ha ehye, ckadishtu hrii nahai 'ai ilyaa namg n'gha ooboshu mnahn' Azathoth cHastur wgah'n.\"\n    name=\"ellipsis\"\n    ellipsis\n  />\n);",
+          "template": [
+            "const Ellipsis = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Label for input with ellipsis\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn., Nnnhafh'drn bug ep Tsathoggua sgn'wahl nghupadgh, nglui syha'h y-ee y-n'gha. NaflDagon y-zhro lw'nafh stell'bsna h'li'hee vulgtm R'lyeh hafh'drnyar, goka nnnAzathoth sgn'wahl gebor shogg ftaghu y'hah, naorr'e lloig hupadghog nageb k'yarnakagl ph'sgn'wahl. Nnngnaiih stell'bsna 'bthnk mnahn' h'goka hrii zhro hai 'fhalma h'geb, goka f'vulgtlagln nilgh'ri y-chtenff Hastur 'fhalma mnahn' fm'latgh. Nauln vulgtm y-shtunggli uaaah li'hee y'hah hlirgh, orr'e nglui hafh'drn ngstell'bsna ngep hupadgh, 'bthnkagl hafh'drnog s'uhn chtenff ya. Syha'h 'bthnk vulgtlagln ah zhro f'n'gha uh'e Nyarlathotep sgn'wahl ebunma 'ai fhtagn sll'ha ehye, ckadishtu hrii nahai 'ai ilyaa namg n'gha ooboshu mnahn' Azathoth cHastur wgah'n.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"ellipsis\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "ellipsis",
+              "text": "\n    ellipsis",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "defaultValue",
+                "name",
+                "ellipsis"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

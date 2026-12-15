@@ -1,0 +1,140 @@
+{
+  "components": {
+    "design-system-atoms-cardstable": {
+      "id": "design-system-atoms-cardstable",
+      "path": "./src/stories/CardsTable.stories.tsx",
+      "name": "CardsTable",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CardsTable",
+        "exportName": "CardsTable",
+        "filePath": "src/atoms/CardsTable/index.ts",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "CardsTableProps",
+              "fileName": "src/atoms/CardsTable/CardsTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardsTableProps",
+                "fileName": "src/atoms/CardsTable/CardsTable.tsx"
+              }
+            ]
+          },
+          "withTitle": {
+            "name": "withTitle",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CardsTableProps",
+              "fileName": "src/atoms/CardsTable/CardsTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardsTableProps",
+                "fileName": "src/atoms/CardsTable/CardsTable.tsx"
+              }
+            ]
+          },
+          "isSticky": {
+            "name": "isSticky",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CardsTableProps",
+              "fileName": "src/atoms/CardsTable/CardsTable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardsTableProps",
+                "fileName": "src/atoms/CardsTable/CardsTable.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"primary\"",
+            "name": "enum",
+            "value": [
+              "primary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "withTitle": {
+          "name": "withTitle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "isSticky": {
+          "name": "isSticky",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

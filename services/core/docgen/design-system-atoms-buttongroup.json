@@ -1,0 +1,17 @@
+{
+  "components": {
+    "design-system-atoms-buttongroup": {
+      "id": "design-system-atoms-buttongroup",
+      "path": "./src/stories/ButtonGroup.stories.tsx",
+      "name": "ButtonGroup",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ButtonGroup",
+        "exportName": "ButtonGroup",
+        "filePath": "src/atoms/ButtonGroup/index.ts",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

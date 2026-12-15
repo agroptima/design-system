@@ -1,0 +1,211 @@
+{
+  "components": {
+    "design-system-atoms-floatingbutton": {
+      "id": "design-system-atoms-floatingbutton",
+      "name": "FloatingButton",
+      "path": "./src/stories/FloatingButton.stories.ts",
+      "import": "import { FloatingButton } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-floatingbutton--link": {
+          "id": "design-system-atoms-floatingbutton--link",
+          "name": "Link",
+          "snippet": "const Link = () => (\n  <FloatingButton\n    icon=\"Add\"\n    variant=\"primary\"\n    accessibilityLabel=\"Edit game\"\n    href=\"link.com\"\n    shape=\"circle\"\n  />\n);",
+          "template": [
+            "const Link = () => (\n  <FloatingButton",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"Add\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Edit game\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"link.com\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "shape",
+              "text": "\n    shape=\"circle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "variant",
+                "accessibilityLabel",
+                "href",
+                "shape"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-floatingbutton--button": {
+          "id": "design-system-atoms-floatingbutton--button",
+          "name": "Button",
+          "snippet": "const Button = () => (\n  <FloatingButton\n    icon=\"Add\"\n    variant=\"primary\"\n    accessibilityLabel=\"Delete game\"\n    disabled={false}\n    shape=\"circle\"\n  />\n);",
+          "template": [
+            "const Button = () => (\n  <FloatingButton",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"Add\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Delete game\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "shape",
+              "text": "\n    shape=\"circle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "variant",
+                "accessibilityLabel",
+                "disabled",
+                "shape"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-floatingbutton--rounded-square-link": {
+          "id": "design-system-atoms-floatingbutton--rounded-square-link",
+          "name": "Rounded Square Link",
+          "snippet": "const RoundedSquareLink = () => (\n  <FloatingButton\n    icon=\"Add\"\n    variant=\"primary\"\n    accessibilityLabel=\"Edit game\"\n    href=\"link.com\"\n  />\n);",
+          "template": [
+            "const RoundedSquareLink = () => (\n  <FloatingButton",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"Add\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Edit game\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"link.com\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "variant",
+                "accessibilityLabel",
+                "href"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-floatingbutton--rounded-square-button": {
+          "id": "design-system-atoms-floatingbutton--rounded-square-button",
+          "name": "Rounded Square Button",
+          "snippet": "const RoundedSquareButton = () => (\n  <FloatingButton\n    icon=\"Add\"\n    variant=\"primary\"\n    accessibilityLabel=\"Delete game\"\n    disabled={false}\n  />\n);",
+          "template": [
+            "const RoundedSquareButton = () => (\n  <FloatingButton",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"Add\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Delete game\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "variant",
+                "accessibilityLabel",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

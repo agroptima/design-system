@@ -1,0 +1,66 @@
+{
+  "components": {
+    "design-system-atoms-timeline": {
+      "id": "design-system-atoms-timeline",
+      "path": "./src/stories/Timeline.stories.tsx",
+      "name": "Timeline",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Timeline",
+        "exportName": "Timeline",
+        "filePath": "src/atoms/Timeline/index.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "TimelineProps",
+              "fileName": "src/atoms/Timeline/Timeline.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TimelineProps",
+                "fileName": "src/atoms/Timeline/Timeline.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"primary\"",
+            "name": "enum",
+            "value": [
+              "primary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "design-system-atoms-alertcontainer": {
+      "id": "design-system-atoms-alertcontainer",
+      "path": "./src/stories/AlertContainer.stories.tsx",
+      "name": "AlertContainer",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AlertContainer",
+        "exportName": "AlertContainer",
+        "filePath": "src/atoms/Alert/index.ts",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

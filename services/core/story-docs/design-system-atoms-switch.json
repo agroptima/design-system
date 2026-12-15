@@ -1,0 +1,260 @@
+{
+  "components": {
+    "design-system-atoms-switch": {
+      "id": "design-system-atoms-switch",
+      "name": "Switch",
+      "path": "./src/stories/Switch.stories.ts",
+      "import": "import { Switch } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-switch--primary": {
+          "id": "design-system-atoms-switch--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <Switch\n    accessibilityLabel=\"Marks if the user likes videogames\"\n    variant=\"primary\"\n    disabled={false}\n    label=\"Do you like videogames?\"\n    id=\"switch-videogames-preference\"\n    onClick={(e) =>\n      console.log('onClick: ', (e.target as HTMLInputElement).checked)}\n  />\n);",
+          "template": [
+            "const Primary = () => (\n  <Switch",
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Marks if the user likes videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Do you like videogames?\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"switch-videogames-preference\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n    onClick={(e) =>\n      console.log('onClick: ', (e.target as HTMLInputElement).checked)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "accessibilityLabel",
+                "variant",
+                "disabled",
+                "label",
+                "id",
+                "onClick"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-switch--primary-without-label": {
+          "id": "design-system-atoms-switch--primary-without-label",
+          "name": "Primary Without Label",
+          "snippet": "const PrimaryWithoutLabel = () => (\n  <Switch\n    accessibilityLabel=\"Marks if the user likes videogames\"\n    variant=\"primary\"\n    disabled={false}\n    label=\"Do you like videogames?\"\n    id=\"switch-videogames-preference\"\n    hideLabel\n    onClick={(e) =>\n      console.log('onClick: ', (e.target as HTMLInputElement).checked)}\n  />\n);",
+          "template": [
+            "const PrimaryWithoutLabel = () => (\n  <Switch",
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Marks if the user likes videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Do you like videogames?\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"switch-videogames-preference\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hideLabel",
+              "text": "\n    hideLabel",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n    onClick={(e) =>\n      console.log('onClick: ', (e.target as HTMLInputElement).checked)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "accessibilityLabel",
+                "variant",
+                "disabled",
+                "label",
+                "id",
+                "hideLabel",
+                "onClick"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-switch--disabled": {
+          "id": "design-system-atoms-switch--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Switch\n    accessibilityLabel=\"Marks if the user likes videogames\"\n    variant=\"primary\"\n    disabled\n    label=\"Do you like videogames?\"\n    id=\"switch-videogames-preference\"\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <Switch",
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Marks if the user likes videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Do you like videogames?\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"switch-videogames-preference\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "accessibilityLabel",
+                "variant",
+                "disabled",
+                "label",
+                "id"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-switch--small": {
+          "id": "design-system-atoms-switch--small",
+          "name": "Small",
+          "snippet": "const Small = () => (\n  <Switch\n    accessibilityLabel=\"Marks if the user likes videogames\"\n    variant=\"primary\"\n    disabled={false}\n    label=\"Do you like videogames?\"\n    id=\"switch-videogames-preference\"\n    onClick={(e) =>\n      console.log('onClick: ', (e.target as HTMLInputElement).checked)}\n    size=\"small\"\n  />\n);",
+          "template": [
+            "const Small = () => (\n  <Switch",
+            {
+              "kind": "attr",
+              "arg": "accessibilityLabel",
+              "text": "\n    accessibilityLabel=\"Marks if the user likes videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Do you like videogames?\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"switch-videogames-preference\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": "\n    onClick={(e) =>\n      console.log('onClick: ', (e.target as HTMLInputElement).checked)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"small\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "accessibilityLabel",
+                "variant",
+                "disabled",
+                "label",
+                "id",
+                "onClick",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,205 @@
+{
+  "components": {
+    "design-system-atoms-checkabletag": {
+      "id": "design-system-atoms-checkabletag",
+      "path": "./src/stories/CheckableTag.stories.tsx",
+      "name": "CheckableTag",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CheckableTag",
+        "exportName": "CheckableTag",
+        "filePath": "src/atoms/CheckableTag/index.ts",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "CheckableTagProps",
+              "fileName": "src/atoms/CheckableTag/CheckableTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckableTagProps",
+                "fileName": "src/atoms/CheckableTag/CheckableTag.tsx"
+              }
+            ]
+          },
+          "isDisabled": {
+            "name": "isDisabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CheckableTagProps",
+              "fileName": "src/atoms/CheckableTag/CheckableTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckableTagProps",
+                "fileName": "src/atoms/CheckableTag/CheckableTag.tsx"
+              }
+            ]
+          },
+          "isChecked": {
+            "name": "isChecked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CheckableTagProps",
+              "fileName": "src/atoms/CheckableTag/CheckableTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckableTagProps",
+                "fileName": "src/atoms/CheckableTag/CheckableTag.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckableTagProps",
+              "fileName": "src/atoms/CheckableTag/CheckableTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckableTagProps",
+                "fileName": "src/atoms/CheckableTag/CheckableTag.tsx"
+              }
+            ]
+          },
+          "onSelect": {
+            "name": "onSelect",
+            "required": true,
+            "type": {
+              "name": "(label: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckableTagProps",
+              "fileName": "src/atoms/CheckableTag/CheckableTag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckableTagProps",
+                "fileName": "src/atoms/CheckableTag/CheckableTag.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"primary\"",
+            "name": "enum",
+            "value": [
+              "primary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "isDisabled": {
+          "name": "isDisabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "isChecked": {
+          "name": "isChecked",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onSelect": {
+          "name": "onSelect",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(label: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(label: string) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

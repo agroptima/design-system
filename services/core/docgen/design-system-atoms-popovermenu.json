@@ -1,0 +1,1020 @@
+{
+  "components": {
+    "design-system-atoms-popovermenu": {
+      "id": "design-system-atoms-popovermenu",
+      "path": "./src/stories/PopoverMenu.stories.tsx",
+      "name": "PopoverMenuOption",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PopoverMenuOption",
+        "exportName": "PopoverMenuOption",
+        "filePath": "src/atoms/Popover/index.ts",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "CustomProps",
+              "fileName": "src/atoms/Popover/PopoverMenuOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CustomProps",
+                "fileName": "src/atoms/Popover/PopoverMenuOption.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CustomProps",
+              "fileName": "src/atoms/Popover/PopoverMenuOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CustomProps",
+                "fileName": "src/atoms/Popover/PopoverMenuOption.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CustomProps",
+              "fileName": "src/atoms/Popover/PopoverMenuOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CustomProps",
+                "fileName": "src/atoms/Popover/PopoverMenuOption.tsx"
+              },
+              {
+                "name": "ButtonHTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "CommonProps",
+                "fileName": "src/atoms/Button/BaseButton.tsx"
+              }
+            ]
+          },
+          "active": {
+            "name": "active",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CustomProps",
+              "fileName": "src/atoms/Popover/PopoverMenuOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CustomProps",
+                "fileName": "src/atoms/Popover/PopoverMenuOption.tsx"
+              }
+            ]
+          },
+          "leftIcon": {
+            "name": "leftIcon",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\"",
+              "value": [
+                {
+                  "value": "\"Add\""
+                },
+                {
+                  "value": "\"AddCircle\""
+                },
+                {
+                  "value": "\"AngleDown\""
+                },
+                {
+                  "value": "\"AngleLeft\""
+                },
+                {
+                  "value": "\"AngleRight\""
+                },
+                {
+                  "value": "\"AngleUp\""
+                },
+                {
+                  "value": "\"ArrowBack\""
+                },
+                {
+                  "value": "\"Calendar\""
+                },
+                {
+                  "value": "\"ChangePassword\""
+                },
+                {
+                  "value": "\"ChangeStatus\""
+                },
+                {
+                  "value": "\"Charge\""
+                },
+                {
+                  "value": "\"Check\""
+                },
+                {
+                  "value": "\"CheckboxActive\""
+                },
+                {
+                  "value": "\"CheckboxInactive\""
+                },
+                {
+                  "value": "\"CheckboxIndeterminate\""
+                },
+                {
+                  "value": "\"ClassicView\""
+                },
+                {
+                  "value": "\"Client\""
+                },
+                {
+                  "value": "\"Close\""
+                },
+                {
+                  "value": "\"CloseOrder\""
+                },
+                {
+                  "value": "\"Comment\""
+                },
+                {
+                  "value": "\"Connect\""
+                },
+                {
+                  "value": "\"CreditCard\""
+                },
+                {
+                  "value": "\"CreditNote\""
+                },
+                {
+                  "value": "\"Delete\""
+                },
+                {
+                  "value": "\"Delivery\""
+                },
+                {
+                  "value": "\"DeliveryNote\""
+                },
+                {
+                  "value": "\"Discount\""
+                },
+                {
+                  "value": "\"Done\""
+                },
+                {
+                  "value": "\"DoubleArrowLeft\""
+                },
+                {
+                  "value": "\"DoubleArrowRight\""
+                },
+                {
+                  "value": "\"Download\""
+                },
+                {
+                  "value": "\"Duplicate\""
+                },
+                {
+                  "value": "\"Edit\""
+                },
+                {
+                  "value": "\"EditColumns\""
+                },
+                {
+                  "value": "\"ElectronicInvoice\""
+                },
+                {
+                  "value": "\"EmptyState\""
+                },
+                {
+                  "value": "\"Error\""
+                },
+                {
+                  "value": "\"Export\""
+                },
+                {
+                  "value": "\"Filter\""
+                },
+                {
+                  "value": "\"Import\""
+                },
+                {
+                  "value": "\"Improvements\""
+                },
+                {
+                  "value": "\"Info\""
+                },
+                {
+                  "value": "\"Integrations\""
+                },
+                {
+                  "value": "\"Inventory\""
+                },
+                {
+                  "value": "\"Invoice\""
+                },
+                {
+                  "value": "\"Link\""
+                },
+                {
+                  "value": "\"Loading\""
+                },
+                {
+                  "value": "\"Logout\""
+                },
+                {
+                  "value": "\"Minus\""
+                },
+                {
+                  "value": "\"More\""
+                },
+                {
+                  "value": "\"NewView\""
+                },
+                {
+                  "value": "\"Notification\""
+                },
+                {
+                  "value": "\"Orders\""
+                },
+                {
+                  "value": "\"PDF\""
+                },
+                {
+                  "value": "\"Picture\""
+                },
+                {
+                  "value": "\"Power\""
+                },
+                {
+                  "value": "\"PriceList\""
+                },
+                {
+                  "value": "\"Product\""
+                },
+                {
+                  "value": "\"Reason\""
+                },
+                {
+                  "value": "\"Receivables\""
+                },
+                {
+                  "value": "\"ReopenOrder\""
+                },
+                {
+                  "value": "\"Reports\""
+                },
+                {
+                  "value": "\"ResendEmail\""
+                },
+                {
+                  "value": "\"ReturnDeliveryNote\""
+                },
+                {
+                  "value": "\"Salesman\""
+                },
+                {
+                  "value": "\"Scrap\""
+                },
+                {
+                  "value": "\"Search\""
+                },
+                {
+                  "value": "\"Series\""
+                },
+                {
+                  "value": "\"Settings\""
+                },
+                {
+                  "value": "\"Show\""
+                },
+                {
+                  "value": "\"ShowOff\""
+                },
+                {
+                  "value": "\"Sorter\""
+                },
+                {
+                  "value": "\"TaxRule\""
+                },
+                {
+                  "value": "\"TimelineCircleDefault\""
+                },
+                {
+                  "value": "\"TimelineCircleSelected\""
+                },
+                {
+                  "value": "\"Traceability\""
+                },
+                {
+                  "value": "\"Upload\""
+                },
+                {
+                  "value": "\"UserMenu\""
+                },
+                {
+                  "value": "\"ValidateInvoice\""
+                },
+                {
+                  "value": "\"Warning\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CustomProps",
+              "fileName": "src/atoms/Popover/PopoverMenuOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CustomProps",
+                "fileName": "src/atoms/Popover/PopoverMenuOption.tsx"
+              }
+            ]
+          },
+          "iconVariant": {
+            "name": "iconVariant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"info\" | \"success\" | \"warning\" | \"error\" | \"primary\"",
+              "value": [
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"primary\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "CustomProps",
+              "fileName": "src/atoms/Popover/PopoverMenuOption.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CustomProps",
+                "fileName": "src/atoms/Popover/PopoverMenuOption.tsx"
+              }
+            ]
+          },
+          "visible": {
+            "name": "visible",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonProps",
+              "fileName": "src/atoms/Button/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CommonProps",
+                "fileName": "src/atoms/Button/BaseButton.tsx"
+              }
+            ]
+          },
+          "prefetch": {
+            "name": "prefetch",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CommonProps",
+              "fileName": "src/atoms/Button/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CommonProps",
+                "fileName": "src/atoms/Button/BaseButton.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLAnchorElement | HTMLButtonElement | null> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CommonProps",
+              "fileName": "src/atoms/Button/BaseButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CommonProps",
+                "fileName": "src/atoms/Button/BaseButton.tsx"
+              }
+            ]
+          },
+          "as": {
+            "name": "as",
+            "required": false,
+            "type": {
+              "name": "Url | undefined"
+            },
+            "description": "Optional decorator for the path that will be shown in the browser URL bar. Before Next.js 9.5.3 this was used for dynamic routes, check our [previous docs](https://github.com/vercel/next.js/blob/v9.5.2/docs/api-reference/next/link.md#dynamic-routes) to see how it worked. Note: when this path differs from the one provided in `href` the previous `href`/`as` behavior is used as shown in the [previous docs](https://github.com/vercel/next.js/blob/v9.5.2/docs/api-reference/next/link.md#dynamic-routes).",
+            "defaultValue": null,
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          },
+          "replace": {
+            "name": "replace",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Replace the current `history` state instead of adding a new url into the stack.",
+            "defaultValue": {
+              "value": "`false`"
+            },
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          },
+          "scroll": {
+            "name": "scroll",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether to override the default scroll behavior",
+            "defaultValue": {
+              "value": "`true`"
+            },
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          },
+          "shallow": {
+            "name": "shallow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Update the path of the current page without rerunning [`getStaticProps`](https://nextjs.org/docs/pages/building-your-application/data-fetching/get-static-props), [`getServerSideProps`](https://nextjs.org/docs/pages/building-your-application/data-fetching/get-server-side-props) or [`getInitialProps`](/docs/pages/api-reference/functions/get-initial-props).",
+            "defaultValue": {
+              "value": "`false`"
+            },
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          },
+          "passHref": {
+            "name": "passHref",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Forces `Link` to send the `href` property to its child.",
+            "defaultValue": {
+              "value": "`false`"
+            },
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          },
+          "locale": {
+            "name": "locale",
+            "required": false,
+            "type": {
+              "name": "string | false | undefined"
+            },
+            "description": "The active locale is automatically prepended. `locale` allows for providing a different locale.\nWhen `false` `href` has to include the locale as the default behavior is disabled.\nNote: This is only available in the Pages Router.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          },
+          "legacyBehavior": {
+            "name": "legacyBehavior",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Enable legacy link behavior.",
+            "defaultValue": {
+              "value": "`false`"
+            },
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          },
+          "onNavigate": {
+            "name": "onNavigate",
+            "required": false,
+            "type": {
+              "name": "OnNavigateEventHandler"
+            },
+            "description": "Optional event handler for when the `<Link>` is navigated.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          },
+          "transitionTypes": {
+            "name": "transitionTypes",
+            "required": false,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "Transition types to apply when navigating. These types are passed to\n[`React.addTransitionType`](https://react.dev/reference/react/addTransitionType)\ninside the navigation transition, enabling\n[`<ViewTransition>`](https://react.dev/reference/react/ViewTransition) components\nto apply different animations based on the type of navigation.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InternalLinkProps",
+              "fileName": "node_modules/next/dist/client/link.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/next/dist/client/link.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"primary\"",
+            "name": "enum",
+            "value": [
+              "primary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "active": {
+          "name": "active",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "leftIcon": {
+          "name": "leftIcon",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\"",
+            "name": "enum",
+            "value": [
+              "Add",
+              "AddCircle",
+              "AngleDown",
+              "AngleLeft",
+              "AngleRight",
+              "AngleUp",
+              "ArrowBack",
+              "Calendar",
+              "ChangePassword",
+              "ChangeStatus",
+              "Charge",
+              "Check",
+              "CheckboxActive",
+              "CheckboxInactive",
+              "CheckboxIndeterminate",
+              "ClassicView",
+              "Client",
+              "Close",
+              "CloseOrder",
+              "Comment",
+              "Connect",
+              "CreditCard",
+              "CreditNote",
+              "Delete",
+              "Delivery",
+              "DeliveryNote",
+              "Discount",
+              "Done",
+              "DoubleArrowLeft",
+              "DoubleArrowRight",
+              "Download",
+              "Duplicate",
+              "Edit",
+              "EditColumns",
+              "ElectronicInvoice",
+              "EmptyState",
+              "Error",
+              "Export",
+              "Filter",
+              "Import",
+              "Improvements",
+              "Info",
+              "Integrations",
+              "Inventory",
+              "Invoice",
+              "Link",
+              "Loading",
+              "Logout",
+              "Minus",
+              "More",
+              "NewView",
+              "Notification",
+              "Orders",
+              "PDF",
+              "Picture",
+              "Power",
+              "PriceList",
+              "Product",
+              "Reason",
+              "Receivables",
+              "ReopenOrder",
+              "Reports",
+              "ResendEmail",
+              "ReturnDeliveryNote",
+              "Salesman",
+              "Scrap",
+              "Search",
+              "Series",
+              "Settings",
+              "Show",
+              "ShowOff",
+              "Sorter",
+              "TaxRule",
+              "TimelineCircleDefault",
+              "TimelineCircleSelected",
+              "Traceability",
+              "Upload",
+              "UserMenu",
+              "ValidateInvoice",
+              "Warning"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\""
+            }
+          }
+        },
+        "iconVariant": {
+          "name": "iconVariant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"info\" | \"success\" | \"warning\" | \"error\" | \"primary\"",
+            "name": "enum",
+            "value": [
+              "info",
+              "success",
+              "warning",
+              "error",
+              "primary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"info\" | \"success\" | \"warning\" | \"error\" | \"primary\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "visible": {
+          "name": "visible",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "prefetch": {
+          "name": "prefetch",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLAnchorElement | HTMLButtonElement | null> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLAnchorElement | HTMLButtonElement | null> | undefined"
+            }
+          }
+        },
+        "as": {
+          "name": "as",
+          "description": "Optional decorator for the path that will be shown in the browser URL bar. Before Next.js 9.5.3 this was used for dynamic routes, check our [previous docs](https://github.com/vercel/next.js/blob/v9.5.2/docs/api-reference/next/link.md#dynamic-routes) to see how it worked. Note: when this path differs from the one provided in `href` the previous `href`/`as` behavior is used as shown in the [previous docs](https://github.com/vercel/next.js/blob/v9.5.2/docs/api-reference/next/link.md#dynamic-routes).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Url | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Url | undefined"
+            }
+          }
+        },
+        "replace": {
+          "name": "replace",
+          "description": "Replace the current `history` state instead of adding a new url into the stack.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "`false`"
+            }
+          }
+        },
+        "scroll": {
+          "name": "scroll",
+          "description": "Whether to override the default scroll behavior",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "`true`"
+            }
+          }
+        },
+        "shallow": {
+          "name": "shallow",
+          "description": "Update the path of the current page without rerunning [`getStaticProps`](https://nextjs.org/docs/pages/building-your-application/data-fetching/get-static-props), [`getServerSideProps`](https://nextjs.org/docs/pages/building-your-application/data-fetching/get-server-side-props) or [`getInitialProps`](/docs/pages/api-reference/functions/get-initial-props).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "`false`"
+            }
+          }
+        },
+        "passHref": {
+          "name": "passHref",
+          "description": "Forces `Link` to send the `href` property to its child.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "`false`"
+            }
+          }
+        },
+        "locale": {
+          "name": "locale",
+          "description": "The active locale is automatically prepended. `locale` allows for providing a different locale.\nWhen `false` `href` has to include the locale as the default behavior is disabled.\nNote: This is only available in the Pages Router.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | false | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | false | undefined"
+            }
+          }
+        },
+        "legacyBehavior": {
+          "name": "legacyBehavior",
+          "description": "Enable legacy link behavior.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "`false`"
+            }
+          }
+        },
+        "onNavigate": {
+          "name": "onNavigate",
+          "description": "Optional event handler for when the `<Link>` is navigated.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "OnNavigateEventHandler"
+          },
+          "table": {
+            "type": {
+              "summary": "OnNavigateEventHandler"
+            }
+          }
+        },
+        "transitionTypes": {
+          "name": "transitionTypes",
+          "description": "Transition types to apply when navigating. These types are passed to\n[`React.addTransitionType`](https://react.dev/reference/react/addTransitionType)\ninside the navigation transition, enabling\n[`<ViewTransition>`](https://react.dev/reference/react/ViewTransition) components\nto apply different animations based on the type of navigation.",
+          "type": {
+            "required": false,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,966 @@
+{
+  "components": {
+    "design-system-atoms-inputwithselect": {
+      "id": "design-system-atoms-inputwithselect",
+      "path": "./src/stories/InputWithSelect.stories.tsx",
+      "name": "InputWithSelect",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "InputWithSelect",
+        "exportName": "InputWithSelect",
+        "filePath": "src/atoms/InputWithSelect/index.ts",
+        "props": {
+          "options": {
+            "name": "options",
+            "required": true,
+            "type": {
+              "name": "Option[]",
+              "element": {
+                "name": "Option"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputWithSelectProps",
+              "fileName": "src/atoms/InputWithSelect/InputWithSelect.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputWithSelectProps",
+                "fileName": "src/atoms/InputWithSelect/InputWithSelect.tsx"
+              }
+            ]
+          },
+          "selectAccessibilityLabel": {
+            "name": "selectAccessibilityLabel",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputWithSelectProps",
+              "fileName": "src/atoms/InputWithSelect/InputWithSelect.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputWithSelectProps",
+                "fileName": "src/atoms/InputWithSelect/InputWithSelect.tsx"
+              }
+            ]
+          },
+          "selectFieldName": {
+            "name": "selectFieldName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputWithSelectProps",
+              "fileName": "src/atoms/InputWithSelect/InputWithSelect.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputWithSelectProps",
+                "fileName": "src/atoms/InputWithSelect/InputWithSelect.tsx"
+              }
+            ]
+          },
+          "defaultSelectedOption": {
+            "name": "defaultSelectedOption",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputWithSelectProps",
+              "fileName": "src/atoms/InputWithSelect/InputWithSelect.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputWithSelectProps",
+                "fileName": "src/atoms/InputWithSelect/InputWithSelect.tsx"
+              }
+            ]
+          },
+          "onSelectChange": {
+            "name": "onSelectChange",
+            "required": false,
+            "type": {
+              "name": "(value: string) => void"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "() => {}"
+            },
+            "parent": {
+              "name": "InputWithSelectProps",
+              "fileName": "src/atoms/InputWithSelect/InputWithSelect.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputWithSelectProps",
+                "fileName": "src/atoms/InputWithSelect/InputWithSelect.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/atoms/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/atoms/Input.tsx"
+              }
+            ]
+          },
+          "accessibilityLabel": {
+            "name": "accessibilityLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/atoms/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/atoms/Input.tsx"
+              }
+            ]
+          },
+          "hideLabel": {
+            "name": "hideLabel",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/atoms/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/atoms/Input.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\"",
+              "value": [
+                {
+                  "value": "\"Add\""
+                },
+                {
+                  "value": "\"AddCircle\""
+                },
+                {
+                  "value": "\"AngleDown\""
+                },
+                {
+                  "value": "\"AngleLeft\""
+                },
+                {
+                  "value": "\"AngleRight\""
+                },
+                {
+                  "value": "\"AngleUp\""
+                },
+                {
+                  "value": "\"ArrowBack\""
+                },
+                {
+                  "value": "\"Calendar\""
+                },
+                {
+                  "value": "\"ChangePassword\""
+                },
+                {
+                  "value": "\"ChangeStatus\""
+                },
+                {
+                  "value": "\"Charge\""
+                },
+                {
+                  "value": "\"Check\""
+                },
+                {
+                  "value": "\"CheckboxActive\""
+                },
+                {
+                  "value": "\"CheckboxInactive\""
+                },
+                {
+                  "value": "\"CheckboxIndeterminate\""
+                },
+                {
+                  "value": "\"ClassicView\""
+                },
+                {
+                  "value": "\"Client\""
+                },
+                {
+                  "value": "\"Close\""
+                },
+                {
+                  "value": "\"CloseOrder\""
+                },
+                {
+                  "value": "\"Comment\""
+                },
+                {
+                  "value": "\"Connect\""
+                },
+                {
+                  "value": "\"CreditCard\""
+                },
+                {
+                  "value": "\"CreditNote\""
+                },
+                {
+                  "value": "\"Delete\""
+                },
+                {
+                  "value": "\"Delivery\""
+                },
+                {
+                  "value": "\"DeliveryNote\""
+                },
+                {
+                  "value": "\"Discount\""
+                },
+                {
+                  "value": "\"Done\""
+                },
+                {
+                  "value": "\"DoubleArrowLeft\""
+                },
+                {
+                  "value": "\"DoubleArrowRight\""
+                },
+                {
+                  "value": "\"Download\""
+                },
+                {
+                  "value": "\"Duplicate\""
+                },
+                {
+                  "value": "\"Edit\""
+                },
+                {
+                  "value": "\"EditColumns\""
+                },
+                {
+                  "value": "\"ElectronicInvoice\""
+                },
+                {
+                  "value": "\"EmptyState\""
+                },
+                {
+                  "value": "\"Error\""
+                },
+                {
+                  "value": "\"Export\""
+                },
+                {
+                  "value": "\"Filter\""
+                },
+                {
+                  "value": "\"Import\""
+                },
+                {
+                  "value": "\"Improvements\""
+                },
+                {
+                  "value": "\"Info\""
+                },
+                {
+                  "value": "\"Integrations\""
+                },
+                {
+                  "value": "\"Inventory\""
+                },
+                {
+                  "value": "\"Invoice\""
+                },
+                {
+                  "value": "\"Link\""
+                },
+                {
+                  "value": "\"Loading\""
+                },
+                {
+                  "value": "\"Logout\""
+                },
+                {
+                  "value": "\"Minus\""
+                },
+                {
+                  "value": "\"More\""
+                },
+                {
+                  "value": "\"NewView\""
+                },
+                {
+                  "value": "\"Notification\""
+                },
+                {
+                  "value": "\"Orders\""
+                },
+                {
+                  "value": "\"PDF\""
+                },
+                {
+                  "value": "\"Picture\""
+                },
+                {
+                  "value": "\"Power\""
+                },
+                {
+                  "value": "\"PriceList\""
+                },
+                {
+                  "value": "\"Product\""
+                },
+                {
+                  "value": "\"Reason\""
+                },
+                {
+                  "value": "\"Receivables\""
+                },
+                {
+                  "value": "\"ReopenOrder\""
+                },
+                {
+                  "value": "\"Reports\""
+                },
+                {
+                  "value": "\"ResendEmail\""
+                },
+                {
+                  "value": "\"ReturnDeliveryNote\""
+                },
+                {
+                  "value": "\"Salesman\""
+                },
+                {
+                  "value": "\"Scrap\""
+                },
+                {
+                  "value": "\"Search\""
+                },
+                {
+                  "value": "\"Series\""
+                },
+                {
+                  "value": "\"Settings\""
+                },
+                {
+                  "value": "\"Show\""
+                },
+                {
+                  "value": "\"ShowOff\""
+                },
+                {
+                  "value": "\"Sorter\""
+                },
+                {
+                  "value": "\"TaxRule\""
+                },
+                {
+                  "value": "\"TimelineCircleDefault\""
+                },
+                {
+                  "value": "\"TimelineCircleSelected\""
+                },
+                {
+                  "value": "\"Traceability\""
+                },
+                {
+                  "value": "\"Upload\""
+                },
+                {
+                  "value": "\"UserMenu\""
+                },
+                {
+                  "value": "\"ValidateInvoice\""
+                },
+                {
+                  "value": "\"Warning\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/atoms/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/atoms/Input.tsx"
+              }
+            ]
+          },
+          "helpText": {
+            "name": "helpText",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/atoms/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/atoms/Input.tsx"
+              }
+            ]
+          },
+          "helpTextVariant": {
+            "name": "helpTextVariant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"warning\"",
+              "value": [
+                {
+                  "value": "\"warning\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/atoms/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/atoms/Input.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"borderless\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"borderless\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/atoms/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/atoms/Input.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/atoms/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/atoms/Input.tsx"
+              }
+            ]
+          },
+          "errors": {
+            "name": "errors",
+            "required": false,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/atoms/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/atoms/Input.tsx"
+              }
+            ]
+          },
+          "fullWidth": {
+            "name": "fullWidth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/atoms/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/atoms/Input.tsx"
+              }
+            ]
+          },
+          "ellipsis": {
+            "name": "ellipsis",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/atoms/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/atoms/Input.tsx"
+              }
+            ]
+          },
+          "loading": {
+            "name": "loading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/atoms/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/atoms/Input.tsx"
+              }
+            ]
+          },
+          "invalid": {
+            "name": "invalid",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/atoms/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/atoms/Input.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "options": {
+          "name": "options",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "Option[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Option"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Option[]"
+            }
+          }
+        },
+        "selectAccessibilityLabel": {
+          "name": "selectAccessibilityLabel",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "selectFieldName": {
+          "name": "selectFieldName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultSelectedOption": {
+          "name": "defaultSelectedOption",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onSelectChange": {
+          "name": "onSelectChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string) => void"
+            },
+            "defaultValue": {
+              "summary": "() => {}"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "accessibilityLabel": {
+          "name": "accessibilityLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "hideLabel": {
+          "name": "hideLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\"",
+            "name": "enum",
+            "value": [
+              "Add",
+              "AddCircle",
+              "AngleDown",
+              "AngleLeft",
+              "AngleRight",
+              "AngleUp",
+              "ArrowBack",
+              "Calendar",
+              "ChangePassword",
+              "ChangeStatus",
+              "Charge",
+              "Check",
+              "CheckboxActive",
+              "CheckboxInactive",
+              "CheckboxIndeterminate",
+              "ClassicView",
+              "Client",
+              "Close",
+              "CloseOrder",
+              "Comment",
+              "Connect",
+              "CreditCard",
+              "CreditNote",
+              "Delete",
+              "Delivery",
+              "DeliveryNote",
+              "Discount",
+              "Done",
+              "DoubleArrowLeft",
+              "DoubleArrowRight",
+              "Download",
+              "Duplicate",
+              "Edit",
+              "EditColumns",
+              "ElectronicInvoice",
+              "EmptyState",
+              "Error",
+              "Export",
+              "Filter",
+              "Import",
+              "Improvements",
+              "Info",
+              "Integrations",
+              "Inventory",
+              "Invoice",
+              "Link",
+              "Loading",
+              "Logout",
+              "Minus",
+              "More",
+              "NewView",
+              "Notification",
+              "Orders",
+              "PDF",
+              "Picture",
+              "Power",
+              "PriceList",
+              "Product",
+              "Reason",
+              "Receivables",
+              "ReopenOrder",
+              "Reports",
+              "ResendEmail",
+              "ReturnDeliveryNote",
+              "Salesman",
+              "Scrap",
+              "Search",
+              "Series",
+              "Settings",
+              "Show",
+              "ShowOff",
+              "Sorter",
+              "TaxRule",
+              "TimelineCircleDefault",
+              "TimelineCircleSelected",
+              "Traceability",
+              "Upload",
+              "UserMenu",
+              "ValidateInvoice",
+              "Warning"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\""
+            }
+          }
+        },
+        "helpText": {
+          "name": "helpText",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "helpTextVariant": {
+          "name": "helpTextVariant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"warning\"",
+            "name": "enum",
+            "value": [
+              "warning"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"warning\""
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"borderless\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "borderless"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"borderless\""
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "errors": {
+          "name": "errors",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            }
+          }
+        },
+        "fullWidth": {
+          "name": "fullWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "ellipsis": {
+          "name": "ellipsis",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "loading": {
+          "name": "loading",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "invalid": {
+          "name": "invalid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

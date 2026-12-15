@@ -1,0 +1,250 @@
+{
+  "components": {
+    "design-system-atoms-alert": {
+      "id": "design-system-atoms-alert",
+      "path": "./src/stories/Alert.stories.tsx",
+      "name": "Alert",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Alert",
+        "exportName": "Alert",
+        "filePath": "src/atoms/Alert/index.ts",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlertProps",
+              "fileName": "src/atoms/Alert/Alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertProps",
+                "fileName": "src/atoms/Alert/Alert.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"info\" | \"success\" | \"warning\" | \"error\"",
+              "value": [
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"error\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'success'"
+            },
+            "parent": {
+              "name": "AlertProps",
+              "fileName": "src/atoms/Alert/Alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertProps",
+                "fileName": "src/atoms/Alert/Alert.tsx"
+              }
+            ]
+          },
+          "text": {
+            "name": "text",
+            "required": true,
+            "type": {
+              "name": "string | ReactElement<unknown, string | JSXElementConstructor<any>>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlertProps",
+              "fileName": "src/atoms/Alert/Alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertProps",
+                "fileName": "src/atoms/Alert/Alert.tsx"
+              }
+            ]
+          },
+          "button": {
+            "name": "button",
+            "required": false,
+            "type": {
+              "name": "IconButtonProps | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlertProps",
+              "fileName": "src/atoms/Alert/Alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertProps",
+                "fileName": "src/atoms/Alert/Alert.tsx"
+              }
+            ]
+          },
+          "fadeOut": {
+            "name": "fadeOut",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "AlertProps",
+              "fileName": "src/atoms/Alert/Alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertProps",
+                "fileName": "src/atoms/Alert/Alert.tsx"
+              }
+            ]
+          },
+          "fitContent": {
+            "name": "fitContent",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "AlertProps",
+              "fileName": "src/atoms/Alert/Alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertProps",
+                "fileName": "src/atoms/Alert/Alert.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"info\" | \"success\" | \"warning\" | \"error\"",
+            "name": "enum",
+            "value": [
+              "info",
+              "success",
+              "warning",
+              "error"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"info\" | \"success\" | \"warning\" | \"error\""
+            },
+            "defaultValue": {
+              "summary": "'success'"
+            }
+          }
+        },
+        "text": {
+          "name": "text",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | ReactElement<unknown, string | JSXElementConstructor<any>>"
+          },
+          "table": {
+            "type": {
+              "summary": "string | ReactElement<unknown, string | JSXElementConstructor<any>>"
+            }
+          }
+        },
+        "button": {
+          "name": "button",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "IconButtonProps | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "IconButtonProps | undefined"
+            }
+          }
+        },
+        "fadeOut": {
+          "name": "fadeOut",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "fitContent": {
+          "name": "fitContent",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

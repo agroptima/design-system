@@ -1,0 +1,449 @@
+{
+  "v": 1,
+  "components": {
+    "design-system-atoms-actionsmenu": {
+      "id": "design-system-atoms-actionsmenu",
+      "name": "ActionsMenu",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-actionsmenu.json#/components/design-system-atoms-actionsmenu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-actionsmenu.json#/components/design-system-atoms-actionsmenu"
+      }
+    },
+    "design-system-atoms-alert": {
+      "id": "design-system-atoms-alert",
+      "name": "Alert",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-alert.json#/components/design-system-atoms-alert"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-alert.json#/components/design-system-atoms-alert"
+      }
+    },
+    "design-system-atoms-alertcontainer": {
+      "id": "design-system-atoms-alertcontainer",
+      "name": "AlertContainer",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-alertcontainer.json#/components/design-system-atoms-alertcontainer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-alertcontainer.json#/components/design-system-atoms-alertcontainer"
+      }
+    },
+    "design-system-atoms-badge": {
+      "id": "design-system-atoms-badge",
+      "name": "Badge",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-badge.json#/components/design-system-atoms-badge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-badge.json#/components/design-system-atoms-badge"
+      }
+    },
+    "design-system-atoms-button": {
+      "id": "design-system-atoms-button",
+      "name": "Button",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-button.json#/components/design-system-atoms-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-button.json#/components/design-system-atoms-button"
+      }
+    },
+    "design-system-atoms-buttongroup": {
+      "id": "design-system-atoms-buttongroup",
+      "name": "ButtonGroup",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-buttongroup.json#/components/design-system-atoms-buttongroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-buttongroup.json#/components/design-system-atoms-buttongroup"
+      }
+    },
+    "design-system-atoms-card": {
+      "id": "design-system-atoms-card",
+      "name": "Card",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-card.json#/components/design-system-atoms-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-card.json#/components/design-system-atoms-card"
+      }
+    },
+    "design-system-atoms-cardmenu": {
+      "id": "design-system-atoms-cardmenu",
+      "name": "CardMenuOption",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-cardmenu.json#/components/design-system-atoms-cardmenu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-cardmenu.json#/components/design-system-atoms-cardmenu"
+      }
+    },
+    "design-system-atoms-cardstable": {
+      "id": "design-system-atoms-cardstable",
+      "name": "CardsTable",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-cardstable.json#/components/design-system-atoms-cardstable"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-cardstable.json#/components/design-system-atoms-cardstable"
+      }
+    },
+    "design-system-atoms-checkabletag": {
+      "id": "design-system-atoms-checkabletag",
+      "name": "CheckableTag",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-checkabletag.json#/components/design-system-atoms-checkabletag"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-checkabletag.json#/components/design-system-atoms-checkabletag"
+      }
+    },
+    "design-system-atoms-checkbox": {
+      "id": "design-system-atoms-checkbox",
+      "name": "Checkbox",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-checkbox.json#/components/design-system-atoms-checkbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-checkbox.json#/components/design-system-atoms-checkbox"
+      }
+    },
+    "design-system-atoms-checkboxwithdivider": {
+      "id": "design-system-atoms-checkboxwithdivider",
+      "name": "CheckboxWithDivider",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-checkboxwithdivider.json#/components/design-system-atoms-checkboxwithdivider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-checkboxwithdivider.json#/components/design-system-atoms-checkboxwithdivider"
+      }
+    },
+    "design-system-atoms-collapsible": {
+      "id": "design-system-atoms-collapsible",
+      "name": "Collapsible",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-collapsible.json#/components/design-system-atoms-collapsible"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-collapsible.json#/components/design-system-atoms-collapsible"
+      }
+    },
+    "design-system-atoms-daterangepicker": {
+      "id": "design-system-atoms-daterangepicker",
+      "name": "DateRangePicker",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-daterangepicker.json#/components/design-system-atoms-daterangepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-daterangepicker.json#/components/design-system-atoms-daterangepicker"
+      }
+    },
+    "design-system-atoms-datesinglepicker": {
+      "id": "design-system-atoms-datesinglepicker",
+      "name": "DateSinglePicker",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-datesinglepicker.json#/components/design-system-atoms-datesinglepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-datesinglepicker.json#/components/design-system-atoms-datesinglepicker"
+      }
+    },
+    "design-system-atoms-divider": {
+      "id": "design-system-atoms-divider",
+      "name": "Divider",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-divider.json#/components/design-system-atoms-divider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-divider.json#/components/design-system-atoms-divider"
+      }
+    },
+    "design-system-atoms-drawer": {
+      "id": "design-system-atoms-drawer",
+      "name": "Drawer",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-drawer.json#/components/design-system-atoms-drawer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-drawer.json#/components/design-system-atoms-drawer"
+      }
+    },
+    "design-system-atoms-emptystate": {
+      "id": "design-system-atoms-emptystate",
+      "name": "EmptyState",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-emptystate.json#/components/design-system-atoms-emptystate"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-emptystate.json#/components/design-system-atoms-emptystate"
+      }
+    },
+    "design-system-atoms-floatingbutton": {
+      "id": "design-system-atoms-floatingbutton",
+      "name": "FloatingButton",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-floatingbutton.json#/components/design-system-atoms-floatingbutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-floatingbutton.json#/components/design-system-atoms-floatingbutton"
+      }
+    },
+    "design-system-atoms-form": {
+      "id": "design-system-atoms-form",
+      "name": "Form",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-form.json#/components/design-system-atoms-form"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-form.json#/components/design-system-atoms-form"
+      }
+    },
+    "design-system-atoms-header": {
+      "id": "design-system-atoms-header",
+      "name": "Header",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-header.json#/components/design-system-atoms-header"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-header.json#/components/design-system-atoms-header"
+      }
+    },
+    "design-system-atoms-helptext": {
+      "id": "design-system-atoms-helptext",
+      "name": "HelpText",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-helptext.json#/components/design-system-atoms-helptext"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-helptext.json#/components/design-system-atoms-helptext"
+      }
+    },
+    "design-system-atoms-icon": {
+      "id": "design-system-atoms-icon",
+      "name": "Icon",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-icon.json#/components/design-system-atoms-icon"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-icon.json#/components/design-system-atoms-icon"
+      }
+    },
+    "design-system-atoms-iconbutton": {
+      "id": "design-system-atoms-iconbutton",
+      "name": "IconButton",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-iconbutton.json#/components/design-system-atoms-iconbutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-iconbutton.json#/components/design-system-atoms-iconbutton"
+      }
+    },
+    "design-system-atoms-infiniteselect": {
+      "id": "design-system-atoms-infiniteselect",
+      "name": "InfiniteSelect",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-infiniteselect.json#/components/design-system-atoms-infiniteselect"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-infiniteselect.json#/components/design-system-atoms-infiniteselect"
+      }
+    },
+    "design-system-atoms-input": {
+      "id": "design-system-atoms-input",
+      "name": "Input",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-input.json#/components/design-system-atoms-input"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-input.json#/components/design-system-atoms-input"
+      }
+    },
+    "design-system-atoms-inputwithbutton": {
+      "id": "design-system-atoms-inputwithbutton",
+      "name": "InputWithButton",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-inputwithbutton.json#/components/design-system-atoms-inputwithbutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-inputwithbutton.json#/components/design-system-atoms-inputwithbutton"
+      }
+    },
+    "design-system-atoms-inputwithselect": {
+      "id": "design-system-atoms-inputwithselect",
+      "name": "InputWithSelect",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-inputwithselect.json#/components/design-system-atoms-inputwithselect"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-inputwithselect.json#/components/design-system-atoms-inputwithselect"
+      }
+    },
+    "design-system-atoms-label": {
+      "id": "design-system-atoms-label",
+      "name": "Label",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-label.json#/components/design-system-atoms-label"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-label.json#/components/design-system-atoms-label"
+      }
+    },
+    "design-system-atoms-menu": {
+      "id": "design-system-atoms-menu",
+      "name": "Menu",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-menu.json#/components/design-system-atoms-menu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-menu.json#/components/design-system-atoms-menu"
+      }
+    },
+    "design-system-atoms-modal": {
+      "id": "design-system-atoms-modal",
+      "name": "Modal",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-modal.json#/components/design-system-atoms-modal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-modal.json#/components/design-system-atoms-modal"
+      }
+    },
+    "design-system-atoms-multiselect": {
+      "id": "design-system-atoms-multiselect",
+      "name": "Multiselect",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-multiselect.json#/components/design-system-atoms-multiselect"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-multiselect.json#/components/design-system-atoms-multiselect"
+      }
+    },
+    "design-system-atoms-notification": {
+      "id": "design-system-atoms-notification",
+      "name": "NotificationCenter",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-notification.json#/components/design-system-atoms-notification"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-notification.json#/components/design-system-atoms-notification"
+      }
+    },
+    "design-system-atoms-pagination": {
+      "id": "design-system-atoms-pagination",
+      "name": "Pagination",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-pagination.json#/components/design-system-atoms-pagination"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-pagination.json#/components/design-system-atoms-pagination"
+      }
+    },
+    "design-system-atoms-popover": {
+      "id": "design-system-atoms-popover",
+      "name": "Popover",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-popover.json#/components/design-system-atoms-popover"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-popover.json#/components/design-system-atoms-popover"
+      }
+    },
+    "design-system-atoms-popovermenu": {
+      "id": "design-system-atoms-popovermenu",
+      "name": "PopoverMenuOption",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-popovermenu.json#/components/design-system-atoms-popovermenu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-popovermenu.json#/components/design-system-atoms-popovermenu"
+      }
+    },
+    "design-system-atoms-quantityselector": {
+      "id": "design-system-atoms-quantityselector",
+      "name": "QuantitySelector",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-quantityselector.json#/components/design-system-atoms-quantityselector"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-quantityselector.json#/components/design-system-atoms-quantityselector"
+      }
+    },
+    "design-system-atoms-radiogroup": {
+      "id": "design-system-atoms-radiogroup",
+      "name": "RadioGroup",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-radiogroup.json#/components/design-system-atoms-radiogroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-radiogroup.json#/components/design-system-atoms-radiogroup"
+      }
+    },
+    "design-system-atoms-select": {
+      "id": "design-system-atoms-select",
+      "name": "Select",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-select.json#/components/design-system-atoms-select"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-select.json#/components/design-system-atoms-select"
+      }
+    },
+    "design-system-atoms-switch": {
+      "id": "design-system-atoms-switch",
+      "name": "Switch",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-switch.json#/components/design-system-atoms-switch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-switch.json#/components/design-system-atoms-switch"
+      }
+    },
+    "design-system-atoms-tabmenu": {
+      "id": "design-system-atoms-tabmenu",
+      "name": "TabMenu",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-tabmenu.json#/components/design-system-atoms-tabmenu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-tabmenu.json#/components/design-system-atoms-tabmenu"
+      }
+    },
+    "design-system-atoms-textarea": {
+      "id": "design-system-atoms-textarea",
+      "name": "TextArea",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-textarea.json#/components/design-system-atoms-textarea"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-textarea.json#/components/design-system-atoms-textarea"
+      }
+    },
+    "design-system-atoms-timeline": {
+      "id": "design-system-atoms-timeline",
+      "name": "Timeline",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-atoms-timeline.json#/components/design-system-atoms-timeline"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-atoms-timeline.json#/components/design-system-atoms-timeline"
+      }
+    },
+    "design-system-styles": {
+      "id": "design-system-styles",
+      "name": "TypographyExamples",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-styles.json#/components/design-system-styles"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-styles.json#/components/design-system-styles"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

@@ -1,0 +1,435 @@
+{
+  "components": {
+    "design-system-atoms-multiselect": {
+      "id": "design-system-atoms-multiselect",
+      "name": "Multiselect",
+      "path": "./src/stories/Multiselect.stories.ts",
+      "import": "import { Multiselect } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-multiselect--primary": {
+          "id": "design-system-atoms-multiselect--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <Multiselect\n    variant=\"primary\"\n    disabled={false}\n    hideLabel={false}\n    helpText=\"This text can help you\"\n    name=\"videogames\"\n    label=\"Videogames\"\n    clearAccessibilityLabel=\"Clear selected options\"\n    selectedLabel=\"videogames selected\"\n    searchLabel=\"Search videogames\"\n    placeholder=\"Select your favourite videogames...\"\n    isSearchable={false}\n    options={[\n      { id: '1', label: 'The Legend of Zelda: Ocarina of Time' },\n      { id: '2', label: 'Spyro the Dragon' },\n      { id: '3', label: 'Halo' },\n      { id: '4', label: 'Tetris' },\n      { id: '5', label: 'Super Mario Bros' },\n      { id: '6', label: 'Red Dead Redemption' },\n    ]}\n  />\n);",
+          "template": [
+            "const Primary = () => (\n  <Multiselect",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hideLabel",
+              "text": "\n    hideLabel={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This text can help you\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearAccessibilityLabel",
+              "text": "\n    clearAccessibilityLabel=\"Clear selected options\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedLabel",
+              "text": "\n    selectedLabel=\"videogames selected\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "searchLabel",
+              "text": "\n    searchLabel=\"Search videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Select your favourite videogames...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSearchable",
+              "text": "\n    isSearchable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { id: '1', label: 'The Legend of Zelda: Ocarina of Time' },\n      { id: '2', label: 'Spyro the Dragon' },\n      { id: '3', label: 'Halo' },\n      { id: '4', label: 'Tetris' },\n      { id: '5', label: 'Super Mario Bros' },\n      { id: '6', label: 'Red Dead Redemption' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "disabled",
+                "hideLabel",
+                "helpText",
+                "name",
+                "label",
+                "clearAccessibilityLabel",
+                "selectedLabel",
+                "searchLabel",
+                "placeholder",
+                "isSearchable",
+                "options"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-multiselect--primary-with-selected-options": {
+          "id": "design-system-atoms-multiselect--primary-with-selected-options",
+          "name": "Primary With Selected Options",
+          "snippet": "const PrimaryWithSelectedOptions = () => (\n  <Multiselect\n    variant=\"primary\"\n    disabled={false}\n    hideLabel={false}\n    helpText=\"This text can help you\"\n    name=\"videogames\"\n    label=\"Videogames\"\n    clearAccessibilityLabel=\"Clear selected options\"\n    searchLabel=\"Search videogames\"\n    selectedLabel=\"videogames selected\"\n    placeholder=\"Select your favourite videogames...\"\n    isSearchable={false}\n    options={[\n      { id: '1', label: 'The Legend of Zelda: Ocarina of Time' },\n      { id: '2', label: 'Spyro the Dragon' },\n      { id: '3', label: 'Halo' },\n      { id: '4', label: 'Tetris' },\n      { id: '5', label: 'Super Mario Bros' },\n      { id: '6', label: 'Red Dead Redemption' },\n    ]}\n    defaultValue={['2', '1']}\n  />\n);",
+          "template": [
+            "const PrimaryWithSelectedOptions = () => (\n  <Multiselect",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hideLabel",
+              "text": "\n    hideLabel={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This text can help you\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearAccessibilityLabel",
+              "text": "\n    clearAccessibilityLabel=\"Clear selected options\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "searchLabel",
+              "text": "\n    searchLabel=\"Search videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedLabel",
+              "text": "\n    selectedLabel=\"videogames selected\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Select your favourite videogames...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSearchable",
+              "text": "\n    isSearchable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { id: '1', label: 'The Legend of Zelda: Ocarina of Time' },\n      { id: '2', label: 'Spyro the Dragon' },\n      { id: '3', label: 'Halo' },\n      { id: '4', label: 'Tetris' },\n      { id: '5', label: 'Super Mario Bros' },\n      { id: '6', label: 'Red Dead Redemption' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={['2', '1']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "disabled",
+                "hideLabel",
+                "helpText",
+                "name",
+                "label",
+                "clearAccessibilityLabel",
+                "searchLabel",
+                "selectedLabel",
+                "placeholder",
+                "isSearchable",
+                "options",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-multiselect--primary-with-errors": {
+          "id": "design-system-atoms-multiselect--primary-with-errors",
+          "name": "Primary With Errors",
+          "snippet": "const PrimaryWithErrors = () => (\n  <Multiselect\n    variant=\"primary\"\n    disabled={false}\n    hideLabel={false}\n    helpText=\"This text can help you\"\n    name=\"videogames\"\n    label=\"Videogames\"\n    searchLabel=\"Search videogames\"\n    clearAccessibilityLabel=\"Clear selected options\"\n    selectedLabel=\"videogames selected\"\n    placeholder=\"Select your favourite videogames...\"\n    isSearchable={false}\n    options={[\n      { id: '1', label: 'The Legend of Zelda: Ocarina of Time' },\n      { id: '2', label: 'Spyro the Dragon' },\n      { id: '3', label: 'Halo' },\n      { id: '4', label: 'Tetris' },\n      { id: '5', label: 'Super Mario Bros' },\n      { id: '6', label: 'Red Dead Redemption' },\n    ]}\n    errors={['error1', 'error2']}\n  />\n);",
+          "template": [
+            "const PrimaryWithErrors = () => (\n  <Multiselect",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hideLabel",
+              "text": "\n    hideLabel={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This text can help you\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "searchLabel",
+              "text": "\n    searchLabel=\"Search videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearAccessibilityLabel",
+              "text": "\n    clearAccessibilityLabel=\"Clear selected options\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedLabel",
+              "text": "\n    selectedLabel=\"videogames selected\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Select your favourite videogames...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSearchable",
+              "text": "\n    isSearchable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { id: '1', label: 'The Legend of Zelda: Ocarina of Time' },\n      { id: '2', label: 'Spyro the Dragon' },\n      { id: '3', label: 'Halo' },\n      { id: '4', label: 'Tetris' },\n      { id: '5', label: 'Super Mario Bros' },\n      { id: '6', label: 'Red Dead Redemption' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errors",
+              "text": "\n    errors={['error1', 'error2']}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "disabled",
+                "hideLabel",
+                "helpText",
+                "name",
+                "label",
+                "searchLabel",
+                "clearAccessibilityLabel",
+                "selectedLabel",
+                "placeholder",
+                "isSearchable",
+                "options",
+                "errors"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "design-system-atoms-multiselect--primary-with-search": {
+          "id": "design-system-atoms-multiselect--primary-with-search",
+          "name": "Primary With Search",
+          "snippet": "const PrimaryWithSearch = () => (\n  <Multiselect\n    variant=\"primary\"\n    disabled={false}\n    hideLabel={false}\n    helpText=\"This text can help you\"\n    name=\"videogames\"\n    label=\"Videogames\"\n    clearAccessibilityLabel=\"Clear selected options\"\n    selectedLabel=\"videogames selected\"\n    placeholder=\"Select your favourite videogames...\"\n    options={[\n      { id: '1', label: 'The Legend of Zelda: Ocarina of Time' },\n      { id: '2', label: 'Spyro the Dragon' },\n      { id: '3', label: 'Halo' },\n      { id: '4', label: 'Tetris' },\n      { id: '5', label: 'Super Mario Bros' },\n      { id: '6', label: 'Red Dead Redemption' },\n    ]}\n    isSearchable\n    searchLabel=\"Search videogames\"\n  />\n);",
+          "template": [
+            "const PrimaryWithSearch = () => (\n  <Multiselect",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hideLabel",
+              "text": "\n    hideLabel={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "helpText",
+              "text": "\n    helpText=\"This text can help you\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearAccessibilityLabel",
+              "text": "\n    clearAccessibilityLabel=\"Clear selected options\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "selectedLabel",
+              "text": "\n    selectedLabel=\"videogames selected\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Select your favourite videogames...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { id: '1', label: 'The Legend of Zelda: Ocarina of Time' },\n      { id: '2', label: 'Spyro the Dragon' },\n      { id: '3', label: 'Halo' },\n      { id: '4', label: 'Tetris' },\n      { id: '5', label: 'Super Mario Bros' },\n      { id: '6', label: 'Red Dead Redemption' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isSearchable",
+              "text": "\n    isSearchable",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "searchLabel",
+              "text": "\n    searchLabel=\"Search videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "disabled",
+                "hideLabel",
+                "helpText",
+                "name",
+                "label",
+                "clearAccessibilityLabel",
+                "selectedLabel",
+                "placeholder",
+                "options",
+                "isSearchable",
+                "searchLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

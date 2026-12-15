@@ -1,0 +1,21 @@
+{
+  "components": {
+    "design-system-atoms-checkabletag": {
+      "id": "design-system-atoms-checkabletag",
+      "name": "CheckableTag",
+      "path": "./src/stories/CheckableTag.stories.tsx",
+      "import": "import { CheckableTag, CheckableTagGroup } from 'agroptima-design-system';",
+      "stories": {
+        "design-system-atoms-checkabletag--tag-group": {
+          "id": "design-system-atoms-checkabletag--tag-group",
+          "name": "Tag Group",
+          "snippet": "const TagGroup = () => (\n  <CheckableTagGroup>\n    <CheckableTag\n      variant=\"primary\"\n      label=\"RPG\"\n      aria-label=\"RPG games\"\n      onSelect={() => alert('click')}\n      isChecked={false}\n    />\n    <CheckableTag\n      variant=\"primary\"\n      label=\"Sports\"\n      aria-label=\"Sport games\"\n      onSelect={() => alert('click')}\n      isChecked={false}\n    />\n    <CheckableTag\n      variant=\"primary\"\n      label=\"Party\"\n      aria-label=\"Party games\"\n      onSelect={() => alert('click')}\n      isChecked={false}\n      isDisabled={true}\n    />\n    <CheckableTag\n      variant=\"primary\"\n      label=\"Survival horror\"\n      aria-label=\"Survival horror games\"\n      onSelect={() => alert('click')}\n      isChecked={true}\n    />\n    <CheckableTag\n      variant=\"primary\"\n      label=\"Action\"\n      aria-label=\"Action games\"\n      onSelect={() => alert('click')}\n      isChecked={false}\n    />\n    <CheckableTag\n      variant=\"primary\"\n      label=\"Platform\"\n      aria-label=\"Platform games\"\n      onSelect={() => alert('click')}\n      isChecked={false}\n    />\n    <CheckableTag\n      variant=\"primary\"\n      label=\"Graphic adventure\"\n      aria-label=\"Graphic adventure games\"\n      onSelect={() => alert('click')}\n      isChecked={false}\n    />\n    <CheckableTag\n      variant=\"primary\"\n      label=\"FPS\"\n      aria-label=\"First Person Shooter games\"\n      onSelect={() => alert('click')}\n      isChecked={false}\n    />\n  </CheckableTagGroup>\n);",
+          "template": [
+            "const TagGroup = () => (\n  <CheckableTagGroup>\n    <CheckableTag\n      variant=\"primary\"\n      label=\"RPG\"\n      aria-label=\"RPG games\"\n      onSelect={() => alert('click')}\n      isChecked={false}\n    />\n    <CheckableTag\n      variant=\"primary\"\n      label=\"Sports\"\n      aria-label=\"Sport games\"\n      onSelect={() => alert('click')}\n      isChecked={false}\n    />\n    <CheckableTag\n      variant=\"primary\"\n      label=\"Party\"\n      aria-label=\"Party games\"\n      onSelect={() => alert('click')}\n      isChecked={false}\n      isDisabled={true}\n    />\n    <CheckableTag\n      variant=\"primary\"\n      label=\"Survival horror\"\n      aria-label=\"Survival horror games\"\n      onSelect={() => alert('click')}\n      isChecked={true}\n    />\n    <CheckableTag\n      variant=\"primary\"\n      label=\"Action\"\n      aria-label=\"Action games\"\n      onSelect={() => alert('click')}\n      isChecked={false}\n    />\n    <CheckableTag\n      variant=\"primary\"\n      label=\"Platform\"\n      aria-label=\"Platform games\"\n      onSelect={() => alert('click')}\n      isChecked={false}\n    />\n    <CheckableTag\n      variant=\"primary\"\n      label=\"Graphic adventure\"\n      aria-label=\"Graphic adventure games\"\n      onSelect={() => alert('click')}\n      isChecked={false}\n    />\n    <CheckableTag\n      variant=\"primary\"\n      label=\"FPS\"\n      aria-label=\"First Person Shooter games\"\n      onSelect={() => alert('click')}\n      isChecked={false}\n    />\n  </CheckableTagGroup>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
