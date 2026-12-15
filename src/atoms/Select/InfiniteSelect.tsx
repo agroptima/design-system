@@ -61,6 +61,7 @@ export function InfiniteSelect<T extends { uid: string }>({
   defaultValue,
   disabled = false,
   helpText,
+  helpTextVariant,
   searchDebounceTime = SEARCH_DEBOUNCE_TIME,
   minLengthSearch = MIN_LENGTH_SEARCH,
   displayItem,
@@ -178,6 +179,7 @@ export function InfiniteSelect<T extends { uid: string }>({
       selectRef={selectRef}
       identifier={identifier}
       helpText={helpText}
+      helpTextVariant={helpTextVariant}
       className={className}
       hideLabel={hideLabel}
       fullWidth={fullWidth}

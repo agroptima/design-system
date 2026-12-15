@@ -1,4 +1,5 @@
 @use '../../settings/typography/form' as typography;
+@use '../../settings/config';
 
 .help-text {
   @include typography.form-help-text;
@@ -8,5 +9,16 @@
 
   &.invalid {
     @include typography.form-help-text-error;
+  }
+
+  &.with-icon li {
+    display: flex;
+    align-items: flex-start;
+    gap: config.$space-1x;
+
+    .icon {
+      margin-top: 3px;
+      min-width: config.$icon-size-4x;
+    }
   }
 }

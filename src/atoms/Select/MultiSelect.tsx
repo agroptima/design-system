@@ -30,6 +30,7 @@ export interface MultiselectProps extends Omit<
 export function Multiselect({
   className,
   helpText,
+  helpTextVariant,
   disabled,
   id,
   name,
@@ -87,6 +88,7 @@ export function Multiselect({
       selectRef={selectRef}
       identifier={identifier}
       helpText={helpText}
+      helpTextVariant={helpTextVariant}
       hideLabel={hideLabel}
       fullWidth={fullWidth}
       className={className}
