@@ -172,6 +172,21 @@ describe('Select', () => {
       playstation5.label,
     )
   })
+  it('is disabled and busy while loading', () => {
+    render(
+      <Select
+        clearAccessibilityLabel="Clear selected option"
+        label="Videogames"
+        name="select-videogames"
+        loading
+        options={[]}
+      />,
+    )
+
+    const select = screen.getByLabelText('Videogames')
+    expect(select).toBeDisabled()
+    expect(select).toHaveAttribute('aria-busy', 'true')
+  })
   it('closes when Escape key is pressed', async () => {
     const user = userEvent.setup()
     render(
