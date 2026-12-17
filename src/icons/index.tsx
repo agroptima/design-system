@@ -78,6 +78,7 @@ import Upload from './upload.svg'
 import UserMenu from './user-menu.svg'
 import ValidateInvoice from './validate-invoice.svg'
 import Warning from './warning.svg'
+import XML from './xml.svg'
 
 export const icons = {
   Add,
@@ -160,4 +161,5 @@ export const icons = {
   UserMenu,
   ValidateInvoice,
   Warning,
+  XML,
 } as const
