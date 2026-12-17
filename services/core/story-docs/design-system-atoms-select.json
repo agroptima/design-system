@@ -347,6 +347,80 @@
             "\n  />\n);"
           ]
         },
+        "design-system-atoms-select--primary-loading": {
+          "id": "design-system-atoms-select--primary-loading",
+          "name": "Primary Loading",
+          "snippet": "const PrimaryLoading = () => (\n  <Select\n    variant=\"primary\"\n    name=\"example\"\n    label=\"Videogames\"\n    clearAccessibilityLabel=\"Clear selected option\"\n    placeholder=\"Select your favourite gaming system...\"\n    loading\n    options={[]}\n    id=\"select-videogames\"\n  />\n);",
+          "template": [
+            "const PrimaryLoading = () => (\n  <Select",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"example\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearAccessibilityLabel",
+              "text": "\n    clearAccessibilityLabel=\"Clear selected option\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Select your favourite gaming system...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    loading",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"select-videogames\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "name",
+                "label",
+                "clearAccessibilityLabel",
+                "placeholder",
+                "loading",
+                "options",
+                "id"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
         "design-system-atoms-select--primary-with-search": {
           "id": "design-system-atoms-select--primary-with-search",
           "name": "Primary With Search",

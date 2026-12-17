@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">44 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">44/44 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">3/44 without API description</a><span class="filter-pill ok" aria-disabled="true">163 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">2/163 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">6 docs ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">44 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">44/44 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">3/44 without API description</a><span class="filter-pill ok" aria-disabled="true">164 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">2/164 incomplete snippets</a><a class="filter-pill ok" data-k="docs" href="#filter-docs">6 docs ok</a></div>
   </div>
 </header>
 <main>
@@ -8974,9 +8974,9 @@ variant?: &quot;primary&quot; = &#39;primary&#39;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Select</h2>
       <div class="badges">
-        <label for="c-38-design-system-atoms-select-props" class="badge ok as-toggle">19 prop types</label>
+        <label for="c-38-design-system-atoms-select-props" class="badge ok as-toggle">20 prop types</label>
         <label for="c-38-design-system-atoms-select-info" class="badge info as-toggle">1 info</label>
-        <label for="c-38-design-system-atoms-select-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-38-design-system-atoms-select-stories" class="badge ok as-toggle">5 stories</label>
         
         
       </div>
@@ -9010,7 +9010,7 @@ variant?: &quot;primary&quot; = &#39;primary&#39;</code></pre>
           <div class="note ok">
             <div class="row">
               <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
-              <span class="badge ok">19 prop types</span>
+              <span class="badge ok">20 prop types</span>
             </div>
             <pre><code>Component: src/atoms/Select/index.tsx::Select</code></pre>
             <pre><code>Props:</code></pre>
@@ -9037,6 +9037,8 @@ identifier?: string
 isSearchable?: boolean = false
 
 label: string
+
+loading?: boolean = false
 
 onChange?: (value: string) =&gt; void = () =&gt; {}
 
@@ -9169,6 +9171,27 @@ variant?: &quot;primary&quot;</code></pre>
     id=&quot;select-videogames&quot;
     errors={[&#39;error1&#39;, &#39;error2&#39;]}
     onChange={(optionId) =&gt; console.log(&#39;onChange optionId:&#39;, optionId)}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Primary Loading</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const PrimaryLoading = () =&gt; (
+  &lt;Select
+    variant=&quot;primary&quot;
+    name=&quot;example&quot;
+    label=&quot;Videogames&quot;
+    clearAccessibilityLabel=&quot;Clear selected option&quot;
+    placeholder=&quot;Select your favourite gaming system...&quot;
+    loading
+    options={[]}
+    id=&quot;select-videogames&quot;
   /&gt;
 );</code></pre>
               
@@ -9938,7 +9961,7 @@ Super Nintendo come out.&quot;
       </div>
     </div>
     <div class="meta" title="./src/stories/Changelog.mdx">changelog--docs · ./src/stories/Changelog.mdx</div>
-    <div># Changelog ## 2.0.19 * Add new ESLINT rules to ensure better code integrity. Update depen...</div>
+    <div># Changelog ## 2.0.20 * Add `loading` prop to `Select`. While loading, the select is disab...</div>
   </div>
 
   <!-- Hidden toggles must be siblings BEFORE .panels -->
@@ -9955,6 +9978,10 @@ Super Nintendo come out.&quot;
 &lt;Meta title=&quot;Changelog&quot; tags={[&#39;Documentation&#39;,&#39;!Components&#39;]} /&gt;
 
 # Changelog
+
+## 2.0.20
+
+* Add `loading` prop to `Select`. While loading, the select is disabled and busy (`aria-busy`), the arrow is replaced by the `Loading` icon and the clear button is hidden.
 
 ## 2.0.19
 

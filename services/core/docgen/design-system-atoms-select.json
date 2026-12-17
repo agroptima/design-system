@@ -172,6 +172,27 @@
               }
             ]
           },
+          "loading": {
+            "name": "loading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SelectProps",
+              "fileName": "src/atoms/Select/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SelectProps",
+                "fileName": "src/atoms/Select/Select.tsx"
+              }
+            ]
+          },
           "helpText": {
             "name": "helpText",
             "required": false,
@@ -510,6 +531,22 @@
         },
         "disabled": {
           "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "loading": {
+          "name": "loading",
           "description": "",
           "type": {
             "required": false,
