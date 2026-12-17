@@ -55,7 +55,7 @@
             "required": false,
             "type": {
               "name": "enum",
-              "raw": "\"Line\" | \"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\"",
+              "raw": "\"Line\" | \"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\" | \"XML\"",
               "value": [
                 {
                   "value": "\"Line\""
@@ -299,6 +299,9 @@
                 },
                 {
                   "value": "\"Warning\""
+                },
+                {
+                  "value": "\"XML\""
                 }
               ]
             },
@@ -320,7 +323,7 @@
             "required": false,
             "type": {
               "name": "enum",
-              "raw": "\"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\"",
+              "raw": "\"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\" | \"XML\"",
               "value": [
                 {
                   "value": "\"Add\""
@@ -561,6 +564,9 @@
                 },
                 {
                   "value": "\"Warning\""
+                },
+                {
+                  "value": "\"XML\""
                 }
               ]
             },
@@ -654,7 +660,7 @@
           "description": "",
           "type": {
             "required": false,
-            "raw": "\"Line\" | \"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\"",
+            "raw": "\"Line\" | \"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\" | \"XML\"",
             "name": "enum",
             "value": [
               "Line",
@@ -737,12 +743,13 @@
               "Upload",
               "UserMenu",
               "ValidateInvoice",
-              "Warning"
+              "Warning",
+              "XML"
             ]
           },
           "table": {
             "type": {
-              "summary": "\"Line\" | \"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\""
+              "summary": "\"Line\" | \"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\" | \"XML\""
             }
           }
         },
@@ -751,7 +758,7 @@
           "description": "",
           "type": {
             "required": false,
-            "raw": "\"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\"",
+            "raw": "\"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\" | \"XML\"",
             "name": "enum",
             "value": [
               "Add",
@@ -833,12 +840,13 @@
               "Upload",
               "UserMenu",
               "ValidateInvoice",
-              "Warning"
+              "Warning",
+              "XML"
             ]
           },
           "table": {
             "type": {
-              "summary": "\"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\""
+              "summary": "\"Add\" | \"AddCircle\" | \"AngleDown\" | \"AngleLeft\" | \"AngleRight\" | \"AngleUp\" | \"ArrowBack\" | \"Calendar\" | \"ChangePassword\" | \"ChangeStatus\" | \"Charge\" | \"Check\" | \"CheckboxActive\" | \"CheckboxInactive\" | \"CheckboxIndeterminate\" | \"ClassicView\" | \"Client\" | \"Close\" | \"CloseOrder\" | \"Comment\" | \"Connect\" | \"CreditCard\" | \"CreditNote\" | \"Delete\" | \"Delivery\" | \"DeliveryNote\" | \"Discount\" | \"Done\" | \"DoubleArrowLeft\" | \"DoubleArrowRight\" | \"Download\" | \"Duplicate\" | \"Edit\" | \"EditColumns\" | \"ElectronicInvoice\" | \"EmptyState\" | \"Error\" | \"Export\" | \"Filter\" | \"Import\" | \"Improvements\" | \"Info\" | \"Integrations\" | \"Inventory\" | \"Invoice\" | \"Link\" | \"Loading\" | \"Logout\" | \"Minus\" | \"More\" | \"NewView\" | \"Notification\" | \"Orders\" | \"PDF\" | \"Picture\" | \"Power\" | \"PriceList\" | \"Product\" | \"Reason\" | \"Receivables\" | \"ReopenOrder\" | \"Reports\" | \"ResendEmail\" | \"ReturnDeliveryNote\" | \"Salesman\" | \"Scrap\" | \"Search\" | \"Series\" | \"Settings\" | \"Show\" | \"ShowOff\" | \"Sorter\" | \"TaxRule\" | \"TimelineCircleDefault\" | \"TimelineCircleSelected\" | \"Traceability\" | \"Upload\" | \"UserMenu\" | \"ValidateInvoice\" | \"Warning\" | \"XML\""
             }
           }
         },
