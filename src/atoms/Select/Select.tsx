@@ -24,6 +24,7 @@ export interface SelectProps extends Omit<
   onChange?: (value: string) => void
   errors?: string[]
   disabled?: boolean
+  loading?: boolean
   helpText?: string
   isSearchable?: boolean
   searchLabel?: string
@@ -48,6 +49,7 @@ export function Select({
   defaultValue,
   isSearchable = false,
   disabled = false,
+  loading = false,
   fullWidth = false,
   hideLabel = false,
   searchLabel = 'Search',
@@ -103,6 +105,7 @@ export function Select({
         hideLabel={hideLabel}
         invalid={isInvalid}
         disabled={disabled}
+        loading={loading}
         isOpen={isOpen}
         onClick={toggle}
         onClear={handleClear}

@@ -9,6 +9,7 @@ export interface SelectTriggerProps {
   clearAccessibilityLabel: string
   invalid: boolean
   disabled?: boolean
+  loading?: boolean
   isOpen: boolean
   isEmpty: boolean
   hideLabel?: boolean
@@ -23,6 +24,7 @@ export function SelectTrigger({
   label,
   invalid,
   disabled,
+  loading = false,
   isOpen,
   hideLabel = false,
   clearAccessibilityLabel,
@@ -32,12 +34,13 @@ export function SelectTrigger({
   children,
   buttonRef,
 }: SelectTriggerProps) {
+  const isDisabled = disabled || loading
   const handleClear = (event: React.MouseEvent) => {
-    if (disabled) return
+    if (isDisabled) return
     onClear(event)
   }
   return (
-    <div className={classNames('select-container', { disabled })}>
+    <div className={classNames('select-container', { disabled: isDisabled })}>
       <button
         id={id}
         ref={buttonRef}
@@ -50,13 +53,14 @@ export function SelectTrigger({
         aria-controls={`${id}-options`}
         aria-expanded={isOpen}
         aria-invalid={invalid}
-        disabled={disabled}
+        aria-busy={loading || undefined}
+        disabled={isDisabled}
       >
         <span>{children}</span>
         <Icon
           size="3"
-          name={isOpen ? 'AngleUp' : 'AngleDown'}
-          visible={isEmpty}
+          name={rightIconName(loading, isOpen)}
+          visible={isEmpty || loading}
           decorative
         />
       </button>
@@ -68,8 +72,13 @@ export function SelectTrigger({
         className="clear-button"
         accessibilityLabel={clearAccessibilityLabel}
         onClick={handleClear}
-        visible={!isEmpty}
+        visible={!isEmpty && !loading}
       />
     </div>
   )
+}
+
+function rightIconName(loading: boolean, isOpen: boolean) {
+  if (loading) return 'Loading'
+  return isOpen ? 'AngleUp' : 'AngleDown'
 }

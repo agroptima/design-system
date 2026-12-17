@@ -177,6 +177,20 @@ export const PrimaryWithErrors: Story = {
   parameters: figmaPrimaryDesign,
 }
 
+export const PrimaryLoading: Story = {
+  args: {
+    variant: 'primary',
+    name: 'example',
+    label: 'Videogames',
+    clearAccessibilityLabel: 'Clear selected option',
+    placeholder: 'Select your favourite gaming system...',
+    loading: true,
+    options: [],
+    id: 'select-videogames',
+  },
+  parameters: figmaPrimaryDesign,
+}
+
 export const PrimaryWithSearch: Story = {
   args: {
     variant: 'primary',
