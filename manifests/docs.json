@@ -8,7 +8,7 @@
         "$ref": "../services/addon-docs/mdx/changelog--docs.json#/components/changelog--docs/docs/changelog--docs"
       },
       "title": "Changelog",
-      "summary": "# Changelog ## 2.0.21 * Add XML icon. ## 2.0.20 * Add `loading` prop to `Select`. While lo..."
+      "summary": "# Changelog ## 2.0.22 * Update dependencies * `react-day-picker` to 10.0.3 and `sass` to 1..."
     },
     "design-system-styles-colors--docs": {
       "id": "design-system-styles-colors--docs",
